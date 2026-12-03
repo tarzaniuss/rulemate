@@ -1,0 +1,1184 @@
+[
+ {
+  "id": "hr_wingspan_01",
+  "game": "Wingspan",
+  "question": "Як почати гру у Wingspan: що я отримую на початку і що з цього можна залишити?",
+  "answers": {
+   "A": {
+    "text": "На початку гри у Wingspan кожен гравець отримує планшет гравця (player mat), 8 кубиків дій (action cubes) свого кольору, а також по 5 випадкових карток птахів (bird cards), бонусних карт (bonus cards) та жетонів їжі (food tokens). \n\nЗ отриманого ви можете залишити собі до 5 карток птахів, які репрезентують птахів для приваблення у вашу заповідну зону, проте за кожну збережену картку птаха доведеться скинути по одному жетону їжі, які використовуються як ресурси для оплати карт. Також із бонусних карт (Bonus cards), що дають додаткові умови для нарахування переможних балів у кінці гри, треба вибрати й залишити лише одну, а решту скинути.",
+    "citations": [
+     {
+      "page": 2,
+      "quote": "Each player receives: • 1 player mat • 8 action cubes of one color • 2 random bonus cards • 5 random bird cards • 5 food tokens (1 of each type: , , , , ) You may keep your hand of cards private or p…"
+     },
+     {
+      "page": 2,
+      "quote": "Keep up to 5 bird cards and discard the others."
+     },
+     {
+      "page": 2,
+      "quote": "For each bird card you keep, you must discard 1 food token."
+     },
+     {
+      "page": 2,
+      "quote": "Choose 1 bonus card to keep, and discard the other."
+     }
+    ]
+   },
+   "B": {
+    "text": "Підготовка до гри розпочинається з розміщення загальних компонентів та роздачі ресурсів гравцям. Спочатку виконайте такі дії: 1. Колоду карт птахів (bird cards) перемішайте та покладіть поруч із лотком для птахів (bird tray), після чого заповніть лоток трьома відкритими картами. 2. Усі жетони їжі та яєць розмістіть у запас (supply) як доступні для всіх гравців. 3. Киньте кубики їжі у кормушку (birdfeeder dice tower). 4. Виберіть тип цілей і покладіть планшет цілей (goal board) на стіл відповідною стороною вгору: зелена сторона з місцями з першого по третє є стандартною для більш змагальної гри, а синя призначена для гри з меншою конкуренцією та дає по одному очку за кожен цільовий елемент. 5. Перемішайте жетони цілей (goal tiles) наосліп і покладіть по одному випадковою стороною вгору на чотири порожні клітинки планшета цілей, а решту поверніть у коробку. 6. Перемішайте бонусні карти (bonus cards) у колоду та покладіть на стіл. \n\nПісля цього кожен гравець отримує планшет гравця (player mat), 8 жетонів дій (action cubes) одного кольору, 2 випадкові бонусні карти, 5 випадкових карт птахів та 5 жетонів їжі по одному кожного типу. Із цих карт ви можете залишити до п'яти карт птахів, скидаючи решту, але за кожну збережену карту птаха ви зобов'язані скинути 1 жетон їжі. Також потрібно вибрати й залишити лише 1 бонусну карту, скинувши іншу. На завершення підготовки випадково виберіть першого гравця та передайте йому жетон першого гравця (first player token).",
+    "citations": [
+     {
+      "page": 2,
+      "quote": "1 . Bird cards. Shuffle the bird cards into a deck. Place it next to the bird tray, then populate the tray with 3 face-up bird cards."
+     },
+     {
+      "page": 2,
+      "quote": "2. Supply. Place all food and egg tokens in the supply. These are tokens accessible to all players."
+     },
+     {
+      "page": 2,
+      "quote": "3. Birdfeeder. Toss the food dice into the birdfeeder dice tower."
+     },
+     {
+      "page": 2,
+      "quote": "4. Goal board. Choose which type of goals you will play with, and place the goal board on the table with that side facing up: i. Green: For a game with more direct competition for goals, choose the s…"
+     },
+     {
+      "page": 2,
+      "quote": "5. Goal tiles. Shuffle the goal tiles without looking at them (they’re double-sided). Place 1 goal tile (random side up) on each of the four blank spaces on the goal board. Return extra goal tiles to…"
+     },
+     {
+      "page": 2,
+      "quote": "6. Bonus cards . Shuffle the bonus cards into a deck and place it on the table."
+     },
+     {
+      "page": 2,
+      "quote": "A. Each player receives: • 1 player mat • 8 action cubes of one color • 2 random bonus cards • 5 random bird cards • 5 food tokens (1 of each type: , , , , ) You may keep your hand of cards private o…"
+     },
+     {
+      "page": 2,
+      "quote": "B. Keep up to 5 bird cards and discard the others. For each bird card you keep, you must discard 1 food token. You will probably want to keep food tokens shown in the upper left of the bird cards you…"
+     },
+     {
+      "page": 2,
+      "quote": "C. Choose 1 bonus card to keep, and discard the other. You may look at your bonus cards while selecting which birds to keep (and vice versa)."
+     },
+     {
+      "page": 2,
+      "quote": "D. Randomly select the first player and give them the first-player token."
+     }
+    ]
+   },
+   "C": {
+    "text": "На початку гри кожен гравець отримує ігровий килимок (player mat), 8 кубиків дій одного кольору, 2 випадкові бонус‑карти, 5 випадкових карт птахів і по одному жетону кожного типу їжі (food tokens).\n\nЗ цих бонус‑карт ви залишаєте одну, а іншу відкидаєте; це карти, які додають умови для підрахунку переможних очок.\n\nЗ карт птахів ви можете залишити максимум п’ять, а зайві відкинути; пташині карти – це ваші потенційні птахи, які ви «запрошуєте» в авіаріум, сплачуючи за них їжу.\n\nЗа кожну залишену карту птаха ви повинні скинути один жетон їжі; жетони їжі – це ресурси, якими ви сплачуєте за птахів і інші дії під час гри.",
+    "citations": [
+     {
+      "page": 2,
+      "quote": "Each player receives: • 1 player mat • 8 action cubes of one color • 2 random bonus cards • 5 random bird cards • 5 food tokens (1 of each type: , , , , ) You may keep your hand of cards private or p…"
+     },
+     {
+      "page": 2,
+      "quote": "Keep up to 5 bird cards and discard the others."
+     },
+     {
+      "page": 2,
+      "quote": "For each bird card you keep, you must discard 1 food token."
+     },
+     {
+      "page": 2,
+      "quote": "Choose 1 bonus card to keep, and discard the other."
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "hr_wingspan_02",
+  "game": "Wingspan",
+  "question": "Як проходить мій хід у Wingspan і що я можу зробити під час нього?",
+  "answers": {
+   "A": {
+    "text": "Ваш хід у *Wingspan* складається з вибору однієї з чотирьох дій, які розташовані зліва на вашому ігровому килимку (player mat) — це спеціальна дошка, де ви розміщуєте action cubes (дерев’яні кубики, що позначають обрану дію) і розташовуєте птахів у трьох habitats (рядках лісу, луки та водно-болотних угідь) —.\n\n**1. Грати птаха** – ви ставите action cube на клітинку «Play a Bird», сплачуєте вартість їжі та яєць, і розміщуєте птаха у вибраному habitat; активується лише його «WHEN PLAYED» ефект —.\n**2. Отримати їжу** – вибираєте рядок, ставите кубик у найлівіший відкритий слот, отримуєте їжу, потім переміщуєте кубик праворуч‑ліворуч, активуючи будь‑які «WHEN ACTIVATED» (коричневі) здібності птахів у цьому рядку, і залишаєте кубик у крайньому лівому слоті, завершуючи хід —.\n**3. Відкласти яйця** – аналогічно до отримання їжі, лише отримуєте яйця замість їжі —.\n**4. Добути карти птахів** – також за тим же трьохкроковим процесом, але отримуєте нові карти —.\n\nПісля того, як ви завершите одну з цих дій і залишите кубик у крайньому лівому слоті, ваш хід закінчується, і гра переходить до наступного гравця за годинниковою стрілкою —.",
+    "citations": [
+     {
+      "page": 4,
+      "quote": "During each round, players take turns—proceeding clockwise—until each player has used all of their available action cubes."
+     },
+     {
+      "page": 4,
+      "quote": "On your turn, you will take 1 of 4 actions, as shown on the left side of your player mat:"
+     },
+     {
+      "page": 4,
+      "quote": "Play a bird from your hand Gain food and activate forest bird powers Lay eggs and activate grassland bird powers Draw bird cards and activate wetland bird powers"
+     },
+     {
+      "page": 4,
+      "quote": "To place a bird from your hand onto a habitat, place an action cube on the Play a Bird spot above where you will play the bird. Pay the bird’s food and egg cost, then place the bird on your mat, only…"
+     },
+     {
+      "page": 4,
+      "quote": "The Gain Food, Lay Eggs, and Draw Bird Cards actions follow the same 3-step process (numbers noted on player mat image, below): 1. Choose a habitat on your player mat and place an action cube on the …"
+     }
+    ]
+   },
+   "B": {
+    "text": "Протягом гри ви робите ходи за годинниковою стрілкою, доки кожен гравець не використає всі доступні жетони дій (action cubes), після чого раунд завершується.\n\nНа свій хід ви виконуєте рівно одну з чотирьох можливих дій, які вказані на лівому боці вашого планшета гравця (player mat):\n\n1. Розіграти птаха з руки (Play a bird from your hand) — виберіть карту птаха, сплатіть її вартість у яйцях та їжі, розмістіть карту в одному зі своїх середовищ існування (habitat) та за бажанням активуйте властивість «ПРИ РОЗІГРАШІ» (WHEN PLAYED).\n2. Отримати їжу та активувати властивості лісових птахів (Gain Food and Activate Forest Bird Powers) — розмістіть жетон дії в лісовому ряду, візьміть жетони їжі з годівниці (birdfeeder) згідно з видимими гранями кубиків, а потім активуйте коричневі властивості ваших лісових птахів справа наліво.\n3. Відкласти яйця та активувати властивості птахів луків (Lay Eggs and Activate Grassland Bird Powers) — розмістіть жетон дії в ряду луків, візьміть яйця із запасу та розмістіть їх на своїх картах птахів у межах їхніх лімітів, після чого активуйте коричневі властивості лугових птахів справа наліво.\n4. Взяти карти птахів та активувати властивості птахів водно-болотних угідь (Draw Bird Cards and Activate Wetland Bird Powers) — розмістіть жетон дії в ряду водно-болотних угідь, візьміть карти з лотка для птахів (bird tray) або колоди, а потім активуйте коричневі властивості водно-болотних птахів справа наліво.",
+    "citations": [
+     {
+      "page": 4,
+      "quote": "During each round, players take turns—proceeding clockwise—until each player has used all of their available action cubes. Turn Structure On your turn, you will take 1 of 4 actions, as shown on the l…"
+     }
+    ]
+   },
+   "C": {
+    "text": "Під час свого ходу ви обираєте 1 із 4 доступних дій на вашому player mat (планшеті гравця, який показує чотири рядки дій і середовища, де ви розміщуєте свої кубики дій та керуєте птахами). Упродовж раунду гравці ходять за годинниковою стрілкою, доки кожен не використає всі свої action cubes (дерев'яні кубики, які гравці використовують, щоб позначати обрані дії на планшетах щогодини).\n\nВи можете виконати одну з таких дій: зіграти птаха з руки, отримати їжу та активувати лісових птахів, відкласти яйця та активувати степових птахів або взяти карти птахів і активувати болотних птахів.\n\nЩоб зіграти птаха, потрібно покласти кубик дій на відповідне місце, сплатити вартість в їжі та яйцях і розмістити птаха на habitats (трьох рядках на планшеті — лісі, степу та болоті, де розігруються птахи та виконуються дії). Дії отримання їжі, відкладання яєць та взяття карт проходять у 3 етапи: ви обираєте середовище на планшеті й ставите кубик на крайній лівий відкритий слот, рухаєте його справа наліво, активуючи коричневі здібності птахів у цьому рядку, а наприкінці залишаєте кубик край ліворуч.",
+    "citations": [
+     {
+      "page": 4,
+      "quote": "During each round, players take turns—proceeding clockwise—until each player has used all of their available action cubes."
+     },
+     {
+      "page": 4,
+      "quote": "On your turn, you will take 1 of 4 actions, as shown on the left side of your player mat:"
+     },
+     {
+      "page": 4,
+      "quote": "Play a bird from your hand Gain food and activate forest bird powers Lay eggs and activate grassland bird powers Draw bird cards and activate wetland bird powers"
+     },
+     {
+      "page": 4,
+      "quote": "To place a bird from your hand onto a habitat, place an action cube on the Play a Bird spot above where you will play the bird. Pay the bird’s food and egg cost, then place the bird on your mat, only…"
+     },
+     {
+      "page": 4,
+      "quote": "The Gain Food, Lay Eggs, and Draw Bird Cards actions follow the same 3-step process (numbers noted on player mat image, below): 1. Choose a habitat on your player mat and place an action cube on the …"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "hr_wingspan_03",
+  "game": "Wingspan",
+  "question": "Що таке 'cache' (кешувати) їжу у Wingspan і чи можна цю їжу потім витратити?",
+  "answers": {
+   "A": {
+    "text": "Cache – це коли ви кладете жетон їжі на карту пташки, тим самим зберігаючи його, і після цього його вже не можна витратити, він просто дає 1 переможний бал в кінці гри. Це означає, що жетон стає «запасом» і замість використання під час гри приносить очко підрахунку переможних балів, коли гра завершується.",
+    "citations": [
+     {
+      "page": 10,
+      "quote": "Cache: This refers to putting a food token on a bird (the bird is saving the food for later)."
+     },
+     {
+      "page": 10,
+      "quote": "You cannot spend that food token; instead, it’s worth 1 VP at end of game."
+     },
+     {
+      "page": 7,
+      "quote": "Once a food token is cached on a bird card, you cannot spend it."
+     },
+     {
+      "page": 7,
+      "quote": "Each token on the card at the end of the game is worth 1 point."
+     }
+    ]
+   },
+   "B": {
+    "text": "Кешувати (Cache) означає покласти жетон їжі на картку птаха, щоб зберегти його на потім, і цю їжу не можна буде витратити. Натомість кожен такий жетон на картці наприкінці гри приноситиме 1 переможне очко (VP).",
+    "citations": [
+     {
+      "page": 10,
+      "quote": "Cache: This refers to putting a food token on a bird (the bird is saving the food for later)."
+     },
+     {
+      "page": 10,
+      "quote": "You cannot spend that food token; instead, it’s worth 1 VP at end of game."
+     },
+     {
+      "page": 7,
+      "quote": "Once a food token is cached on a bird card, you cannot spend it."
+     },
+     {
+      "page": 7,
+      "quote": "Each token on the card at the end of the game is worth 1 point."
+     }
+    ]
+   },
+   "C": {
+    "text": "У грі Wingspan кешувати (cache) їжу означає покласти жетон їжі на карту птаха (птах заощаджує їжу на потім). Цю їжу не можна витрачати, натомість кожен такий жетон на карті приносить 1 очко наприкінці гри.",
+    "citations": [
+     {
+      "page": 10,
+      "quote": "Cache: This refers to putting a food token on a bird (the bird is saving the food for later). You cannot spend that food token; instead, it’s worth 1 VP at end of game. If you run out of food tokens,…"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "hr_wingspan_04",
+  "game": "Wingspan",
+  "question": "Для скількох гравців Wingspan, скільки триває партія і як перемогти?",
+  "answers": {
+   "A": {
+    "text": "Wingspan (колекціонування птахів, побудова двигуна) — це гра для 1-5 гравців. Точна тривалість партії не вказана в наданих уривках правил, але за фоновими даними вона становить від 70 хвилин. Переможцем стає гравець, який набере найбільшу кількість очок. На очки впливають птахи, бонусні карти, end-of-round goals (цілі наприкінці раунду, які приносять очки), яйця, покладена їжа та сховані птахи. У разі нічиєї перемагає той, хто має найбільше невикористаних жетонів їжі, а якщо нічия триває — гравці ділять перемогу.",
+    "citations": [
+     {
+      "page": 1,
+      "quote": "a competitive bird-collection, engine-building game for 1-5 players"
+     },
+     {
+      "page": 1,
+      "quote": "The winner is the player with the most points accumulated from birds, bonus cards, end-of-round goals, eggs, cached food, and tucked birds."
+     },
+     {
+      "page": 5,
+      "quote": "In the case of a tie, the player with the most unused food tokens wins."
+     },
+     {
+      "page": 5,
+      "quote": "If players are still tied, they share the victory."
+     }
+    ]
+   },
+   "B": {
+    "text": "Гра призначена для 1‑5 гравців. Тривалість партії в правилах не вказана, тому точний час гри не зазначений. Щоб виграти, треба набрати найбільше очок, які підраховуються за птахами, бонус‑картами, кінцево‑раундовими цілями (об’єкти, що оцінюються в кінці кожного раунду), яйцями, накопиченою їжею та захованими птахами; у разі нічиї переможцем стає гравець з найбільшою кількістю невикористаних жетонів їжі, а якщо й це однаково – перемога ділиться між ними.",
+    "citations": [
+     {
+      "page": 1,
+      "quote": "a competitive bird-collection, engine-building game for 1-5 players"
+     },
+     {
+      "page": 1,
+      "quote": "The winner is the player with the most points accumulated from birds, bonus cards, end-of-round goals, eggs, cached food, and tucked birds."
+     },
+     {
+      "page": 5,
+      "quote": "In the case of a tie, the player with the most unused food tokens wins."
+     },
+     {
+      "page": 5,
+      "quote": "If players are still tied, they share the victory."
+     }
+    ]
+   },
+   "C": {
+    "text": "Гра Wingspan розрахована на 1–5 гравців, а середня тривалість партії становить 70 хвилин, як зазначається на сайті BoardGameGeek. Переможцем стає гравець, який набирає найбільшу кількість очок, що накопичуються від птахів, бонусних карт, цілей раундів, яєць, кешованої їжі та схованих птахів.",
+    "citations": [
+     {
+      "page": 1,
+      "quote": "a competitive bird-collection, engine-building game for 1-5 players"
+     },
+     {
+      "page": 1,
+      "quote": "The winner is the player with the most points accumulated from birds, bonus cards, end-of-round goals, eggs, cached food, and tucked birds."
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "hr_wingspan_05",
+  "game": "Wingspan",
+  "question": "Ми обидва закінчили гру з однаковою кількістю очок. Хто перемагає?",
+  "answers": {
+   "A": {
+    "text": "У разі нічиєї за переможними очками перемагає той гравець, у якого залишилося найбільше невикористаних жетонів їжі (food tokens). Якщо ж у вас порівну і очок, і жетонів їжі, ви поділите перемогу між собою.",
+    "citations": [
+     {
+      "page": 5,
+      "quote": "The player who has the most points wins. In the case of a tie, the player with the most unused food tokens wins. If players are still tied, they share the victory."
+     }
+    ]
+   },
+   "B": {
+    "text": "У випадку рівності балів переможцем стає гравець, у якого залишилося більше невикористаних жетонів їжі; якщо навіть їх кількість однакова, перемога ділиться між гравцями.",
+    "citations": [
+     {
+      "page": 5,
+      "quote": "In the case of a tie, the player with the most unused food tokens wins."
+     },
+     {
+      "page": 5,
+      "quote": "If players are still tied, they share the victory."
+     }
+    ]
+   },
+   "C": {
+    "text": "У разі нічиєї перемагає гравець, який має найбільше невикористаних жетонів їжі (food tokens), що слугують ресурсами для оплати птахів або для вирішення нічиєї в кінці партії. Якщо ж за цією кількістю у вас знову нічия, то ви ділите перемогу на двох. Для довідки з неофіційних даних, ця гра розрахована на 1–5 гравців із часом партії близько 70 хвилин для віком від 10 років.",
+    "citations": [
+     {
+      "page": 5,
+      "quote": "In the case of a tie, the player with the most unused food tokens wins."
+     },
+     {
+      "page": 5,
+      "quote": "If players are still tied, they share the victory."
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "hr_wingspan_06",
+  "game": "Wingspan",
+  "question": "If I play a bird into a habitat, do the brown powers of the other birds in that row trigger?",
+  "answers": {
+   "A": {
+    "text": "No, the brown powers of the other birds in that row do not trigger when you play a bird. When you play a bird, which is an action where you place a bird from your hand onto your player mat by paying its cost and triggering only its 'when played' power, only that newly played bird's WHEN PLAYED (no color), powers that may be activated only when a bird is played and never again, will trigger. Other powers, including brown WHEN ACTIVATED (brown), powers that may be activated from right to left whenever you use the corresponding habitat action, not when playing a bird, are not used at that time.",
+    "citations": [
+     {
+      "page": 4,
+      "quote": "then place the bird on your mat, only triggering that bird’s “WHEN PLAYED” power (if any)."
+     },
+     {
+      "page": 6,
+      "quote": "Other powers (in brown and pink) are not used when the bird is played."
+     },
+     {
+      "page": 6,
+      "quote": "Playing a bird is the only action that does not activate a row of birds."
+     }
+    ]
+   },
+   "B": {
+    "text": "No, playing a bird into a habitat does not cause the brown powers of the other birds in that row to trigger. Playing a bird is the only action that does not activate a row of birds, and only the newly played bird’s “WHEN PLAYED” power can trigger at that moment, while brown (WHEN ACTIVATED) powers are not used when a bird is played.",
+    "citations": [
+     {
+      "page": 4,
+      "quote": "then place the bird on your mat, only triggering that bird’s “WHEN PLAYED” power (if any)."
+     },
+     {
+      "page": 6,
+      "quote": "Other powers (in brown and pink) are not used when the bird is played."
+     },
+     {
+      "page": 6,
+      "quote": "Playing a bird is the only action that does not activate a row of birds."
+     }
+    ]
+   },
+   "C": {
+    "text": "No, playing a bird into a habitat does not trigger the brown powers of the other birds in that row. When you play a bird from your hand, it is the only action that does not activate a row of birds, and it only triggers that specific bird's \"WHEN PLAYED\" power if it has one.",
+    "citations": [
+     {
+      "page": 6,
+      "quote": "4. If the bird has a power that reads, “WHEN PLAYED,” you may use that power. Other powers (in brown and pink) are not used when the bird is played. Playing a bird is the only action that does not ac…"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "hr_wingspan_07",
+  "game": "Wingspan",
+  "question": "Я хочу зіграти птаха в четвертий стовпчик ряду. Скільки яєць треба скинути і звідки їх брати? А якщо в другий?",
+  "answers": {
+   "A": {
+    "text": "Щоб зіграти птаха в четвертий стовпчик, вам потрібно скинути 2 яйця, а для другого стовпчика — 1 яйце. Ці яйця слід скидати з будь-яких птахів на вашому планшеті гравця (player mat) до запасу яєць (egg supply).",
+    "citations": [
+     {
+      "page": 6,
+      "quote": "1. Select a bird card in hand to play and place an action cube at the top of the column in which you will play the bird. Pay the corresponding egg cost (if any) by discarding eggs from any birds on y…"
+     }
+    ]
+   },
+   "B": {
+    "text": "Щоб зіграти птаха в четвертий стовпчик вашого **player mat** (дошки, де гравці керують своїми середовищами існування та де живуть птахи й їхні яйця), вам потрібно скинути 2 яйця. Якщо ж ви граєте птаха в другий стовпчик, достатньо скинути 1 яйце. Оплачуючи цей **egg cost** (кількість яєць, необхідну для розігрування птаха), ви маєте скинути яйця з будь-яких птахів на своїй дошці в запас яєць.",
+    "citations": [
+     {
+      "page": 6,
+      "quote": "Pay the corresponding egg cost (if any) by discarding eggs from any birds on your player mat."
+     },
+     {
+      "page": 6,
+      "quote": "To play a bird in column 2 or 3, you must discard 1 egg to the egg supply."
+     },
+     {
+      "page": 6,
+      "quote": "In columns 4 or 5, you must discard 2 eggs."
+     },
+     {
+      "page": 2,
+      "quote": "B. Discard the number of eggs from bird cards equal to the number of shown in the column where you want to/will place the bird."
+     }
+    ]
+   },
+   "C": {
+    "text": "Щоб зіграти птаха в четвертому стовпчику, треба скинути 2 яйця і можна взяти їх, відкидаючи яйця з будь‑яких птахів, які вже лежать на вашій ігровій панелі (player mat). Якщо ж ви граєте птаха у другому стовпчику, потрібно скинути 1 яйце і також можна використати яйця з будь‑яких птахів на вашій панелі.",
+    "citations": [
+     {
+      "page": 6,
+      "quote": "Pay the corresponding egg cost (if any) by discarding eggs from any birds on your player mat."
+     },
+     {
+      "page": 6,
+      "quote": "To play a bird in column 2 or 3, you must discard 1 egg to the egg supply."
+     },
+     {
+      "page": 6,
+      "quote": "In columns 4 or 5, you must discard 2 eggs."
+     },
+     {
+      "page": 2,
+      "quote": "B. Discard the number of eggs from bird cards equal to the number of shown in the column where you want to/will place the bird."
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "hr_wingspan_08",
+  "game": "Wingspan",
+  "question": "поясни мені ігрові терміни",
+  "answers": {
+   "A": {
+    "text": "Ось список основних ігрових термінів, які вам знадобляться під час гри:\n\n• **Карти птахів (bird cards)** — карти унікальних птахів, які ви збираєте та розігруєте у своєму заповіднику.\n• **Жетони їжі (food tokens)** — ресурси, доступні всім гравцям, які переважно використовуються для розігрування карт птахів.\n• **Кормушка (birdfeeder)** — спеціальна вежа для кубиків їжі, за допомогою якої гравці отримують жетони їжі.\n• **Планшет цілей (goal board)** — ігрове поле, на якому розміщуються цілі раундів для оцінювання досягнень гравців.\n• **Кубики дій (action cubes)** — маркери одного кольору, які гравці по черзі розміщують на планшеті для виконання ходів і підрахунку очок.\n• **Планшет гравця (player mat)** — особисте ігрове поле гравця, розділене на середовища існування, де розігруються птахи та виконуються дії.",
+    "citations": [
+     {
+      "page": 1,
+      "quote": "• Gain food tokens via custom dice in a birdfeeder dice tower"
+     },
+     {
+      "page": 1,
+      "quote": "• Expand your bird collection, drawing from hundreds of unique bird cards"
+     },
+     {
+      "page": 2,
+      "quote": "2. Supply. Place all food and egg tokens in the supply. These are tokens accessible to all players."
+     },
+     {
+      "page": 2,
+      "quote": "4. Goal board. Choose which type of goals you will play with, and place the goal board on the table with that side facing up:"
+     },
+     {
+      "page": 2,
+      "quote": "• 8 action cubes of one color"
+     },
+     {
+      "page": 4,
+      "quote": "OVERVIEW Wingspan is played over 4 rounds. During each round, players take turns—proceeding clockwise—until each player has used all of their available action cubes."
+     },
+     {
+      "page": 4,
+      "quote": "DESIGNER’S NOTE: Your first few turns will be very simple as you work to attract some birds to your aviary. You may even select the same action multiple times, which is absolutely allowed! More detai…"
+     }
+    ]
+   },
+   "B": {
+    "text": "Правила не містять окремого глосарія, але ось пояснення основних ігрових термінів.\n\nКожен гравець має Player mat (індивідуальний дошці, поділеній на середовища існування, де гравці розміщують птахів і виконують дії для розвитку свого заповідника).\n\nДля виконання ходів використовуються Action cubes (кубики, які гравці розміщують на своєму ігровому полі для виконання черги та дій, і загальна кількість яких зменшується в кожному раунді).\n\nУ заповідник ви будете викладати Bird cards (карти унікальних птахів, які розширюють ланцюжок комбінацій у вашому вольєрі та приносять очки наприкінці гри).\n\nЩоб здобути корм, використовується Birdfeeder (вежа для кубиків, яка використовується для кидання та утримання спеціальних кубиків корму, з яких гравці беруть ресурси під час дії здобуття їжі).\n\nТакож під час партії важливі End-of-round goals (цілі наприкінці раунду, що оцінюються після кожного раунду на основі птахів, яєць або середовищ існування для присудження очок) та Bonus cards (карти, які гравці залишають собі під час підготовки і які надають додаткові умови підрахунку очок наприкінці гри на основі певних типів птахів).",
+    "citations": []
+   },
+   "C": {
+    "text": "У правилах немає окремого розділу‑глосарію, який би пояснював усі терміни в одному місці, тому я підсумую їх на основі наведених фактів. \n\n**Bird cards** – це карти птахів, які додаються до вашої ланцюжка комбінацій у вольері (aviary) і приносять очки в кінці гри.\n**Action cubes** – кубики, які гравець ставить на свій player mat (особисту дошку) для виконання ходів; їх кількість зменшується кожного раунду.\n**Player mat** – індивідуальна дошка, розділена на habitats (середовища), куди розташовують птахів і виконують дії, розвиваючи вольєр.\n**Birdfeeder** – башенка для кидання і зберігання спеціальних кубиків їжі, з якої беруться ресурси під час дії «отримати їжу».\n**End‑of‑round goals** – цілі, які оцінюються в кінці кожного раунду за кількістю птахів, яєць або середовищ і дають додаткові очки.\n**Bonus cards** – карти, які залишаються у гравця під час підготовки і дають додаткові умови підрахунку очок у підсумковій фазі, залежно від типу птахів.",
+    "citations": []
+   }
+  }
+ },
+ {
+  "id": "hr_munchkin_01",
+  "game": "Манчкін",
+  "question": "Як почати гру?",
+  "answers": {
+   "A": {
+    "text": "Щоб розпочати гру, підготуйте необхідні компоненти та створіть своїх перших персонажів.\n\nУ грі можуть брати участь від трьох до шести осіб, і кожному знадобиться 10 фішок (монет, жетонів чи ще яких однакових предметів) для підрахунку рівнів. Розділіть усі карти на дві колоди — дверей та скарбів, перемішайте кожну з них окремо та роздайте кожному гравцеві по чотири карти з кожної колоди.\n\nКожен гравець починає гру людиною 1-го рівня без класу. Подивіться на вісім отриманих при роздачі карт: якщо серед них є карти раси чи класу, ви можете за бажанням зіграти по одній кожного виду, виклавши їх перед собою, а також викласти манатки (предмети спорядження).",
+    "citations": [
+     {
+      "page": 2,
+      "quote": "Грати можуть від трьох до шести осіб. Кожному гравцеві знадобляться 10 фішок (монет, жетонів чи ще яких однакових предметів) для підрахунку рівнів."
+     },
+     {
+      "page": 2,
+      "quote": "Розділи карти на дві колоди – две- рей та скарбів. Перемішай кожну з них окремо. Роздай гравцям по чотири карти з кожної колоди."
+     },
+     {
+      "page": 2,
+      "quote": "Кожен починає гру людиною 1-го рівня без класу. Ги-ги... Подивись на вісім карт, отримані при роздачі. Якщо у тебе є карти раси чи класу, можеш за бажанням зіграти по одній кожного виду, виклавши їх …"
+     }
+    ]
+   },
+   "B": {
+    "text": "Для початку гри визначте першого гравця кидком кубика або суперечкою. Гра розрахована на від трьох до шести осіб, і кожен починає людиною 1-го рівня (основний показник крутості персонажа, який відстежується за допомогою 10 фішок і стартує з 1-го) без класу. Кожному учаснику знадобляться 10 фішок для підрахунку рівнів.\n\nПідготуйте карти, розділивши їх на дві колоди – дверей та скарбів (друга основна колода карти, яка використовується для отримання манаток та нагород на початку гри), та перемішайте кожну окремо. Після цього роздайте гравцям по чотири карти з кожної колоди. Колода дверей – це одна з двох основних колод карти, з якої гравці беруть карти під час виламування дверей та налаштування на початку гри.\n\nПодивіться на отримані під час роздачі вісім карт. Якщо у вас є карти раси чи класу, можете за бажанням викласти по одній кожного виду перед собою. Окрім цього, якщо у вас є манатки (предмети екіпірування та спорядження, які гравець може викласти перед собою на стіл під час підготовки), ви також можете зіграти їх на початку гри.",
+    "citations": [
+     {
+      "page": 2,
+      "quote": "Кожному гравцеві знадобляться 10 фішок (монет, жетонів чи ще яких однакових предметів) для підрахунку рівнів."
+     },
+     {
+      "page": 2,
+      "quote": "Розділи карти на дві колоди – две- рей та скарбів. Перемішай кожну з них окремо."
+     },
+     {
+      "page": 2,
+      "quote": "Роздай гравцям по чотири карти з кожної колоди."
+     },
+     {
+      "page": 2,
+      "quote": "Кожен починає гру людиною 1-го рівня без класу."
+     },
+     {
+      "page": 2,
+      "quote": "Подивись на вісім карт, отримані при роздачі. Якщо у тебе є карти раси чи класу, можеш за бажанням зіграти по одній кожного виду, виклавши їх перед собою."
+     },
+     {
+      "page": 2,
+      "quote": "Якщо у тебе є манатки (с. 9), також можеш їх зіграти."
+     },
+     {
+      "page": 2,
+      "quote": "Визначте, хто ходитиме першим: киньте кубик, посперечайтеся про ре- зультат"
+     }
+    ]
+   },
+   "C": {
+    "text": "Перш за все, гра підходить для 3‑6 гравців. Кожному гравцю треба підготувати 10 фішок для відстеження рівня і розділити карти на дві колоди — колоду дверей (для виламування дверей) і колоду скарбів (для манаток) та перемішати їх окремо. Потім роздайте кожному по чотири карти з кожної колоди і огляньте отримані вісім карт: якщо є карти раси чи класу, їх можна викласти по одній перед собою; якщо є манатки, їх теж можна розкласти на початку гри. Кожен гравець стартує як людина 1‑го рівня без класу. Нарешті, визначте, хто ходитиме першим, кинутим кубик або домовившись про результат.",
+    "citations": [
+     {
+      "page": 2,
+      "quote": "Грати можуть від трьох до шести осіб."
+     },
+     {
+      "page": 2,
+      "quote": "Кожному гравцеві знадобляться 10 фішок (монет, жетонів чи ще яких однакових предметів) для підрахунку рівнів."
+     },
+     {
+      "page": 2,
+      "quote": "Розділи карти на дві колоди – две- рей та скарбів. Перемішай кожну з них окремо."
+     },
+     {
+      "page": 2,
+      "quote": "Роздай гравцям по чотири карти з кожної колоди."
+     },
+     {
+      "page": 2,
+      "quote": "Кожен починає гру людиною 1-го рівня без класу."
+     },
+     {
+      "page": 2,
+      "quote": "Подивись на вісім карт, отримані при роздачі. Якщо у тебе є карти раси чи класу, можеш за бажанням зіграти по одній кожного виду, виклавши їх перед собою."
+     },
+     {
+      "page": 2,
+      "quote": "Якщо у тебе є манатки (с. 9), також можеш їх зіграти."
+     },
+     {
+      "page": 2,
+      "quote": "Визначте, хто ходитиме першим: киньте кубик, посперечайтеся про ре- зультат"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "hr_munchkin_02",
+  "game": "Манчкін",
+  "question": "Як ходити свій хід у грі Манчкін?",
+  "answers": {
+   "A": {
+    "text": "У грі Манчкін, де учасники змагаються за досягнення 10-го рівня, перемагаючи потвор та збираючи скарби, гравці ходять по черзі, і після завершення ходу право передається гравцеві зліва.\n\n**Початок та перша фаза ходу:**\n* Перед активними діями можна зіграти карти, вдягнути чи зняти манатки — карти зброї, броні та магічних речей, які гравець несе перед собою або використовує для підвищення бойової сили, помінятися ними або продати за рівні.\n* Перша фаза починається з виламування дверей, для чого відкривається верхня карта відповідної колоди.\n* Якщо там з'явилася потвора, почнеться бій — сутичка з потворою, де порівнюється бойова сила гравця та монстра для визначення перемоги чи втечі.\n* Коли випадає прокляття, воно діє одразу та вирушає у відбій.\n* Будь-яку іншу карту можна одразу зіграти або взяти в руку.\n\n**Кінець ходу:**\nНаприкінці ходу слід перевірити кількість карт у руці: якщо їх більше п'яти, зайві потрібно зіграти, віддати або скинути.\n\nПравила не дають повного опису всіх наступних фаз ходу після виламування дверей, таких як обшук кімнати чи пошук неприємностей, оскільки в тексті наведено лише деталі початку ходу та першої фази.",
+    "citations": [
+     {
+      "page": 2,
+      "quote": "Гравці ходять по черзі, кожен хід має декілька фаз. Коли перший гравець закінчує хід, наступним ходить гравець зліва від нього і так далі."
+     },
+     {
+      "page": 2,
+      "quote": "На початку ходу можна зіграти карти, «вдягнути» або «зняти» манатки, помінятися ними з іншими гравцями та продати манатки за рівні."
+     },
+     {
+      "page": 2,
+      "quote": "1) Виламуй двері Відкрий верхню карту з колоди дверей."
+     },
+     {
+      "page": 2,
+      "quote": "Якщо це потвора, тобі доведеться з нею битися (див. с. 4 ) . Перш ніж рухатися далі, треба закінчити бій."
+     },
+     {
+      "page": 2,
+      "quote": "Якщо це прокляття (див. с. 11), воно спрацьовує негайно (коли має силу) і скидається у відбій."
+     },
+     {
+      "page": 2,
+      "quote": "Якщо ти витяг якусь іншу карту, можеш забрати її в руку або одразу ж зіграти."
+     },
+     {
+      "page": 3,
+      "quote": "Якщо наприкінці ходу в тебе у руці більше п’яти карт, зіграй зайві або віддай їх гравцеві з найнижчим рівнем."
+     }
+    ]
+   },
+   "B": {
+    "text": "Ваш хід починається з того, що ви граєте карти, «вдягаєте» або «знімаєте» манатки (карти зброї, броні та магічних речей), можете обміняти їх з іншими гравцями або продати за рівні, і це робиться на початку вашого ходу. Потім у першій фазі ви виламуєте двері, відкривши верхню карту з колоди дверей; якщо це потвора, одразу вступаєте в бій (сутичка з монстром), якщо прокляття — воно спрацьовує негайно і відходить у відбій, а інша карта може бути взята в руку або зіграна одразу. Після завершення всіх фаз (які включають подальші дії, не описані в наведених фактах) ви закінчуєте хід, і якщо у вас у руці більше п’яти карт, зайві треба зіграти, передати або скинути, а наступним ходить гравець зліва.",
+    "citations": [
+     {
+      "page": 2,
+      "quote": "Гравці ходять по черзі, кожен хід має декілька фаз. Коли перший гравець закінчує хід, наступним ходить гравець зліва від нього і так далі."
+     },
+     {
+      "page": 2,
+      "quote": "На початку ходу можна зіграти карти, «вдягнути» або «зняти» манатки, помінятися ними з іншими гравцями та продати манатки за рівні."
+     },
+     {
+      "page": 2,
+      "quote": "1) Виламуй двері Відкрий верхню карту з колоди дверей."
+     },
+     {
+      "page": 2,
+      "quote": "Якщо це потвора, тобі доведеться з нею битися (див. с. 4 ) . Перш ніж рухатися далі, треба закінчити бій."
+     },
+     {
+      "page": 2,
+      "quote": "Якщо це прокляття (див. с. 11), воно спрацьовує негайно (коли має силу) і скидається у відбій."
+     },
+     {
+      "page": 2,
+      "quote": "Якщо ти витяг якусь іншу карту, можеш забрати її в руку або одразу ж зіграти."
+     },
+     {
+      "page": 3,
+      "quote": "Якщо наприкінці ходу в тебе у руці більше п’яти карт, зіграй зайві або віддай їх гравцеві з найнижчим рівнем."
+     }
+    ]
+   },
+   "C": {
+    "text": "Твій хід складається з кількох послідовних етапів, починаючи з підготовки і закінчуючи перевіркою кількості карт на руках.\n\n1. Підготовка та необов'язкові дії. На початку ходу ти можеш зіграти карти, «вдягнути» або «зняти» манатки (предмети спорядження), помінятися ними з іншими гравцями та продати їх за рівні. Якщо ви граєте за правилами швидкої гри, перед цим можна виконати нульову фазу — витягнути одну карту дверей втемну та зіграти її за бажанням.\n2. Виламуй двері. Відкрий верхню карту з колоди дверей. Якщо це потвора, тобі доведеться вступити з нею в бій. Якщо це прокляття, воно спрацьовує негайно і скидається у відбій. Якщо витягнуто будь-яку іншу карту, ти можеш одразу забрати її в руку або зіграти.\n3. Бій з потворою. Порівняй свою бойову силу (рівень плюс модифікатори від манаток та інших карт) із бойовою силою потвори. Якщо ти не можеш здолати її самотужки, ти можеш попросити одного гравця про допомогу та запропонувати йому хабар (наприклад, частину скарбів або манатки). Під час бою не можна змінювати чи обмінювати манатки, але можна використовувати одноразові манатки з руки. Якщо твоя бойова сила вища, ти перемагаєш, але перед остаточним отриманням нагороди слід дати іншим гравцям десь 2,6 секунди на роздуми, аби заперечити твою перемогу. За перемогу ти знищуєш потвору, отримуєш рівень (або два за надзвичайно капосних потвор) та тягнеш скарби у темну, якщо бився сам, або у відкриту, якщо тобі допомагали.\n4. Роздача слонів. Наприкінці ходу перевір кількість карт у своїй руці: якщо їх більше п'яти, зайві карти треба зіграти або віддати гравцеві з найнижчим рівнем, а якщо найнижчий рівень у тебе самого — просто скинути.",
+    "citations": [
+     {
+      "page": 2,
+      "quote": "На початку ходу можна зіграти карти, «вдягнути» або «зняти» манатки, помінятися ними з іншими гравцями та продати манатки за рівні. Коли ти вре- шті наведеш лад із картами, переходь до першої фази. 1…"
+     },
+     {
+      "page": 3,
+      "quote": "Якщо наприкінці ходу в тебе у руці більше п’яти карт, зіграй зайві або віддай їх гравцеві з найнижчим рівнем. Якщо найнижчий рівень у кількох гравців, розділи між ними карти якомога рівно, але сам ви…"
+     },
+     {
+      "page": 3,
+      "quote": "Бій У бою з потворою порівняй її «бойову силу» зі своєю. Бойова сила — це рівень плюс всі модифіка- тори — позитивні чи негативні — від манаток та інших карт. Якщо бойова сила потвори така сама, що й…"
+     },
+     {
+      "page": 3,
+      "quote": "Одноразові манатки, такі як зілля, можна грати безпосередньо з руки під час бою. Також можна ви- користовувати одноразові манатки, які вже введено до гри. Після бою скинь використані одноразові карти…"
+     },
+     {
+      "page": 3,
+      "quote": "Під час бою ти не можеш красти, продавати, одягати, знімати чи обмі- нювати манатки або грати їх з руки (окрім одноразових)."
+     },
+     {
+      "page": 3,
+      "quote": "Якщо ти переміг — скинь карту потвори разом із усіма підсилюва- чами та одноразовими манатками, а потім тягни скарби (див. с. 7). Май на увазі: інші гравці можуть зіграти на тебе прокляття або викори…"
+     },
+     {
+      "page": 3,
+      "quote": "Якщо ти не здатний здолати потвору сам на сам, ти можеш по- просити будь-якого гравця тобі допомогти. Якщо той відмовиться, можеш просити іншого, аж доки всі тобі не відмовлять або хтось не по- годит…"
+     },
+     {
+      "page": 4,
+      "quote": "Витягуй скарби втемну, якщо убив потвору самостійно, і у відкриту, якщо хтось допомагав тобі в бою."
+     },
+     {
+      "page": 7,
+      "quote": "Щоб гра йшла швидше, можна додати до ходу нульову фазу — «Підслухай під дверима». На початку свого ходу витягни одну карту дверей втемну. Можеш її зіграти, якщо хочеш. Потім наведи лад з картами і ви…"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "hr_munchkin_03",
+  "game": "Манчкін",
+  "question": "Що таке «манатки» і чим вони відрізняються від інших карт?",
+  "answers": {
+   "A": {
+    "text": "Манатки — це спорядження та предмети з назвою, силою, розміром та вартістю в золотих монетах, які гравець несе перед собою на столі для збільшення бойової сили або продажу. Чим саме манатки відрізняються від інших карт у правилах гри не сформуıldовано окремим списком відмінностей, окрім специфічних умов їхнього носіння, обміну та продажу.\n\nКожна карта манатки в руці не враховується, доки ви її не зіграєте, після чого ви починаєте її «нести». Ви можете нести скільки завгодно дрібних манаток, якими вважаються всі предмети без позначки про великий розмір, але велику манатку можна мати лише одну. Просто так скинути велику манатку у відбій, щоб замінити її іншою, заборонено. Ті предмети, які ви тимчасово не використовуєте, потрібно повернути горизонтально для огляду.\n\nЕкіпіровку заборонено змінювати під час бою чи втечі. Проте ви можете будь-коли мінятися манатками зі столу з суперниками, якщо не перебуваєте в бою. Крім того, під час свого ходу дозволено скинути манатки на суму не менше ніж 1000 золотих, щоб отримати один рівень.",
+    "citations": [
+     {
+      "page": 5,
+      "quote": "Кожна манатка має свою назву, силу, розмір та вартість у золотих монетах."
+     },
+     {
+      "page": 5,
+      "quote": "Карта манатки у тебе в руці не враховується допоки ти її не зіграєш, відтоді ти її «несеш»."
+     },
+     {
+      "page": 5,
+      "quote": "Ти можеш нести скільки завгодно дрібних манаток, але тільки одну велику."
+     },
+     {
+      "page": 5,
+      "quote": "Всі манатки, на яких не написано, що вони великі, вва- жаються дрібними."
+     },
+     {
+      "page": 5,
+      "quote": "Не можна просто так скинути у відбій велику манатку, щоб зіграти іншу."
+     },
+     {
+      "page": 5,
+      "quote": "Манатки, які не використовуєш, поверни горизонтально, аби їх було видно."
+     },
+     {
+      "page": 5,
+      "quote": "Заборонено змінювати екіпі- ровку під час бою чи втечі."
+     },
+     {
+      "page": 5,
+      "quote": "Обмін: можна мінятися манатками з столу (але не іншими картами) з суперниками. Мінятися можна будь- коли, якщо тільки ти не в бою."
+     },
+     {
+      "page": 5,
+      "quote": "Під час свого ходу ти можеш скинути у відбій манатки на суму не менше ніж 1000 золотих і отримати за це один рівень."
+     }
+    ]
+   },
+   "B": {
+    "text": "Манатки — це спорядження (предмети), які мають власну назву, силу, розмір та вартість у золотих монетах, і призначені для того, щоб викладати їх перед собою на стіл та збільшувати свою бойову силу.\n\nВід інших карт у грі манатки відрізняються кількома важливими правилами:\n- На відміну від звичайних карт у руці, які можна тримати в будь-якій кількості (до кінця ходу), або карт раси та класу, манатки викладаються на стіл і вважаються такими, що ти їх «несеш».\n- Серед манаток є дрібні та великі: ти можеш нести скільки завгодно дрібних, але зазвичай лише одну велику манатку.\n- Якщо манатка не використовується через обмеження або схожі предмети, її не скидають, а повертають горизонтально — ти її все ще несеш, але вона не дає бонусів.\n- Манатки не можна просто так скинути у відбій «просто так», натомість їх можна продати під час свого ходу (на суму від 1000 золотих, щоб отримати рівень) або обмінятися ними з іншими гравцями поза боєм.",
+    "citations": [
+     {
+      "page": 5,
+      "quote": "Кожна манатка має свою назву, силу, розмір та вартість у золотих монетах. Карта манатки у тебе в руці не враховується допоки ти її не зіграєш, відтоді ти її «несеш»."
+     },
+     {
+      "page": 5,
+      "quote": "Ти можеш нести скільки завгодно дрібних манаток, але тільки одну велику."
+     },
+     {
+      "page": 5,
+      "quote": "Не можна скидати манатки у відбій «просто так». Ти можеш продати їх, щоб отримати рівень, або віддати тому, хто захоче."
+     },
+     {
+      "page": 5,
+      "quote": "Обмін: можна мінятися манатками зі столу (але не іншими картами) з суперниками. Мінятися можна будь- коли, якщо тільки ти не в бою."
+     },
+     {
+      "page": 5,
+      "quote": "Продаж: Під час свого ходу ти можеш скинути у відбій манатки на суму не менше ніж 1000 золотих і отримати за це один рівень."
+     },
+     {
+      "page": 6,
+      "quote": "Поверни такі манатки горизонтально. Ти їх несеш, але не використовуєш."
+     }
+    ]
+   },
+   "C": {
+    "text": "«Манатки» — це спеціальні карти‑спорядження, які мають назву, силу, розмір і вартість у золотих монетах і розташовуються перед гравцем на столі, щоб підвищити його бойову міць або їх можна продати за рівень. На відміну від звичайних карт, їх не враховують у руці, доки ви їх не зіграєте, а після цього вони «носяться» на столі; можна носити будь‑скільки дрібних (не позначених як великі) манаток, але лише одну велику; великі манатки не можна просто скинути в відбій, щоб зіграти іншу; їх можна продавати під час свого ходу за суму ≥ 1000 золотих і отримати рівень; обмінюватися ними з іншими гравцями можна лише коли ви не в бою; і, нарешті, змінювати екіпіровку (тобто манатки) під час бою чи втечі заборонено.",
+    "citations": [
+     {
+      "page": 5,
+      "quote": "Кожна манатка має свою назву, силу, розмір та вартість у золотих монетах."
+     },
+     {
+      "page": 5,
+      "quote": "Карта манатки у тебе в руці не враховується допоки ти її не зіграєш, відтоді ти її «несеш»."
+     },
+     {
+      "page": 5,
+      "quote": "Ти можеш нести скільки завгодно дрібних манаток, але тільки одну велику."
+     },
+     {
+      "page": 5,
+      "quote": "Всі манатки, на яких не написано, що вони великі, вва- жаються дрібними."
+     },
+     {
+      "page": 5,
+      "quote": "Не можна просто так скинути у відбій велику манатку, щоб зіграти іншу."
+     },
+     {
+      "page": 5,
+      "quote": "Заборонено змінювати екіпі- ровку під час бою чи втечі."
+     },
+     {
+      "page": 5,
+      "quote": "Обмін: можна мінятися манатками з столу (але не іншими картами) з суперниками. Мінятися можна будь- коли, якщо тільки ти не в бою."
+     },
+     {
+      "page": 5,
+      "quote": "Під час свого ходу ти можеш скинути у відбій манатки на суму не менше ніж 1000 золотих і отримати за це один рівень."
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "hr_munchkin_04",
+  "game": "Манчкін",
+  "question": "Як перемогти в Манчкін і як отримати останній рівень?",
+  "answers": {
+   "A": {
+    "text": "Щоб здобути перемогу в грі, треба першим досягти 10-го рівня, що є показником крутості героя. Для цього необхідно перемогти в бою монстра з колоди дверей — потвору, адже отримати завітний десятий рівень можна лише вбивши її або використавши виключні карти. При цьому купити його за золото не дозволяється.",
+    "citations": [
+     {
+      "page": 2,
+      "quote": "4. Щоб досягти 10-го рівня, необхідно вбити потвору."
+     },
+     {
+      "page": 2,
+      "quote": "Перемагає той, хто першим досягне 10-го рівня."
+     },
+     {
+      "page": 2,
+      "quote": "Отримати цей рівень можна лише коли ти вбив потвору (або в тебе завалялися виключні карти, що дозволяють виграти іншим чином)."
+     },
+     {
+      "page": 5,
+      "quote": "Не можна купити собі 10-й рівень."
+     }
+    ]
+   },
+   "B": {
+    "text": "Щоб виграти в Манчкін, треба першим досягти 10‑го рівня, а 10‑й рівень можна отримати лише вбивши потвору або використавши виключні карти, бо його не можна купити. Рівень – це показник сили вашого героя, а потвора – монстр з колоди дверей, який треба перемогти, щоб підняти рівень.",
+    "citations": [
+     {
+      "page": 2,
+      "quote": "4. Щоб досягти 10-го рівня, необхідно вбити потвору."
+     },
+     {
+      "page": 2,
+      "quote": "Перемагає той, хто першим досягне 10-го рівня."
+     },
+     {
+      "page": 2,
+      "quote": "Отримати цей рівень можна лише коли ти вбив потвору (або в тебе завалялися виключні карти, що дозволяють виграти іншим чином)."
+     },
+     {
+      "page": 5,
+      "quote": "Не можна купити собі 10-й рівень."
+     }
+    ]
+   },
+   "C": {
+    "text": "Щоб перемогти у грі, потрібно першим досягти 10-го рівня. Перемагає той, хто першим досягне 10-го рівня. Отримати цей рівень можна лише коли ти вбив потвору (або в тебе завалялися виключні карти, що дозволяють виграти іншим чином). Щоб досягти 10-го рівня, необхідно вбити потвору. Ти отримуєш рівень, коли вбиваєш потвору або внаслідок дії карт.",
+    "citations": [
+     {
+      "page": 2,
+      "quote": "Щоб досягти 10-го рівня, необхідно вбити потвору."
+     },
+     {
+      "page": 2,
+      "quote": "Перемагає той, хто першим досягне 10-го рівня. Отримати цей рівень можна лише коли ти вбив потвору (або в тебе завалялися виключні карти, що дозволяють виграти іншим чином)."
+     },
+     {
+      "page": 4,
+      "quote": "Ти отримуєш рівень, коли вбиваєш потвору або внаслідок дії карт."
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "hr_munchkin_05",
+  "game": "Манчкін",
+  "question": "Чи можна під час бою змінити екіпіровку, продати манатку чи обміняти її з іншим гравцем?",
+  "answers": {
+   "A": {
+    "text": "Під час бою не можна змінювати екіпіровку, продавати чи обмінювати манатки. Бій — це процес протистояння потворі, під час якого діють жорсткі обмеження на маніпуляції з картами та спорядженням, а манатки — це спорядження та речі гравця, які мають обмеження на використання під час бою та інших фаз гри. Окрім того, заборонено змінювати екіпіровку і в разі втечі.",
+    "citations": [
+     {
+      "page": 3,
+      "quote": "Під час бою ти не можеш красти, продавати, одягати, знімати чи обмі- нювати манатки або грати їх з руки (окрім одноразових)."
+     },
+     {
+      "page": 5,
+      "quote": "Заборонено змінювати екіпіровку під час бою чи втечі."
+     }
+    ]
+   },
+   "B": {
+    "text": "Ні, під час бою не можна змінювати екіпіровку, продавати манатки чи обмінюватися ними з іншими гравцями. Правила забороняють будь-які маніпуляції зі спорядженням у цей час.",
+    "citations": [
+     {
+      "page": 3,
+      "quote": "Під час бою ти не можеш красти, продавати, одягати, знімати чи обмінювати манатки або грати їх з руки (окрім одноразових)."
+     },
+     {
+      "page": 5,
+      "quote": "Заборонено змінювати екіпіровку під час бою чи втечі."
+     }
+    ]
+   },
+   "C": {
+    "text": "Ні, під час бою не можна ні змінювати екіпіровку, ні продавати, ні обмінювати манатки.",
+    "citations": [
+     {
+      "page": 3,
+      "quote": "Під час бою ти не можеш красти, продавати, одягати, знімати чи обмі- нювати манатки або грати їх з руки (окрім одноразових)."
+     },
+     {
+      "page": 5,
+      "quote": "Заборонено змінювати екіпіровку під час бою чи втечі."
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "hr_munchkin_06",
+  "game": "Манчкін",
+  "question": "Що відбувається, якщо я не можу перемогти потвору сам: чи можна покликати на допомогу, що буде, якщо ніхто не допоможе, і що втрачаю, коли потвора мене спіймала?",
+  "answers": {
+   "A": {
+    "text": "Якщо ти не можеш сам здолати потвору, ти можеш попросити іншого гравця допомогти, додаючи його бойову силу до своєї. Допомогти може лише один гравець, а якщо перший відмовиться, можна звертатися до інших, доки хтось не погодиться або всі не відкажуть. Якщо ж ніхто не допоможе або навіть спільних зусиль недостатньо, ти змушений тікати і кинути кубик: 5 і більше – успішна втеча, менше – потвора тебе спіймає. У разі, коли потвора спіймає гравця, вона завдає шкоду згідно зі своєю картою, а наслідки можуть включати втрату манатки, кількох рівнів або навіть смерть.",
+    "citations": [
+     {
+      "page": 3,
+      "quote": "Якщо ти не здатний здолати потвору сам на сам, ти можеш по- просити будь-якого гравця тобі допомогти."
+     },
+     {
+      "page": 3,
+      "quote": "Якщо той відмовиться, можеш просити іншого, аж доки всі тобі не відмовлять або хтось не по- годиться допомагати."
+     },
+     {
+      "page": 3,
+      "quote": "Лише один гравець може тобі допомогти, до- давши свою бойову силу до твоєї."
+     },
+     {
+      "page": 4,
+      "quote": "Якщо ніхто тобі не допоміг… або хтось хотів допомогти, але інші манчкіни все так підлаштували, що ви й удвох не можете перемогти… ти маєш тікати."
+     },
+     {
+      "page": 4,
+      "quote": "Якщо потвора тебе спіймала, вона напаскудить тобі так, як написано на її карті."
+     },
+     {
+      "page": 4,
+      "quote": "Ти можеш втратити манатку чи кілька рівнів, або навіть померти."
+     },
+     {
+      "page": 4,
+      "quote": "Кинь кубик. Випало 5 і більше - ти накивав п’ятами."
+     }
+    ]
+   },
+   "B": {
+    "text": "Якщо ви не можете перемогти потвору (головний ворог, з яким гравець б'ється під час ходу; перемога приносить рівні та скарби, а поразка вимагає втечі або завдає шкоди) самотужки, ви можете попросити про допомогу будь-якого іншого учасника. У бою вам може допомагати лише один **помічник** (інший гравець, якого можна покликати на допомогу в бій, щоб додати його бойову силу до своєї та спільно здолати потвору), додаючи свою **бойову силу** (сума рівня гравця та всіх модифікаторів від манаток та інших карт, яка порівнюється з силою потвори для визначення перемоги чи поразки) до вашої. Якщо перший кандидат відмовляється, дозволено звертатися до інших, доки хтось не погодиться або всі не відмовлятимуть. На знак подяки ви можете пообіцяти помічнику будь-які свої манатки (карти спорядження та предметів) або заздалегідь узгоджену частину здобичі.\n\nЯкщо ж ніхто не відгукнувся або спільних зусиль із помічником бракує для перемоги, доведеться **накивати п’ятами (втеча)** — дію, яку виконає гравець у разі поразки чи відсутності допомоги, кидаючи кубик для порятунку від потвори. Для цього слід кинути кубик: результат 5 або більше означає успішний порятунок. \n\nКоли потвора спіймала вас через невдалу втечу, вона завдасть шкоди згідно з інструкцією на своїй карті. Зокрема, внаслідок цього ви ризикуєте втратити манатку, кілька рівнів або навіть загинути.",
+    "citations": [
+     {
+      "page": 3,
+      "quote": "Якщо ти не здатний здолати потвору сам на сам, ти можеш по- просити будь-якого гравця тобі допомогти."
+     },
+     {
+      "page": 3,
+      "quote": "Якщо той відмовиться, можеш просити іншого, аж доки всі тобі не відмовлять або хтось не по- годиться допомагати."
+     },
+     {
+      "page": 3,
+      "quote": "Лише один гравець може тобі допомогти, до- давши свою бойову силу до твоєї."
+     },
+     {
+      "page": 3,
+      "quote": "Ти можеш пропонувати помічнику будь-які манатки, що є в тебе у грі, або будь- яку кількість здобичі від потвори. Якщо ти пропонуєш йому частину скарбів потвори, ви маєте заздале- гідь погодитися, як …"
+     },
+     {
+      "page": 4,
+      "quote": "Якщо ніхто тобі не допоміг… або хтось хотів допомогти, але інші манчкіни все так підлаштували, що ви й удвох не можете перемогти… ти маєш тікати."
+     },
+     {
+      "page": 4,
+      "quote": "Якщо потвора тебе спіймала, вона напаскудить тобі так, як написано на її карті."
+     },
+     {
+      "page": 4,
+      "quote": "Ти можеш втратити манатку чи кілька рівнів, або навіть померти."
+     },
+     {
+      "page": 4,
+      "quote": "Кинь кубик. Випало 5 і більше - ти накивав п’ятами."
+     }
+    ]
+   },
+   "C": {
+    "text": "Якщо ти не можеш здолати потвору сам на сам, ти можеш попросити будь-якого гравця тобі допомогти. Лише один гравець може тобі допомогти, додавши свою бойову силу до твоєї, і ти можеш пропонувати йому будь-які манатки, що є в тебе у грі, або будь-яку кількість здобичі від потвори. Якщо всі відмовляться допомагати або інші манчкіни підлаштують усе так, що ви й удвох не зможете перемогти, тобі доведеться тікати. Для втечі потрібно кинути кубик: якщо випало 5 і більше, ти накивав п'ятами, а інакше потвора тебе спіймає. Якщо потвора тебе спіймала, вона напаскудить тобі так, як написано на її карті, через що ти можеш втратити манатку чи кілька рівнів, або навіть померти.",
+    "citations": [
+     {
+      "page": 3,
+      "quote": "Якщо ти не здатний здолати потвору сам на сам, ти можеш попросити будь-якого гравця тобі допомогти. Якщо той відмовиться, можеш просити іншого, аж доки всі тобі не відмовлять або хтось не погодиться …"
+     },
+     {
+      "page": 4,
+      "quote": "Якщо ніхто тобі не допоміг… або хтось хотів допомогти, але інші манчкіни все так підлаштували, що ви й удвох не можете перемогти… ти маєш тікати."
+     },
+     {
+      "page": 4,
+      "quote": "Якщо потвора тебе спіймала, вона напаскудить тобі так, як написано на її карті. Ти можеш втратити манатку чи кілька рівнів, або навіть померти."
+     },
+     {
+      "page": 4,
+      "quote": "Кинь кубик. Випало 5 і більше - ти накивав п’ятами. Деякі магічні причандали допомагають або заважають тікати. А декотрі потвори такі моторні, що додатково ускладнюють твій кидок."
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "hr_munchkin_07",
+  "game": "Манчкін",
+  "question": "Що таке «роздача слонів» і коли вона відбувається?",
+  "answers": {
+   "A": {
+    "text": "«Роздача слонів» — це назва фази, яка контролює кількість карт у вашій руці, щоб в кінці ходу їх не було більше п’яти. Вона запускається саме в кінці вашого ходу, одразу після того, як ви завершили всі інші дії в цьому ході.",
+    "citations": [
+     {
+      "page": 3,
+      "quote": "4) Роздача слонів Якщо наприкінці ходу в ти у руці більше п’яти карт, зіграй зайві або віддай їх гравцеві з найнижчим рівнем."
+     },
+     {
+      "page": 3,
+      "quote": "Якщо наприкінці ходу в ти у руці більше п’яти карт, зіграй зайві або віддай їх гравцеві з найнижчим рівнем."
+     }
+    ]
+   },
+   "B": {
+    "text": "«Роздача слонів» — це фаза наприкінці ходу, яка регулює кількість карт у руці гравця. Якщо наприкінці ходу в тебе у руці більше п’яти карт, зіграй зайві або віддай їх гравцеві з найнижчим рівнем. Якщо найнижчий рівень у кількох гравців, розділи між ними карти якомога рівно, але сам виріши, кому дістанеться більше. Якщо найнижчий рівень саме в тебе, просто скинь зайві карти. Мертві герої не можуть отримувати карти під час роздачі слонів.",
+    "citations": [
+     {
+      "page": 3,
+      "quote": "Якщо наприкінці ходу в тебе у руці більше п’яти карт, зіграй зайві або віддай їх гравцеві з найнижчим рівнем. Якщо найнижчий рівень у кількох гравців, розділи між ними карти якомога рівно, але сам ви…"
+     },
+     {
+      "page": 4,
+      "quote": "Мертві герої не можуть отримувати карти (навіть під час роздачі слонів) і не отримують рівнів."
+     }
+    ]
+   },
+   "C": {
+    "text": "«Роздача слонів» — це фаза наприкінці ходу, що регулює кількість карт у руці гравця. Під час неї потрібно перевірити свою руку — карти, що є у гравця і поки що не беруть участі у грі; наприкінці ходу в руці може залишатися не більше п’яти карт. Якщо карт більше п’яти, зайві слід зіграти або віддати гравцеві з найнижчим рівнем. Коли найнижчий рівень у кількох гравців, карти ділять між ними якомога рівно, самостійно вирішуючи, кому дістанеться більше. Якщо ж найнижчий рівень у вас самого, зайві карти просто скидаються. Після завершення цієї фази хід — послідовність фаз, яку виконує кожен гравець по черзі перед тим, як хід перейде до наступного гравця зліва — переходить до наступного учасника.",
+    "citations": [
+     {
+      "page": 3,
+      "quote": "4) Роздача слонів Якщо наприкінці ходу в ти у руці більше п’яти карт, зіграй зайві або віддай їх гравцеві з найнижчим рівнем."
+     },
+     {
+      "page": 3,
+      "quote": "Якщо найнижчий рівень у кількох гравців, розділи між ними карти якомога рівно, але сам виріши, кому дістанеться більше."
+     },
+     {
+      "page": 3,
+      "quote": "Тепер ходить наступний гравець."
+     },
+     {
+      "page": 3,
+      "quote": "Якщо наприкінці ходу в ти у руці більше п’яти карт, зіграй зайві або віддай їх гравцеві з найнижчим рівнем."
+     },
+     {
+      "page": 3,
+      "quote": "Якщо найнижчий рівень саме в тебе, просто скинь зайві карти."
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "hr_munchkin_08",
+  "game": "Манчкін",
+  "question": "поясни мені ігрові терміни",
+  "answers": {
+   "A": {
+    "text": "**Рука** – це карти, які ти тримаєш в руці і які ще не беруть участі у грі; їх кількість не може перевищувати п’ять наприкінці ходу. **Бойова сила** – це сума твого рівня і всіх модифікаторів від манаток та інших карт, які можуть бути як позитивними, так і негативними, і вона порівнюється з силою потвори під час бою. **Скарби** – це карти, які ти отримуєш за вбивство потвори або іншим способом, у кількості, зазначеній на карті потвори.",
+    "citations": [
+     {
+      "page": 2,
+      "quote": "Рука: карти, що ти маєш у руці, поки що не беруть участі у грі. Але їх не можна позбутися просто так – тільки якщо проти тебе зіграно карти, що впливають саме на «руку». Наприкінці ходу в руці може з…"
+     },
+     {
+      "page": 3,
+      "quote": "Бойова сила — це рівень плюс всі модифікатори — позитивні чи негативні — від манаток та інших карт."
+     },
+     {
+      "page": 3,
+      "quote": "Якщо твоя бойова сила вища за силу потвори, ти вбиваєш її і отримуєш рівень (або два за деяких великих потвор). Ти також береш стільки скарбів, скільки вказано на карті потвори."
+     }
+    ]
+   },
+   "B": {
+    "text": "Ось основні ігрові терміни, з якими ти зіткнешся під час гри:\n\n* **Бойова сила** — це твій рівень плюс усі модифікатори (позитивні чи негативні) від манаток та інших карт, яка порівнюється з силою потвори в бою.\n* **Рука** — карти, що ти маєш у руці, поки що не беруть участі у грі.\n* **Скарби** — карти, які ти отримуєш, коли вбиваєш потвору або позбавляєшся неї за допомогою певної карти.\n* **Відбій** — місце, куди скидаються використані або спрацьовані карти.",
+    "citations": [
+     {
+      "page": 2,
+      "quote": "Рука: карти, що ти маєш у руці, поки що не беруть участі у грі."
+     },
+     {
+      "page": 2,
+      "quote": "Якщо це прокляття (див. с. 11), воно спрацьовує негайно (коли має силу) і скидається у відбій."
+     },
+     {
+      "page": 3,
+      "quote": "У бою з потворою порівняй її «бойову силу» зі своєю. Бойова сила — це рівень плюс всі модифіка- тори — позитивні чи негативні — від манаток та інших карт."
+     },
+     {
+      "page": 4,
+      "quote": "Коли ти вбиваєш потвору або по- збавляєшся неї за допомогою пев- ної карти, ти отримуєш її скарби."
+     }
+    ]
+   },
+   "C": {
+    "text": "Повний глосарій усіх ігрових термінів не наведено в тексті повністю, пояснено лише окремі базові поняття на зразок руки, бойової сили та скарбів.\n\n* **Рука** (карти, що гравець тримає в руці і які ще не беруть участі у грі, причому наприкінці ходу їх може бути не більше п’яти): карти, що не беруть участі у грі, від яких не можна позбутися просто так, окрім випадків дії карт, що впливають саме на руку. Наприкінці ходу в ній дозволено тримати не більше п’яти карт.\n* **Бойова сила** (сума рівня гравця та всіх позитивних чи негативних модифікаторів від манаток та інших карт, яка порівнюється з силою потвори в бою): загальний показник, який складається з вашого рівня та всіх позитивних чи негативних модифікаторів від манаток та інших карт. Вона визначає результат бою: якщо вона вища за силу потвори, ви її вбиваєте та отримуєте скарби й рівень, а якщо дорівнює силі потвори або менша за неї — ви програєте та мусите тікати.\n* **Скарби** (карти, які гравець отримує за вбивство потвори або позбавлення від неї за допомогою певної карти відповідно до кількості, вказаної на карті потвори): багатства, які ви берете за вбивство потвори у кількості, вказаній на її карті.",
+    "citations": [
+     {
+      "page": 2,
+      "quote": "Рука: карти, що ти маєш у руці, поки що не беруть участі у грі. Але їх не можна позбутися просто так – тільки якщо проти тебе зіграно карти, що впливають саме на «руку». Наприкінці ходу в руці може з…"
+     },
+     {
+      "page": 3,
+      "quote": "Бойова сила — це рівень плюс всі модифікатори — позитивні чи негативні — від манаток та інших карт."
+     },
+     {
+      "page": 3,
+      "quote": "Якщо бойова сила потвори така сама, що й у тебе, або більша, ти програєш бій і маєш тікати"
+     },
+     {
+      "page": 3,
+      "quote": "Якщо твоя бойова сила вища за силу потвори, ти вбиваєш її і отримуєш рівень (або два за деяких великих потвор). Ти також береш стільки скарбів, скільки вказано на карті потвори."
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "hr_wingspan_09",
+  "game": "Wingspan",
+  "question": "Скільки триває партія?",
+  "answers": {
+   "A": {
+    "text": "Партія у грі Wingspan триває 4 раунди. Наразі правила не вказують, скільки часу в хвилинах триває партія. Кожен раунд — це основний етап гри, який складається з ходів гравців до використання всіх кубиків дій, після чого слідує підрахунок цілей і підготовка до наступного етапу.",
+    "citations": [
+     {
+      "page": 4,
+      "quote": "Wingspan is played over 4 rounds."
+     }
+    ]
+   },
+   "B": {
+    "text": "Гра триває 4 раунди. За даними сайту BoardGameGeek, партія зазвичай триває близько 70 хвилин.",
+    "citations": [
+     {
+      "page": 4,
+      "quote": "Wingspan is played over 4 rounds."
+     }
+    ]
+   },
+   "C": {
+    "text": "У правилнику не вказано тривалість партії у хвилинах. За зовнішніми даними гра триває приблизно 70 хвилин, а грає від 1 до 5 гравців, мінімальний вік – 10+.",
+    "citations": []
+   }
+  }
+ },
+ {
+  "id": "hr_munchkin_09",
+  "game": "Манчкін",
+  "question": "Скільки триває партія?",
+  "answers": {
+   "A": {
+    "text": "Правила гри не містять інформації про те, скільки часу триває партія.",
+    "citations": []
+   },
+   "B": {
+    "text": "Надані правила не містять інформації про те, скільки триває партія.",
+    "citations": []
+   },
+   "C": {
+    "text": "У правилах не вказано тривалість партії, тому точний час гри не зазначений.",
+    "citations": []
+   }
+  }
+ }
+]

@@ -1,0 +1,434 @@
+{
+ "document_id": "carcassonne",
+ "page": 3,
+ "pdf_sha256": "94ca7517c45e63ed9bc9002a1133ae8df15c60cb1d2a856d5a7552dcabb1bbdf",
+ "source_parser": "textlayer",
+ "annotator": "llm (annotator)",
+ "checked_by": "checker",
+ "created_at": "2026-10-07",
+ "notes": "Coloured banner headings (0 and 2, same style -> level 1); \"The roads\" (9) is a subsection (level 2); the three numbered steps 1./2./3. in coloured bars (10, 13, 17) are level 3. Three step boxes (8, 6, 7) are body text with a bold lead-in (\"Placing a tile:\") - lead-in is not treated as heading. Italic notes beside tile images (11, 14, 16) are captions. Number badges 4, 5 and the 1-2-3 labels (18) are graphics: picture, order null. Page number 20 = header_footer.",
+ "blocks": [
+  {
+   "block_id": "carcassonne:textlayer:p3:b0",
+   "bbox": [
+    39.7,
+    30.0,
+    242.3,
+    44.2
+   ],
+   "text_preview": "OVERVIEW AND GOAL OF THE GAME",
+   "region": "title",
+   "header_level": 1,
+   "order": 0,
+   "section": "OVERVIEW AND GOAL OF THE GAME",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "carcassonne:textlayer:p3:b1",
+   "bbox": [
+    34.0,
+    48.1,
+    471.9,
+    117.0
+   ],
+   "text_preview": "Before diving into the explanation of this game, you should ",
+   "region": "text",
+   "header_level": null,
+   "order": 1,
+   "section": "OVERVIEW AND GOAL OF THE GAME",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "carcassonne:textlayer:p3:b2",
+   "bbox": [
+    39.7,
+    123.6,
+    100.5,
+    137.8
+   ],
+   "text_preview": "GAMEPLAY",
+   "region": "title",
+   "header_level": 1,
+   "order": 2,
+   "section": "GAMEPLAY",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "carcassonne:textlayer:p3:b3",
+   "bbox": [
+    34.0,
+    143.1,
+    472.7,
+    189.1
+   ],
+   "text_preview": "A game of Carcassonne is played in clockwise order. Starting",
+   "region": "text",
+   "header_level": null,
+   "order": 3,
+   "section": "GAMEPLAY",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "carcassonne:textlayer:p3:b4",
+   "bbox": [
+    35.9,
+    233.5,
+    44.1,
+    250.1
+   ],
+   "text_preview": "1",
+   "region": "picture",
+   "header_level": null,
+   "order": null,
+   "section": "GAMEPLAY",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": false
+  },
+  {
+   "block_id": "carcassonne:textlayer:p3:b5",
+   "bbox": [
+    186.1,
+    233.5,
+    194.4,
+    250.1
+   ],
+   "text_preview": "2",
+   "region": "picture",
+   "header_level": null,
+   "order": null,
+   "section": "GAMEPLAY",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": false
+  },
+  {
+   "block_id": "carcassonne:textlayer:p3:b6",
+   "bbox": [
+    203.4,
+    206.3,
+    322.3,
+    251.9
+   ],
+   "text_preview": "Placing a meeple:\nThe player may place a meeple\nfrom her sup",
+   "region": "text",
+   "header_level": null,
+   "order": 5,
+   "section": "GAMEPLAY",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "carcassonne:textlayer:p3:b7",
+   "bbox": [
+    336.0,
+    206.3,
+    440.0,
+    251.9
+   ],
+   "text_preview": "Scoring a feature:\nThe player must score\nany feature complet",
+   "region": "text",
+   "header_level": null,
+   "order": 6,
+   "section": "GAMEPLAY",
+   "merge_with": null,
+   "split_note": "Text of the third step box plus the digit \"3\" of its number badge (badge digit belongs to the graphic).",
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "carcassonne:textlayer:p3:b8",
+   "bbox": [
+    53.2,
+    206.3,
+    170.5,
+    274.9
+   ],
+   "text_preview": "Placing a tile:\nThe player must draw exactly\n1 Land tile fro",
+   "region": "text",
+   "header_level": null,
+   "order": 4,
+   "section": "GAMEPLAY",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "carcassonne:textlayer:p3:b9",
+   "bbox": [
+    47.1,
+    290.0,
+    100.1,
+    304.2
+   ],
+   "text_preview": "The roads",
+   "region": "title",
+   "header_level": 2,
+   "order": 7,
+   "section": "The roads",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "carcassonne:textlayer:p3:b10",
+   "bbox": [
+    38.3,
+    307.9,
+    107.1,
+    319.8
+   ],
+   "text_preview": "1. Placing a tile",
+   "region": "title",
+   "header_level": 3,
+   "order": 8,
+   "section": "1. Placing a tile",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "carcassonne:textlayer:p3:b11",
+   "bbox": [
+    364.2,
+    327.1,
+    468.5,
+    357.8
+   ],
+   "text_preview": "You place the tile here. The road\nand fields continue the ex",
+   "region": "caption",
+   "header_level": null,
+   "order": 10,
+   "section": "1. Placing a tile",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "carcassonne:textlayer:p3:b12",
+   "bbox": [
+    43.5,
+    328.8,
+    267.1,
+    363.3
+   ],
+   "text_preview": "You draw the depicted tile with three road segments\nstarting",
+   "region": "text",
+   "header_level": null,
+   "order": 9,
+   "section": "1. Placing a tile",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "carcassonne:textlayer:p3:b13",
+   "bbox": [
+    38.3,
+    379.8,
+    206.1,
+    391.6
+   ],
+   "text_preview": "2. Placing a meeple as a highwayman",
+   "region": "title",
+   "header_level": 3,
+   "order": 11,
+   "section": "2. Placing a meeple as a highwayman",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "carcassonne:textlayer:p3:b14",
+   "bbox": [
+    369.6,
+    406.7,
+    463.2,
+    447.6
+   ],
+   "text_preview": "You use your meeple as a\nhighwayman on this road.\nThis is po",
+   "region": "caption",
+   "header_level": null,
+   "order": 13,
+   "section": "2. Placing a meeple as a highwayman",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "carcassonne:textlayer:p3:b15",
+   "bbox": [
+    43.5,
+    401.4,
+    254.3,
+    539.4
+   ],
+   "text_preview": "After placing the tile, you may place a meeple\nas a highwaym",
+   "region": "text",
+   "header_level": null,
+   "order": 12,
+   "section": "2. Placing a meeple as a highwayman",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "carcassonne:textlayer:p3:b16",
+   "bbox": [
+    263.5,
+    541.8,
+    464.0,
+    562.3
+   ],
+   "text_preview": "Since the road to the right is occupied, the blue player dec",
+   "region": "caption",
+   "header_level": null,
+   "order": 14,
+   "section": "2. Placing a meeple as a highwayman",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "carcassonne:textlayer:p3:b17",
+   "bbox": [
+    38.3,
+    576.8,
+    115.5,
+    588.6
+   ],
+   "text_preview": "3. Scoring a road",
+   "region": "title",
+   "header_level": 3,
+   "order": 15,
+   "section": "3. Scoring a road",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "carcassonne:textlayer:p3:b18",
+   "bbox": [
+    346.9,
+    638.6,
+    430.0,
+    651.6
+   ],
+   "text_preview": "1\n2\n3",
+   "region": "picture",
+   "header_level": null,
+   "order": null,
+   "section": "3. Scoring a road",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": false
+  },
+  {
+   "block_id": "carcassonne:textlayer:p3:b19",
+   "bbox": [
+    43.5,
+    597.6,
+    466.0,
+    689.6
+   ],
+   "text_preview": "When both ends of a road are closed, that road is completed ",
+   "region": "text",
+   "header_level": null,
+   "order": 16,
+   "section": "3. Scoring a road",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "carcassonne:textlayer:p3:b20",
+   "bbox": [
+    249.8,
+    720.1,
+    260.4,
+    741.4
+   ],
+   "text_preview": "3",
+   "region": "header_footer",
+   "header_level": null,
+   "order": null,
+   "section": null,
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": false
+  }
+ ],
+ "review_applied": "annotations/parsing/review.md",
+ "corrections_applied": 0
+}

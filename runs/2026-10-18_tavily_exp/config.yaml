@@ -1,0 +1,83 @@
+run_id: 2026-10-18_tavily_exp
+stage: tavily_exp
+prompt_version: tavily-answer-v1
+config_file: experiments/tavily.yaml
+yaml:
+  run_date: '2026-10-18'
+  forum_config: experiments/forum.yaml
+  forum_run: runs/2026-10-18_forum_exp
+  questions_file: annotations/questions/tavily_exp.jsonl
+  generator: gemini-3.5-flash-lite
+  rewrite_model: gemini-3.5-flash-lite
+  max_completion_tokens: 1600
+  context_budget_tokens: 2500
+  review_seed: 0
+  tavily:
+    max_results: 6
+    min_interval_s: 1.0
+    max_credits: 70
+  web:
+    fragment_words: 150
+    max_web_fragments: 3
+    max_per_page: 2
+    min_fragment_score: -2.5
+questions_file: .\annotations\questions\tavily_exp.jsonl
+n_questions: 25
+questions_sha256: f25fbd1b698f8da8db8bde3d42e11a56a6fc111e707605a523b5dbaa1520fd37
+router_mode: experiment
+fallback: false
+config_hash: 6e2c3ff42d26
+meta:
+  git:
+    commit: 6bba712cd7fe01b5ef65c2b914f32d44e6d9335f
+    branch: master
+    dirty: true
+    dirty_files:
+    - gitignore
+    - reports/system/s1_prepare_timing.md
+    - reports/system/s2_regression.md
+    - reports/ui/S3.2-1280.png
+    - reports/ui/S3.2-390.png
+    - reports/ui/S3.2b-game-1280.png
+    - reports/ui/S3.2b-game-390.png
+    - reports/ui/S3.3-answer-1280.png
+    - reports/ui/S3.3-answer-390.png
+    - reports/ui/S3.3-refusal-1280.png
+    - reports/ui/S3.3-refusal-390.png
+    - reports/ui/S4.2u-checklist-ready-1280.png
+    - reports/ui/S4.2u-checklist-ready-390.png
+    - reports/ui/S4.2u-ready-1280.png
+    - reports/ui/S4.3u-correct-1280.png
+    - reports/ui/S4.3u-correct-390.png
+    - reports/ui/S4.3u-wrong-1280.png
+    - reports/ui/S4.3u-wrong-390.png
+    - reports/ui/lang-en.png
+    - reports/ui/library-1280.png
+  packages:
+    pymupdf: 1.28.2
+    pymupdf4llm: 1.28.2
+    pymupdf_layout: 1.28.2
+    docling: 2.135.0
+    torch: 2.11.0+cu128
+    torchvision: 0.26.0+cu128
+    transformers: 5.19.0
+    sentence-transformers: 6.1.0
+    qdrant-client: 1.19.1
+    litellm: 1.104.0
+    bm25s: 0.3.13
+    pydantic: 2.13.5
+    numpy: 2.5.3
+    mineru: 2.7.6
+  hardware:
+    cpu: AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD
+    cores_logical: 12
+    ram_gb: 31.6
+    gpu:
+    - name: NVIDIA GeForce RTX 4070
+      vram_gb: 12.0
+      driver: '610.88'
+    cuda_available: true
+  python: 3.12.15
+  platform: Windows-11-10.0.26200-SP0
+  seed: null
+  created_at: '2026-10-18T10:58:23.967021+00:00'

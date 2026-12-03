@@ -1,0 +1,24 @@
+# torch is installed separately with CUDA wheels:
+#   pip install torch --index-url https://download.pytorch.org/whl/cu128
+pymupdf
+pymupdf4llm
+pydantic>=2
+python-dotenv
+pytest
+litellm
+qdrant-client
+sentence-transformers
+bm25s
+pandas
+pyarrow
+lingua-language-detector
+pyyaml
+tqdm
+requests
+docling
+piper-tts            # read-aloud of answers (rulesapp/voice/tts.py); Whisper ASR uses transformers + torch
+holos-tts            # Ukrainian read-aloud (HolosTTS); also needs git+https://github.com/patriotyk/ukrainian-word-stress.git and git+https://github.com/patriotyk/ipa-uk.git
+ctranslate2
+sentencepiece
+num2words
+kokoro               # English read-aloud (Kokoro-82M); pulls misaki + spacy en_core_web_sm on first use

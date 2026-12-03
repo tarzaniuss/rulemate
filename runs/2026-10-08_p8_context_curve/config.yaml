@@ -1,0 +1,114 @@
+stage: P8 context_curve
+selected:
+  chunking: structural
+  embedding: bge-m3
+  indexing: hybrid
+  contextualization: none
+  reranker: bge-reranker-v2-m3
+  strategy: topk
+  context_budget_tokens: 1500
+  blocks_dir: runs/2026-10-07_parse_pymupdf_layout/blocks
+  questions:
+  - annotations/questions/bgg.jsonl
+  - annotations/questions/agent.jsonl
+  ctx_run: runs/2026-10-08_p6_enrich
+  ctx_models:
+  - gemini-3.5-flash-lite
+  - qwen3:8b
+  - openai/gpt-oss-120b
+  - openai/gpt-oss-20b
+  first_stage_candidates: 30
+  rerank_top: 30
+  final_k: 5
+  parent_core_k: 2
+  seed: 0
+  bootstrap_n: 2000
+  context_curve:
+    ks:
+    - 3
+    - 4
+    - 5
+    - 6
+    - 8
+    token_budgets:
+    - 1000
+    - 1500
+    - 2500
+    adaptive_cap_k: 8
+    adaptive_cap_tokens: 2500
+    thresholds:
+      bge-reranker-v2-m3:
+      - -6.0
+      - -4.0
+      - -2.0
+      - 0.0
+      - 2.0
+      qwen3-reranker-0.6b:
+      - 0.05
+      - 0.2
+      - 0.5
+      - 0.8
+  structural_v2_budget:
+    ks:
+    - 3
+    - 5
+    - 8
+    token_budgets:
+    - 1000
+    - 1500
+    - 2500
+device: cuda
+scopes:
+- A
+- B
+limit_docs: null
+limit_questions: null
+n_questions_answerable: 67
+n_docs_indexed: 19
+bootstrap:
+  n: 2000
+  seed: 0
+blocks_dir: runs/2026-10-07_parse_pymupdf_layout/blocks
+hit_rule: '>=80% quote words, same document and page (evidence_check.chunk_hits)'
+tokens: est_tokens = words/0.75 of chunk.text
+meta:
+  git:
+    commit: a322f98db1064879b4a72473e2a046dfda7921d1
+    branch: master
+    dirty: true
+    dirty_files:
+    - eports/RUNS.md
+    - reports/tables/p8_strategy.csv
+    - reports/tables/p8_structural_v2_budget.csv
+    - runs/2026-10-08_p8_gpu_chain2.bat
+    - runs/2026-10-08_p8_gpu_chain2.ps1
+    - runs/2026-10-08_p8_strategy/
+    - runs/2026-10-08_p8_structural_v2_budget/
+  packages:
+    pymupdf: 1.28.2
+    pymupdf4llm: 1.28.2
+    pymupdf_layout: 1.28.2
+    docling: 2.135.0
+    torch: 2.11.0+cu128
+    torchvision: 0.26.0+cu128
+    transformers: 5.19.0
+    sentence-transformers: 6.1.0
+    qdrant-client: 1.19.1
+    litellm: 1.104.0
+    bm25s: 0.3.13
+    pydantic: 2.13.5
+    numpy: 2.5.3
+    mineru: 2.7.6
+  hardware:
+    cpu: AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD
+    cores_logical: 12
+    ram_gb: 31.6
+    gpu:
+    - name: NVIDIA GeForce RTX 4070
+      vram_gb: 12.0
+      driver: '591.86'
+    cuda_available: true
+  python: 3.12.15
+  platform: Windows-11-10.0.26200-SP0
+  seed: 0
+  created_at: '2026-10-08T20:41:19.052120+00:00'

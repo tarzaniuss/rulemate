@@ -1,0 +1,35 @@
+{
+  "kind": "profile",
+  "status": "ready",
+  "lang": "en",
+  "job_id": null,
+  "model": "openai/gpt-oss-120b",
+  "provider": "groq",
+  "prompt_version": "profile-v1",
+  "content": {
+    "kind": "profile",
+    "profile": {
+      "players": {
+        "min": 3,
+        "max": 4
+      },
+      "duration_min": {
+        "min": 60,
+        "max": 120
+      },
+      "age_min": 10,
+      "modes": [
+        "competitive"
+      ],
+      "difficulty_levels": null,
+      "scenarios": null,
+      "variants": null,
+      "sources": {
+        "players": {
+          "document_id": "catan-base",
+          "page": 1
+        }
+      }
+    }
+  }
+}

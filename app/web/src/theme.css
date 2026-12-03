@@ -1,0 +1,179 @@
+/* Style "Б. Коробка з грою": tokens + the few signature details (cardboard edge, box tabs, lifting covers, pressed buttons). */
+:root {
+  --rm-bg: #f7f1e6;
+  --rm-surface: #fffbf4;
+  --rm-edge: #e0d3bc;
+  --rm-tab: #efe5d3;
+  --rm-ink-edge: #18215a;
+  --rm-hl: #ffd3c2;
+  --rm-hl-soft: #ffe8de;
+  --rm-term-bg: #dadff5;
+  --rm-term-line: #2b3a8c;
+}
+:root[data-mantine-color-scheme='dark'] {
+  --rm-bg: #17151d;
+  --rm-surface: #201d28;
+  --rm-edge: #0c0b10;
+  --rm-tab: #2a2634;
+  --rm-ink-edge: #1a2356;
+  --rm-hl: #5c2e22;
+  --rm-hl-soft: #3d2620;
+  --rm-term-bg: rgba(115, 131, 218, 0.28);
+  --rm-term-line: #94a1e4;
+}
+:root[data-mantine-color-scheme='light'] { --mantine-color-body: var(--rm-surface); }
+:root[data-mantine-color-scheme='dark'] { --mantine-color-body: var(--rm-surface); }
+html body { background: var(--rm-bg); }
+
+/* cardboard edge under cards */
+.mantine-Paper-root[data-with-border] {
+  border-color: light-dark(var(--rm-edge), var(--mantine-color-dark-4));
+  box-shadow: 0 3px 0 var(--rm-edge);
+}
+
+/* filled buttons sit on a darker edge and press down */
+.mantine-Button-root[data-variant='filled']:not(:disabled):not([data-disabled]) {
+  box-shadow: 0 3px 0 var(--rm-ink-edge);
+  transition: transform 80ms, box-shadow 80ms, background-color 120ms;
+}
+.mantine-Button-root[data-variant='filled']:not(:disabled):not([data-disabled]):active {
+  transform: translateY(3px);
+  box-shadow: 0 0 0 var(--rm-ink-edge);
+}
+
+/* box tabs (desktop game page) */
+.rm-box-tabs .mantine-Tabs-list { gap: 6px; padding-left: 2px; }
+.rm-box-tabs .mantine-Tabs-list::before { border-bottom: 2px solid light-dark(var(--rm-edge), var(--mantine-color-dark-4)); }
+.rm-box-tabs .mantine-Tabs-tab {
+  background: var(--rm-tab);
+  border: 1px solid light-dark(var(--rm-edge), var(--mantine-color-dark-4));
+  border-bottom: 0;
+  border-radius: 10px 10px 0 0;
+  margin-bottom: 0;
+  padding: 9px 16px;
+  color: var(--mantine-color-dimmed);
+  font-weight: 500;
+}
+.rm-box-tabs .mantine-Tabs-tab:hover { background: light-dark(var(--mantine-color-gray-1), var(--mantine-color-dark-5)); }
+.rm-box-tabs .mantine-Tabs-tab[data-active] {
+  background: var(--rm-surface);
+  color: light-dark(var(--mantine-color-ink-7), var(--mantine-color-ink-3));
+  font-weight: 600;
+  position: relative;
+  z-index: 1;
+}
+.rm-box-tabs .mantine-Tabs-tab[data-active]::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -2px;
+  height: 2px;
+  background: var(--rm-surface);
+}
+
+/* covers lift like a box taken from the shelf */
+.rm-cover { transition: transform 200ms, box-shadow 200ms; box-shadow: 0 3px 0 var(--rm-edge); }
+.rm-lift:hover .rm-cover,
+.rm-lift:focus-visible .rm-cover {
+  transform: translateY(-5px) rotate(-1.2deg);
+  box-shadow: 0 8px 0 var(--rm-edge), 0 14px 22px rgba(38, 32, 51, 0.16);
+}
+@media (prefers-reduced-motion: reduce) {
+  .rm-cover, .mantine-Button-root { transition: none !important; }
+  .rm-lift:hover .rm-cover, .rm-lift:focus-visible .rm-cover { transform: none; }
+}
+
+/* phone: the bottom tab bar must fit 4 tabs in 360px */
+.rm-bottom-tabs .mantine-Tabs-tab { padding: 10px 4px; font-size: 13.5px; }
+
+/* question box: one rounded field with the mic and a round send arrow, kept in view at the bottom */
+.rm-ask-box {
+  position: sticky;
+  bottom: 12px;
+  z-index: 5;
+  background: var(--rm-surface);
+  border: 1px solid light-dark(var(--rm-edge), var(--mantine-color-dark-4));
+  border-radius: 16px;
+  padding: 6px;
+  box-shadow: 0 3px 0 var(--rm-edge);
+}
+.rm-ask-box:focus-within { border-color: var(--mantine-primary-color-filled); }
+.rm-ask-box .mantine-ActionIcon-root[data-disabled] { background: light-dark(var(--mantine-color-gray-2), var(--mantine-color-dark-5)); }
+@media (max-width: 899px) { .rm-ask-box { bottom: 50px; } }
+/* phone: while the quote sheet covers the bottom, the box stays in the flow */
+@media (max-width: 899px) { .rm-ask-box[data-panel] { position: relative; bottom: auto; } }
+[data-testid='citation'] { scroll-margin-top: 64px; }
+/* wide screens have the sidebar with its own 'New conversation' */
+@media (min-width: 900px) { .rm-phone-only { display: none !important; } }
+/* expansions list rows */
+.rm-doc-row:not([data-disabled]):not(:disabled):hover { background: light-dark(var(--mantine-color-gray-1), var(--mantine-color-dark-5)); }
+/* library shelf: at least two columns on any phone */
+.rm-shelf { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); align-items: start; gap: 16px; }
+@media (max-width: 599px) { .rm-shelf { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; } }
+/* a cover that is still loading: a soft moving shimmer instead of an empty box */
+.rm-skel {
+  background: linear-gradient(100deg, var(--rm-tab) 30%, var(--rm-bg) 50%, var(--rm-tab) 70%) 0 0 / 300% 100%;
+  animation: rm-skel 1.4s ease-in-out infinite;
+}
+@keyframes rm-skel { from { background-position: 100% 0; } to { background-position: 0 0; } }
+@media (prefers-reduced-motion: reduce) { .rm-skel { animation: none; } }
+/* empty chat: example questions as cards */
+.rm-starters { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 8px; }
+.rm-starter {
+  display: flex; align-items: center; gap: 10px; padding: 12px 14px; border-radius: 12px; text-align: start;
+  background: var(--rm-surface);
+  border: 1px solid light-dark(var(--rm-edge), var(--mantine-color-dark-4));
+  box-shadow: 0 3px 0 var(--rm-edge);
+  transition: transform 120ms, border-color 120ms;
+}
+.rm-starter:not(:disabled):hover { border-color: var(--mantine-primary-color-filled); transform: translateY(-1px); }
+.rm-starter:disabled { opacity: 0.6; }
+.rm-starter::after { content: '→'; color: var(--mantine-primary-color-filled); font-weight: 600; }
+/* suggested next questions: wrap on wide screens, one swipeable row on phones */
+.rm-followups { display: flex; flex-wrap: wrap; gap: 8px; }
+@media (max-width: 899px) {
+  .rm-followups { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin-inline: -16px; padding: 0 16px 4px; scroll-padding-inline: 16px; scroll-snap-type: x proximity; }
+  .rm-followups::-webkit-scrollbar { display: none; }
+  .rm-followups > * { flex: 0 0 auto; max-width: 74vw; scroll-snap-align: start; }
+}
+/* quiz options carry a letter A–D (drawn by CSS, so the option text stays exactly the answer) */
+.rm-quiz-option .mantine-Button-label::before {
+  content: var(--rm-letter);
+  display: inline-grid; place-items: center; flex: 0 0 auto;
+  width: 26px; height: 26px; margin-inline-end: 12px; border-radius: 50%;
+  font-size: 13px; font-weight: 700;
+  background: light-dark(var(--mantine-color-gray-1), var(--mantine-color-dark-5));
+  color: var(--mantine-color-dimmed);
+}
+.rm-quiz-option .mantine-Button-label { display: flex; align-items: center; }
+.rm-quiz-option[data-state='correct'] .mantine-Button-label::before { background: var(--mantine-color-teal-6); color: #fff; content: '✓'; }
+.rm-quiz-option[data-state='wrong'] .mantine-Button-label::before { background: var(--mantine-color-red-6); color: #fff; content: '✕'; }
+/* quiz level slider: thick track, big draggable thumb, names under the stops */
+.rm-lvl { padding: 6px 18px 0; user-select: none; }
+.rm-lvl-track { position: relative; height: 14px; border-radius: 7px; margin: 12px 0;
+  background: light-dark(var(--rm-tab), var(--mantine-color-dark-5)); border: 1px solid light-dark(var(--rm-edge), var(--mantine-color-dark-4)); }
+.rm-lvl-fill { position: absolute; inset: -1px; border-radius: 7px;
+  background: linear-gradient(90deg, var(--mantine-color-green-4), var(--mantine-color-yellow-5) 35%, var(--mantine-color-orange-6) 60%, var(--mantine-color-red-7)); }
+.rm-lvl-dot { position: absolute; top: 50%; width: 8px; height: 8px; margin: -4px 0 0 -4px; border-radius: 50%;
+  background: light-dark(var(--rm-edge), var(--mantine-color-dark-3)); }
+.rm-lvl-dot[data-on] { background: rgba(255, 255, 255, 0.85); }
+.rm-lvl-thumb { position: absolute; top: 50%; width: 36px; height: 36px; margin: -18px 0 0 -18px; border-radius: 50%;
+  background: var(--lvl); border: 4px solid var(--rm-surface); box-shadow: 0 3px 0 color-mix(in srgb, var(--lvl) 55%, black), 0 4px 12px rgba(0,0,0,.18);
+  cursor: grab; touch-action: none; }
+.rm-lvl-thumb[data-dragging] { cursor: grabbing; transform: scale(1.1); }
+.rm-lvl-thumb:focus-visible { outline: 3px solid var(--lvl); outline-offset: 3px; }
+.rm-lvl-labels { display: flex; justify-content: space-between; margin: 0 -18px; }
+.rm-lvl-labels > button { border: 0; background: none; font: inherit; font-size: 14px; font-weight: 500; cursor: pointer; padding: 4px 6px;
+  color: var(--mantine-color-dimmed); width: 33%; }
+.rm-lvl-labels > button:first-child { text-align: start; }
+.rm-lvl-labels > button:last-child { text-align: end; }
+.rm-lvl-labels > button[data-on] { color: color-mix(in srgb, var(--lvl) 85%, black); font-weight: 700; }
+/* the term of an opened (i): the colour of the (i) itself (ink), so it never blends with a highlighted quote sentence (peach) */
+mark.rm-term-hl {
+  color: inherit; border-radius: 3px;
+  background-color: var(--rm-term-bg);
+  box-shadow: 0 0 0 2px var(--rm-term-bg);
+  text-decoration: underline 2px var(--rm-term-line);
+  text-underline-offset: 3px;
+}

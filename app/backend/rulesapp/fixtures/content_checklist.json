@@ -1,0 +1,48 @@
+{
+  "kind": "checklist",
+  "status": "ready",
+  "lang": "en",
+  "job_id": null,
+  "model": "openai/gpt-oss-120b",
+  "provider": "groq",
+  "prompt_version": "checklist-v1",
+  "content": {
+    "kind": "checklist",
+    "players": 4,
+    "document_ids": [
+      "catan-base"
+    ],
+    "items": [
+      {
+        "text": "Assemble the island frame and place the 19 terrain hexes.",
+        "document_id": "catan-base",
+        "page": 3,
+        "has_source": true
+      },
+      {
+        "text": "Place number tokens on the hexes.",
+        "document_id": "catan-base",
+        "page": 3,
+        "has_source": true
+      },
+      {
+        "text": "Each player takes the pieces of one colour.",
+        "document_id": "catan-base",
+        "page": 3,
+        "has_source": true
+      },
+      {
+        "text": "Shuffle the development cards and put them face down.",
+        "document_id": "catan-base",
+        "page": 4,
+        "has_source": true
+      },
+      {
+        "text": "Choose the starting player.",
+        "document_id": null,
+        "page": null,
+        "has_source": false
+      }
+    ]
+  }
+}

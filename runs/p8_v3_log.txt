@@ -1,0 +1,58 @@
+dominion: 1 chunk(s) span more than 2 pages (first: dominion:structural:1) - check block order
+7-wonders-duel: 2 chunk(s) span more than 2 pages (first: 7-wonders-duel:structural:0) - check block order
+space-planets-rgle: 1 chunk(s) span more than 2 pages (first: space-planets-rgle:structural:40) - check block order
+farm--furious-rgle-multilingue: 1 chunk(s) span more than 2 pages (first: farm--furious-rgle-multilingue:structural:8) - check block order
+[pymupdf_layout] 1481 chunks, embedding...
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights: 100%|##########| 391/391 [00:00<00:00, 51605.55it/s]
+  embedded 118/118
+dominion: 1 chunk(s) span more than 2 pages (first: dominion:structural:1) - check block order
+7-wonders-duel: 2 chunk(s) span more than 2 pages (first: 7-wonders-duel:structural:0) - check block order
+space-planets-rgle: 1 chunk(s) span more than 2 pages (first: space-planets-rgle:structural:40) - check block order
+farm--furious-rgle-multilingue: 1 chunk(s) span more than 2 pages (first: farm--furious-rgle-multilingue:structural:8) - check block order
+[layout_residual] 1487 chunks, embedding...
+  embedded 128/250
+  embedded 250/250
+wingspan: 1 chunk(s) span more than 2 pages (first: wingspan:structural:2) - check block order
+dominion: 1 chunk(s) span more than 2 pages (first: dominion:structural:1) - check block order
+dominion-seaside: 1 chunk(s) span more than 2 pages (first: dominion-seaside:structural:3) - check block order
+7-wonders-duel: 2 chunk(s) span more than 2 pages (first: 7-wonders-duel:structural:0) - check block order
+zombicide-campaign-switch-city: 1 chunk(s) span more than 2 pages (first: zombicide-campaign-switch-city:structural:4) - check block order
+[mineru] 1459 chunks, embedding...
+wingspan: 1 chunk(s) span more than 2 pages (first: wingspan:structural:2) - check block order
+wingspan-european-expansion: 2 chunk(s) span more than 2 pages (first: wingspan-european-expansion:structural:4) - check block order
+catan-seafarers: 7 chunk(s) span more than 2 pages (first: catan-seafarers:structural:13) - check block order
+dominion: 1 chunk(s) span more than 2 pages (first: dominion:structural:1) - check block order
+7-wonders-leaders: 2 chunk(s) span more than 2 pages (first: 7-wonders-leaders:structural:0) - check block order
+7-wonders-duel: 3 chunk(s) span more than 2 pages (first: 7-wonders-duel:structural:0) - check block order
+7-wonders-duel-pantheon: 4 chunk(s) span more than 2 pages (first: 7-wonders-duel-pantheon:structural:0) - check block order
+zombicide-campaign-switch-city: 1 chunk(s) span more than 2 pages (first: zombicide-campaign-switch-city:structural:1) - check block order
+space-planets-rgle: 4 chunk(s) span more than 2 pages (first: space-planets-rgle:structural:0) - check block order
+farm--furious-rgle-multilingue: 4 chunk(s) span more than 2 pages (first: farm--furious-rgle-multilingue:structural:1) - check block order
+space-gate-odyssey: 1 chunk(s) span more than 2 pages (first: space-gate-odyssey:structural:4) - check block order
+kingdomino-rgle-multilingue: 4 chunk(s) span more than 2 pages (first: kingdomino-rgle-multilingue:structural:13) - check block order
+small-islands: 1 chunk(s) span more than 2 pages (first: small-islands:structural:2) - check block order
+[textlayer] 1008 chunks, embedding...
+  embedded 128/986
+  embedded 256/986
+  embedded 384/986
+  embedded 512/986
+  embedded 640/986
+  embedded 768/986
+  embedded 896/986
+  embedded 986/986
+dominion: 1 chunk(s) span more than 2 pages (first: dominion:structural:1) - check block order
+7-wonders-duel: 1 chunk(s) span more than 2 pages (first: 7-wonders-duel:structural:0) - check block order
+space-planets-rgle: 1 chunk(s) span more than 2 pages (first: space-planets-rgle:structural:40) - check block order
+farm--furious-rgle-multilingue: 1 chunk(s) span more than 2 pages (first: farm--furious-rgle-multilingue:structural:8) - check block order
+[pymupdf_layout2] 1543 chunks, embedding...
+dominion: 1 chunk(s) span more than 2 pages (first: dominion:structural:1) - check block order
+7-wonders-duel: 1 chunk(s) span more than 2 pages (first: 7-wonders-duel:structural:0) - check block order
+space-planets-rgle: 1 chunk(s) span more than 2 pages (first: space-planets-rgle:structural:40) - check block order
+farm--furious-rgle-multilingue: 1 chunk(s) span more than 2 pages (first: farm--furious-rgle-multilingue:structural:8) - check block order
+[layout_residual2] 1545 chunks, embedding...
+7-wonders-duel: 1 chunk(s) span more than 2 pages (first: 7-wonders-duel:structural:0) - check block order
+zombicide-campaign-switch-city: 1 chunk(s) span more than 2 pages (first: zombicide-campaign-switch-city:structural:4) - check block order
+farm--furious-rgle-multilingue: 1 chunk(s) span more than 2 pages (first: farm--furious-rgle-multilingue:structural:8) - check block order
+[mineru_fallback] 1544 chunks, embedding...
+done 91s

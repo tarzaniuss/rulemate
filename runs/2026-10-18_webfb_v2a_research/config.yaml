@@ -1,0 +1,18 @@
+cfg:
+  depth: basic
+  hypothesis: 'Both queries together (''<game> <question>'' and ''<game> <keywords>
+    rules''), results merged before window selection, plus the tagged answer format
+    and dropped digital-store pages. Expect: 0 parse errors, 0 digital-page errors,
+    >= 14/20 useful (union of v1a2 and v1c strengths). Cost 2 credits/question.
+
+    '
+  mode: web_only
+  name: v2a
+  queries:
+  - '{game} {q}'
+  - '{game} {kw} rules'
+  raw: true
+n: 20
+run: 2026-10-18_webfb_v2a_research
+set: research
+version: v2a

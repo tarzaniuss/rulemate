@@ -1,0 +1,28 @@
+.env
+data/
+cache/
+runs/*/*
+!runs/*/summary.md
+!runs/*/results.jsonl
+!runs/*/results_common.jsonl
+!runs/*/summary_common.md
+!runs/*/judge_agreement.md
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.pdf
+src/*.egg-info/
+annotations/parsing/png/
+!runs/*/config.yaml
+app/backend/*.egg-info/
+runs/dev/
+# forum experiment: review sheet/key hold forum excerpts and the blind mapping; add with -f after rating if needed
+annotations/forum_review.md
+annotations/forum_review_key.json
+annotations/forum_review*
+annotations/tavily_review*
+annotations/webfb_review*
+annotations/two_stage_review*
+
+# BGG match review sheet
+annotations/bgg_review.md

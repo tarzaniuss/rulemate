@@ -1,0 +1,20 @@
+# "Terms on demand" experiment (outside the product). Criteria fixed BEFORE the first run; NOT to be weakened.
+name: term_on_demand
+max_iterations: 2          # if iteration 2 fails, the idea is dropped
+games: [Catan, Dominion, Scythe, Pandemic, Wingspan, "The Witcher: Old World"]
+questions_per_game: 10     # 4 pilot games: first 10 Ukrainian questions of annotations/questions/dev_uk.jsonl; Scythe and Witcher: 10 simple general questions (written from rules content)
+criteria:
+  a_explanations_correct_useful: ">= 85% of explanations correct and useful (independent verifier, judged against the PDF text) on a sample of 60 terms (10 per game, 6 games)"
+  b_real_game_terms: ">= 80% of the terms the model flagged in its answers are real game terms (not general words)"
+  c_consistency: ">= 90% of occurrences of the same concept (same original term) use ONE Ukrainian variant across the answers to the 20 questions (checked by the verifier)"
+  d_latency_p50: "explanation time without cache <= 4 s (p50) on Gemini"
+  e_tokens: "<= 120000 tokens in total (answers + explanations of the main run; the no-memory control run is counted and reported separately)"
+rules:
+  explanation_must_come_only_from_fragments: true   # definition_uk null + "not defined in the rules" otherwise
+  quote_threshold: 0.8                              # verify_quote + page located in the PDF text layer; otherwise "not confirmed"
+  answer_context_budget_tokens: 1200
+  explain_context_budget_tokens: 1500
+  request_cap_tokens: 6000
+  model: gemini-3.5-flash-lite   # Gemini only, no fallback (Groq is exhausted)
+  memory: "per game, original_norm -> translation_uk; known translations of terms present in the fragments go into the next prompt"
+sample: "60 explained terms, 10 per game, fixed seed 20261011"

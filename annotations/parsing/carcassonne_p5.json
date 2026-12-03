@@ -1,0 +1,654 @@
+{
+ "document_id": "carcassonne",
+ "page": 5,
+ "pdf_sha256": "94ca7517c45e63ed9bc9002a1133ae8df15c60cb1d2a856d5a7552dcabb1bbdf",
+ "source_parser": "textlayer",
+ "annotator": "llm (annotator)",
+ "checked_by": "checker",
+ "created_at": "2026-10-07",
+ "notes": "Boxed layout with coloured section bars and bulleted summary lists. Heading levels: \"3. Scoring a monastery\" (0), \"1. Placing a tile\" (16), \"2. Placing a meeple\" (19), \"3. Scoring a feature\" (21) = level 3 bars (same as on page 3); \"Summary\" (15) and \"Many meeples in the same feature\" (28) = level 2 (square-bullet headings). The text layer fragments bulleted paragraphs badly: 22-27 are interleaved pieces of one bullet list (each block holds the end of one bullet and the start of the next); they are chained with merge_with and treated as one logical list. 6+7 is the italic remark \"Perfect! ...\" explaining the tile picture (caption). Digits 1-9 in blocks 3-5, 8-13 are numbered badges on the tile picture: picture. 29 and 30 are italic captions of the two example pictures at the bottom (read left 30 then right 29). 17+18 and 1+2 are one paragraph cut in two. Page number 31 = header_footer. The ambiguous choice is treating 6+7 as caption rather than body text. REVIEW: blocks 6+7 are text (not italic, body font), block 14 section = 3. Scoring a monastery.",
+ "blocks": [
+  {
+   "block_id": "carcassonne:textlayer:p5:b0",
+   "bbox": [
+    38.3,
+    29.7,
+    143.7,
+    41.5
+   ],
+   "text_preview": "3. Scoring a monastery",
+   "region": "title",
+   "header_level": 3,
+   "order": 0,
+   "section": "3. Scoring a monastery",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "carcassonne:textlayer:p5:b1",
+   "bbox": [
+    43.5,
+    50.5,
+    324.3,
+    73.5
+   ],
+   "text_preview": "A monastery is completed when it is surrounded by tiles. Dur",
+   "region": "text",
+   "header_level": null,
+   "order": 1,
+   "section": "3. Scoring a monastery",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "carcassonne:textlayer:p5:b2",
+   "bbox": [
+    81.5,
+    73.5,
+    148.3,
+    85.0
+   ],
+   "text_preview": "monastery itself).",
+   "region": "text",
+   "header_level": null,
+   "order": 2,
+   "section": "3. Scoring a monastery",
+   "merge_with": "carcassonne:textlayer:p5:b1",
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "carcassonne:textlayer:p5:b3",
+   "bbox": [
+    379.7,
+    73.8,
+    385.5,
+    85.5
+   ],
+   "text_preview": "1",
+   "region": "picture",
+   "header_level": null,
+   "order": null,
+   "section": "3. Scoring a monastery",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": false
+  },
+  {
+   "block_id": "carcassonne:textlayer:p5:b4",
+   "bbox": [
+    417.6,
+    73.8,
+    423.4,
+    85.5
+   ],
+   "text_preview": "2",
+   "region": "picture",
+   "header_level": null,
+   "order": null,
+   "section": "3. Scoring a monastery",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": false
+  },
+  {
+   "block_id": "carcassonne:textlayer:p5:b5",
+   "bbox": [
+    455.5,
+    73.8,
+    461.4,
+    85.5
+   ],
+   "text_preview": "3",
+   "region": "picture",
+   "header_level": null,
+   "order": null,
+   "section": "3. Scoring a monastery",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": false
+  },
+  {
+   "block_id": "carcassonne:textlayer:p5:b6",
+   "bbox": [
+    84.5,
+    85.1,
+    338.7,
+    96.5
+   ],
+   "text_preview": "Perfect! By placing this tile, you complete your monastery. ",
+   "region": "text",
+   "header_level": null,
+   "order": 3,
+   "section": "3. Scoring a monastery",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "carcassonne:textlayer:p5:b7",
+   "bbox": [
+    114.5,
+    96.6,
+    329.9,
+    108.0
+   ],
+   "text_preview": "you 9 points and allows you to take your meeple back.",
+   "region": "text",
+   "header_level": null,
+   "order": 4,
+   "section": "3. Scoring a monastery",
+   "merge_with": "carcassonne:textlayer:p5:b6",
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "carcassonne:textlayer:p5:b8",
+   "bbox": [
+    454.3,
+    108.6,
+    460.9,
+    120.7
+   ],
+   "text_preview": "4",
+   "region": "picture",
+   "header_level": null,
+   "order": null,
+   "section": "3. Scoring a monastery",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": false
+  },
+  {
+   "block_id": "carcassonne:textlayer:p5:b9",
+   "bbox": [
+    379.4,
+    111.5,
+    385.2,
+    123.2
+   ],
+   "text_preview": "8",
+   "region": "picture",
+   "header_level": null,
+   "order": null,
+   "section": "3. Scoring a monastery",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": false
+  },
+  {
+   "block_id": "carcassonne:textlayer:p5:b10",
+   "bbox": [
+    417.5,
+    111.5,
+    423.3,
+    123.2
+   ],
+   "text_preview": "9",
+   "region": "picture",
+   "header_level": null,
+   "order": null,
+   "section": "3. Scoring a monastery",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": false
+  },
+  {
+   "block_id": "carcassonne:textlayer:p5:b11",
+   "bbox": [
+    379.5,
+    149.2,
+    385.3,
+    160.9
+   ],
+   "text_preview": "7",
+   "region": "picture",
+   "header_level": null,
+   "order": null,
+   "section": "3. Scoring a monastery",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": false
+  },
+  {
+   "block_id": "carcassonne:textlayer:p5:b12",
+   "bbox": [
+    417.3,
+    149.2,
+    423.2,
+    160.9
+   ],
+   "text_preview": "6",
+   "region": "picture",
+   "header_level": null,
+   "order": null,
+   "section": "3. Scoring a monastery",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": false
+  },
+  {
+   "block_id": "carcassonne:textlayer:p5:b13",
+   "bbox": [
+    455.3,
+    149.2,
+    461.1,
+    160.9
+   ],
+   "text_preview": "5",
+   "region": "picture",
+   "header_level": null,
+   "order": null,
+   "section": "3. Scoring a monastery",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": false
+  },
+  {
+   "block_id": "carcassonne:textlayer:p5:b14",
+   "bbox": [
+    34.0,
+    180.3,
+    467.7,
+    203.2
+   ],
+   "text_preview": "And voilà! We have already seen most of the rules for Carcas",
+   "region": "text",
+   "header_level": null,
+   "order": 5,
+   "section": "3. Scoring a monastery",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "carcassonne:textlayer:p5:b15",
+   "bbox": [
+    47.1,
+    208.9,
+    100.0,
+    223.1
+   ],
+   "text_preview": "Summary",
+   "region": "title",
+   "header_level": 2,
+   "order": 6,
+   "section": "Summary",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "carcassonne:textlayer:p5:b16",
+   "bbox": [
+    38.3,
+    226.9,
+    107.1,
+    238.7
+   ],
+   "text_preview": "1. Placing a tile",
+   "region": "title",
+   "header_level": 3,
+   "order": 7,
+   "section": "1. Placing a tile",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "carcassonne:textlayer:p5:b17",
+   "bbox": [
+    43.5,
+    247.7,
+    466.6,
+    272.1
+   ],
+   "text_preview": " You must place your drawn tile in such a way that it cont",
+   "region": "text",
+   "header_level": null,
+   "order": 8,
+   "section": "1. Placing a tile",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "carcassonne:textlayer:p5:b18",
+   "bbox": [
+    50.6,
+    272.2,
+    130.0,
+    283.6
+   ],
+   "text_preview": "and draw a new one.",
+   "region": "text",
+   "header_level": null,
+   "order": 9,
+   "section": "1. Placing a tile",
+   "merge_with": "carcassonne:textlayer:p5:b17",
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "carcassonne:textlayer:p5:b19",
+   "bbox": [
+    38.3,
+    298.3,
+    125.4,
+    310.2
+   ],
+   "text_preview": "2. Placing a meeple",
+   "region": "title",
+   "header_level": 3,
+   "order": 10,
+   "section": "2. Placing a meeple",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "carcassonne:textlayer:p5:b20",
+   "bbox": [
+    43.5,
+    319.2,
+    386.9,
+    343.6
+   ],
+   "text_preview": " You may place a meeple on the tile you’ve just placed.\n",
+   "region": "text",
+   "header_level": null,
+   "order": 11,
+   "section": "2. Placing a meeple",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "carcassonne:textlayer:p5:b21",
+   "bbox": [
+    38.3,
+    358.2,
+    127.3,
+    370.1
+   ],
+   "text_preview": "3. Scoring a feature",
+   "region": "title",
+   "header_level": 3,
+   "order": 12,
+   "section": "3. Scoring a feature",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "carcassonne:textlayer:p5:b22",
+   "bbox": [
+    43.5,
+    379.1,
+    429.0,
+    390.5
+   ],
+   "text_preview": " A road is completed when both ends lead to a village, a c",
+   "region": "text",
+   "header_level": null,
+   "order": 13,
+   "section": "3. Scoring a feature",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "carcassonne:textlayer:p5:b23",
+   "bbox": [
+    43.5,
+    391.1,
+    449.9,
+    415.5
+   ],
+   "text_preview": "Each tile in a completed road is worth 1 point.\n A city is",
+   "region": "text",
+   "header_level": null,
+   "order": 14,
+   "section": "3. Scoring a feature",
+   "merge_with": "carcassonne:textlayer:p5:b22",
+   "split_note": "Contains the 2nd line of the \"road\" bullet AND the first line of the \"city\" bullet.",
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "carcassonne:textlayer:p5:b24",
+   "bbox": [
+    43.5,
+    416.0,
+    463.3,
+    440.4
+   ],
+   "text_preview": "completed city is worth 2 points. Each coat of arms in the c",
+   "region": "text",
+   "header_level": null,
+   "order": 15,
+   "section": "3. Scoring a feature",
+   "merge_with": "carcassonne:textlayer:p5:b23",
+   "split_note": "Contains the 2nd line of the \"city\" bullet and part of the next bullet marker area; boundaries between bullets do not follow block boundaries.",
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "carcassonne:textlayer:p5:b25",
+   "bbox": [
+    43.5,
+    440.9,
+    455.3,
+    465.3
+   ],
+   "text_preview": "tiles and the one with the monastery itself) is worth 1 poin",
+   "region": "text",
+   "header_level": null,
+   "order": 16,
+   "section": "3. Scoring a feature",
+   "merge_with": "carcassonne:textlayer:p5:b24",
+   "split_note": "Contains the end of the \"monastery\" bullet AND the first line of the \"Scoring always occurs\" bullet.",
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "carcassonne:textlayer:p5:b26",
+   "bbox": [
+    43.5,
+    465.8,
+    468.3,
+    504.1
+   ],
+   "text_preview": "feature earns points.\n After each scoring, return to your ",
+   "region": "text",
+   "header_level": null,
+   "order": 17,
+   "section": "3. Scoring a feature",
+   "merge_with": "carcassonne:textlayer:p5:b25",
+   "split_note": "Contains the end of the \"Scoring always occurs\" bullet, the whole bullet \"After each scoring ...\", and the first line of the \"If there are multiple meeples\" bullet.",
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "carcassonne:textlayer:p5:b27",
+   "bbox": [
+    43.5,
+    504.7,
+    459.0,
+    540.9
+   ],
+   "text_preview": "all other players receive nothing. When more than one player",
+   "region": "text",
+   "header_level": null,
+   "order": 18,
+   "section": "3. Scoring a feature",
+   "merge_with": "carcassonne:textlayer:p5:b26",
+   "split_note": "Second line of the last bullet plus the bold closing note \"(Note: How can there be more than one meeple ...)\".",
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "carcassonne:textlayer:p5:b28",
+   "bbox": [
+    47.1,
+    566.4,
+    235.6,
+    580.6
+   ],
+   "text_preview": "Many meeples in the same feature",
+   "region": "title",
+   "header_level": 2,
+   "order": 19,
+   "section": "Many meeples in the same feature",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "carcassonne:textlayer:p5:b29",
+   "bbox": [
+    259.2,
+    593.1,
+    371.6,
+    685.0
+   ],
+   "text_preview": "During a following turn, you\ndraw this tile and decide to\nco",
+   "region": "caption",
+   "header_level": null,
+   "order": 21,
+   "section": "Many meeples in the same feature",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "carcassonne:textlayer:p5:b30",
+   "bbox": [
+    34.0,
+    593.1,
+    145.2,
+    685.0
+   ],
+   "text_preview": "The tile you’ve just drawn could\ncontinue the road. However,",
+   "region": "caption",
+   "header_level": null,
+   "order": 20,
+   "section": "Many meeples in the same feature",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "carcassonne:textlayer:p5:b31",
+   "bbox": [
+    249.8,
+    720.1,
+    260.4,
+    741.4
+   ],
+   "text_preview": "5",
+   "region": "header_footer",
+   "header_level": null,
+   "order": null,
+   "section": null,
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": false
+  }
+ ],
+ "review_applied": "annotations/parsing/review.md",
+ "corrections_applied": 3
+}

@@ -1,0 +1,12 @@
+# S1.5b acceptance subset, fixed BEFORE the run (decision of Vadym: one Groq daily quota, 200k tokens/day,
+# ~15k per PDF -> 10 documents, <= ~150k tokens). Rule, independent of results:
+# within each truth kind sort document ids alphabetically and take `n` evenly spaced items:
+# index_j = round(j * (len - 1) / (n - 1)), j = 0..n-1 (n = 1 -> the first item).
+# standalone = 3 base games + 1 "other game" (a separate game found among relatives).
+# standalone_compatible has a single document in the set (dominion-intrigue).
+pass_threshold: 0.9          # >= 9/10 types and bases
+quota:
+  standalone: 4
+  expansion: 3
+  appendix: 2
+  standalone_compatible: 1

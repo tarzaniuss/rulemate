@@ -1,0 +1,42 @@
+# P9 repeat (T9.4). FIXED 2026-10-09 BEFORE the run; no value is changed after looking at results.
+# Reason: reports/p9_errors.md - in run 1 the seed list was the whole reranker top-30, so the graph could never lift a
+# top-30 chunk that did not fit into the context. Here the graph runs in "pool" mode (retrieve/graph_expand.py, `pool=`):
+# active seeds = those that fit the budget (as A0skip); candidates = every other chunk INCLUDING the rest of the top-30;
+# candidate score = best active seed score * decay^hop * edge weight (own reranker score not used).
+# Graph constants are the OLD ones (decay 0.5, per_seed_limit 3, max_hops 1, preserve_top_n 3, EDGE_WEIGHT unchanged).
+date: 2026-10-09
+selected: experiments/p8_selected.yaml
+pool_mode: true
+budgets: [2500, 1500]        # first = main
+arms:                        # arm -> edge types ([] = no edges: control with the same seed packing)
+  A0skip: []
+  A1p: [explicit_ref, exception_of, term_def, expansion_modifies]       # all types except parent (main arm)
+  A1p_all: [explicit_ref, exception_of, term_def, expansion_modifies, parent]   # reference only
+  ablp_ref_exp: [explicit_ref, expansion_modifies]
+  ablp_exception: [exception_of]
+  ablp_termdef: [term_def]
+pairs:                       # [x, y]: paired difference x - y; the first one is the PRIMARY pair
+  - [A1p, A0skip]
+  - [A1p_all, A0skip]
+  - [ablp_ref_exp, A0skip]
+  - [ablp_exception, A0skip]
+  - [ablp_termdef, A0skip]
+primary: [A1p, A0skip]
+context_arms: [A0skip, A1p]  # contexts_<arm>.jsonl for P10 (outside git)
+questions_dev: "from selected.questions (bgg + agent, 76 questions); diagnostics only (the changes were motivated by them)"
+questions_control: [annotations/questions/control.jsonl]   # 20 new questions written independently; the MAIN conclusion
+questions_control2: [annotations/questions/control2.jsonl]   # 10 questions, answer split between two places; written blind, checked by checker
+# Added 2026-10-09 BEFORE the control2 run (decision of Vadym, DECISIONS №18). Graph constants above are NOT changed.
+# On control2 net >= +3 over 10 questions is almost unreachable, so the reading rule for control2 is:
+# Set change BEFORE the run (checker review, 2026-10-09): ctl2_dominion_01 dropped (one passage alone suffices, not a two-place
+# question) -> control2 has 9 questions; ctl2_wingspan_02 evidence quote and answer text fixed. Reading rule below uses these 9.
+# Edges for pandemic-on-the-brink are NOT available (Gemini quota exhausted): the graph is exactly the one of the earlier P9 runs.
+# Consequence: ctl2_pandemic_01 (evidence in pandemic-on-the-brink) cannot be helped by the graph - reported as a limitation.
+control2_reading_rule: >
+  S = control2 questions where A0skip (budget 2500, scope A) does NOT contain all evidence (all-evidence = false).
+  If |S| < 3: the verdict is "insufficient data for a conclusion" (no pass, no fail).
+  Otherwise the graph (primary arm A1p vs A0skip) PASSES iff it fixes >= ceil(|S|/2) questions of S (all-evidence false -> true)
+  AND worsens none of the 10 control2 questions (all-evidence true -> false). Otherwise it does NOT pass.
+  The earlier criterion (net >= +3 on the complex dev questions) stays as reported for dev and control v1; the final summary
+  for H5 gives dev + control v1 + control2 side by side without pooling them into one number.
+criterion: "complex (rule_exception+cross_ref+expansion): net all-evidence wins - losses >= 3 and fact not worse (net >= 0); budget 2500, scope A, primary pair"

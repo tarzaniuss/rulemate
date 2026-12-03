@@ -1,0 +1,534 @@
+{
+ "document_id": "dominion-intrigue",
+ "page": 3,
+ "pdf_sha256": "da2602b076caad71a42f3d9f862f9ecd34a538ffd99e76ba7acad2f26b65e847",
+ "source_parser": "textlayer",
+ "annotator": "llm (annotator)",
+ "checked_by": "checker",
+ "created_at": "2026-10-07",
+ "notes": "EXPANSION document page, same layout family as dominion p7 (wide left column plus narrow brown sidebar column of short restatements). The graphic banner \"PLAYING THE GAME\" is not in the text layer. Headings TURN OVERVIEW (1) and ACTION PHASE (3) are fused with their first paragraph by the text layer: region title level 2 + split_note. Block 6 (bold lead-in \"Here are some of the common terms ...\") is a level-3 heading. Each glossary paragraph is split into first-line block + rest (7+9, 10+12, 13+15, 16+18, 19+21, 22+24): merge_with. Sidebar blocks: 0,2,4,8,11,14,17,20,23; each is placed in reading order right after the main block it sits beside.",
+ "blocks": [
+  {
+   "block_id": "dominion-intrigue:textlayer:p3:b0",
+   "bbox": [
+    428.0,
+    62.3,
+    569.8,
+    133.3
+   ],
+   "text_preview": "Players take turns in clockwise\norder. Each turn, the player",
+   "region": "sidebar",
+   "header_level": null,
+   "order": 1,
+   "section": "TURN OVERVIEW",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "dominion-intrigue:textlayer:p3:b1",
+   "bbox": [
+    28.3,
+    50.5,
+    413.6,
+    137.7
+   ],
+   "text_preview": "TURN OVERVIEW\nThere are three phases (a, b, and c) to each t",
+   "region": "title",
+   "header_level": 2,
+   "order": 0,
+   "section": "TURN OVERVIEW",
+   "merge_with": null,
+   "split_note": "Fused: heading \"TURN OVERVIEW\" + paragraph and the a/b/c list in one block.",
+   "heading_text": "TURN OVERVIEW",
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "dominion-intrigue:textlayer:p3:b2",
+   "bbox": [
+    428.0,
+    164.3,
+    569.8,
+    247.3
+   ],
+   "text_preview": "The player may play one action\ncard if he has one. This is\no",
+   "region": "sidebar",
+   "header_level": null,
+   "order": 3,
+   "section": "ACTION PHASE",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "dominion-intrigue:textlayer:p3:b3",
+   "bbox": [
+    28.3,
+    152.1,
+    415.8,
+    252.1
+   ],
+   "text_preview": "ACTION PHASE\nIn the Action phase, the player may play one Ac",
+   "region": "title",
+   "header_level": 2,
+   "order": 2,
+   "section": "ACTION PHASE",
+   "merge_with": null,
+   "split_note": "Fused: heading \"ACTION PHASE\" + paragraph in one block.",
+   "heading_text": "ACTION PHASE",
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "dominion-intrigue:textlayer:p3:b4",
+   "bbox": [
+    428.0,
+    267.3,
+    569.8,
+    362.3
+   ],
+   "text_preview": "As players may be able and\nchoose to play several action\ncar",
+   "region": "sidebar",
+   "header_level": null,
+   "order": 5,
+   "section": "ACTION PHASE",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "dominion-intrigue:textlayer:p3:b5",
+   "bbox": [
+    28.3,
+    266.5,
+    416.1,
+    366.4
+   ],
+   "text_preview": "To play an Action, the player takes an Action card from his ",
+   "region": "text",
+   "header_level": null,
+   "order": 4,
+   "section": "ACTION PHASE",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "dominion-intrigue:textlayer:p3:b6",
+   "bbox": [
+    28.3,
+    380.8,
+    332.6,
+    391.8
+   ],
+   "text_preview": "Here are some of the common terms used on the Action cards:",
+   "region": "title",
+   "header_level": 3,
+   "order": 6,
+   "section": "Here are some of the common terms used on the Action cards:",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": true,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "dominion-intrigue:textlayer:p3:b7",
+   "bbox": [
+    28.3,
+    406.2,
+    390.8,
+    417.2
+   ],
+   "text_preview": "\"+X Action(s)\" – the player may play X number of additional ",
+   "region": "text",
+   "header_level": null,
+   "order": 7,
+   "section": "Here are some of the common terms used on the Action cards:",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "dominion-intrigue:textlayer:p3:b8",
+   "bbox": [
+    428.0,
+    406.3,
+    569.8,
+    489.4
+   ],
+   "text_preview": "+ X Action(s): player can play X\nmore Actions in Action phas",
+   "region": "sidebar",
+   "header_level": null,
+   "order": 9,
+   "section": "Here are some of the common terms used on the Action cards:",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "dominion-intrigue:textlayer:p3:b9",
+   "bbox": [
+    36.8,
+    418.9,
+    416.3,
+    493.4
+   ],
+   "text_preview": "Action(s) adds to the number of Actions that can be played i",
+   "region": "text",
+   "header_level": null,
+   "order": 8,
+   "section": "Here are some of the common terms used on the Action cards:",
+   "merge_with": "dominion-intrigue:textlayer:p3:b7",
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "dominion-intrigue:textlayer:p3:b10",
+   "bbox": [
+    28.3,
+    507.8,
+    412.6,
+    518.8
+   ],
+   "text_preview": "\"+X Card(s)\" – the player immediately draws X number of card",
+   "region": "text",
+   "header_level": null,
+   "order": 10,
+   "section": "Here are some of the common terms used on the Action cards:",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "dominion-intrigue:textlayer:p3:b11",
+   "bbox": [
+    428.0,
+    514.4,
+    569.7,
+    537.4
+   ],
+   "text_preview": "+ X Card(s): player must draw X\nmore Cards immediately",
+   "region": "sidebar",
+   "header_level": null,
+   "order": 12,
+   "section": "Here are some of the common terms used on the Action cards:",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "dominion-intrigue:textlayer:p3:b12",
+   "bbox": [
+    36.8,
+    520.5,
+    403.1,
+    557.0
+   ],
+   "text_preview": "are not enough cards in his Deck, he draws as many as he can",
+   "region": "text",
+   "header_level": null,
+   "order": 11,
+   "section": "Here are some of the common terms used on the Action cards:",
+   "merge_with": "dominion-intrigue:textlayer:p3:b10",
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "dominion-intrigue:textlayer:p3:b13",
+   "bbox": [
+    28.3,
+    571.4,
+    402.1,
+    582.4
+   ],
+   "text_preview": "\"+ X \" – the player has X number of additional coins to spen",
+   "region": "text",
+   "header_level": null,
+   "order": 13,
+   "section": "Here are some of the common terms used on the Action cards:",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "dominion-intrigue:textlayer:p3:b14",
+   "bbox": [
+    428.0,
+    571.9,
+    569.8,
+    594.9
+   ],
+   "text_preview": "+ X : player can spend X more\ncoins this turn",
+   "region": "sidebar",
+   "header_level": null,
+   "order": 15,
+   "section": "Here are some of the common terms used on the Action cards:",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "dominion-intrigue:textlayer:p3:b15",
+   "bbox": [
+    36.8,
+    584.1,
+    308.3,
+    595.1
+   ],
+   "text_preview": "player does not take additional Treasure cards for these coi",
+   "region": "text",
+   "header_level": null,
+   "order": 14,
+   "section": "Here are some of the common terms used on the Action cards:",
+   "merge_with": "dominion-intrigue:textlayer:p3:b13",
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "dominion-intrigue:textlayer:p3:b16",
+   "bbox": [
+    28.3,
+    609.5,
+    391.3,
+    620.5
+   ],
+   "text_preview": "\"+1 Buy\" – the player may buy an additional card from the Su",
+   "region": "text",
+   "header_level": null,
+   "order": 16,
+   "section": "Here are some of the common terms used on the Action cards:",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "dominion-intrigue:textlayer:p3:b17",
+   "bbox": [
+    428.0,
+    613.9,
+    569.8,
+    636.9
+   ],
+   "text_preview": "+1 Buy: player may buy 1 more\ncard in Buy phase",
+   "region": "sidebar",
+   "header_level": null,
+   "order": 18,
+   "section": "Here are some of the common terms used on the Action cards:",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "dominion-intrigue:textlayer:p3:b18",
+   "bbox": [
+    36.8,
+    622.2,
+    366.7,
+    645.9
+   ],
+   "text_preview": "phase of his turn. +1 Buy adds to your potential Buys, it do",
+   "region": "text",
+   "header_level": null,
+   "order": 17,
+   "section": "Here are some of the common terms used on the Action cards:",
+   "merge_with": "dominion-intrigue:textlayer:p3:b16",
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "dominion-intrigue:textlayer:p3:b19",
+   "bbox": [
+    28.3,
+    660.3,
+    401.5,
+    671.3
+   ],
+   "text_preview": "\"Discard\" – unless otherwise specified, discarded cards come",
+   "region": "text",
+   "header_level": null,
+   "order": 19,
+   "section": "Here are some of the common terms used on the Action cards:",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "dominion-intrigue:textlayer:p3:b20",
+   "bbox": [
+    428.0,
+    673.9,
+    569.8,
+    696.9
+   ],
+   "text_preview": "Discard: player puts cards face-\nup in his Discard pile",
+   "region": "sidebar",
+   "header_level": null,
+   "order": 21,
+   "section": "Here are some of the common terms used on the Action cards:",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "dominion-intrigue:textlayer:p3:b21",
+   "bbox": [
+    36.8,
+    673.0,
+    416.1,
+    734.8
+   ],
+   "text_preview": "When a player discards a card, he places the discarded card ",
+   "region": "text",
+   "header_level": null,
+   "order": 20,
+   "section": "Here are some of the common terms used on the Action cards:",
+   "merge_with": "dominion-intrigue:textlayer:p3:b19",
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "dominion-intrigue:textlayer:p3:b22",
+   "bbox": [
+    28.3,
+    749.2,
+    396.6,
+    760.2
+   ],
+   "text_preview": "\"Trash” – when a player trashes a card, he places it in the ",
+   "region": "text",
+   "header_level": null,
+   "order": 22,
+   "section": "Here are some of the common terms used on the Action cards:",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "dominion-intrigue:textlayer:p3:b23",
+   "bbox": [
+    428.0,
+    748.3,
+    569.8,
+    771.8
+   ],
+   "text_preview": "Trash: player puts card(s) in the\nTrash pile",
+   "region": "sidebar",
+   "header_level": null,
+   "order": 24,
+   "section": "Here are some of the common terms used on the Action cards:",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "dominion-intrigue:textlayer:p3:b24",
+   "bbox": [
+    36.8,
+    761.9,
+    410.6,
+    772.9
+   ],
+   "text_preview": "pile. Trashed cards are not returned to the Supply and are n",
+   "region": "text",
+   "header_level": null,
+   "order": 23,
+   "section": "Here are some of the common terms used on the Action cards:",
+   "merge_with": "dominion-intrigue:textlayer:p3:b22",
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "dominion-intrigue:textlayer:p3:b25",
+   "bbox": [
+    294.3,
+    811.9,
+    301.0,
+    823.9
+   ],
+   "text_preview": "3",
+   "region": "header_footer",
+   "header_level": null,
+   "order": null,
+   "section": null,
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": false
+  }
+ ],
+ "review_applied": "annotations/parsing/review.md",
+ "corrections_applied": 0
+}

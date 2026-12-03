@@ -1,0 +1,54 @@
+# Answer critic experiment. Written BEFORE any run (2026-11-17). Rules below are fixed; do not edit after the first run.
+name: answer_critic
+date: 2026-11-17
+motivation: >
+  Audit runs/2026-11-17_demo_audit1117 (36 questions): all gold facts were in the model context, yet the generator drops a
+  condition (qd_arknova_05), does not answer the asked question directly (qd_pandemic_05), omits needed facts
+  (qd_catan_02, qd_catan_04) and, for English questions, skips the V3 understanding layer (only uk artefacts exist) and
+  retells the excerpt (qd_carcassonne_01).
+mechanism_notes: >
+  General mechanisms only: no per-game, per-question or word-list rules. The critic prompt (app/backend/rulesapp/qa/critic.py,
+  version critic1) is fixed before the run and not tuned on these questions.
+
+variants:
+  A: current system (app-answer-v14 + HRAG V3 for uk questions); Settings.ANSWER_CRITIC=off, HRAG_ALL_LANGS=off
+  B: A + critic/revise step. One call on the `content` role model (gemini-3.1-flash-lite, separate quota), router mode=system,
+     inside limits_system caps. Input: question, draft answer, the SAME numbered excerpts the generator saw (+V3 notes if present).
+     Output JSON {ok, issues[{type, detail, excerpt}], revised}. ok / invalid / error -> draft kept; revised -> used, then the
+     normal post-processing (textclean, cite_refine, coverage). Settings.ANSWER_CRITIC=on.
+  C: English questions only. B + Settings.HRAG_ALL_LANGS=on (the uk game-model units / chunk contexts are used for questions in any
+     language; the answer stays in the question's language).
+
+questions:
+  - annotations/questions/quality_demo.jsonl      # 36
+  - annotations/questions/hrag_questions.jsonl    # 18 (the 9 Munchkin questions are skipped if the game is not in the library)
+  c_subset: language == en of the questions that run
+
+commands:
+  A: python scripts/system_demo_run.py --label crit_A --hrag-questions --no-cache
+  B: python scripts/system_demo_run.py --label crit_B --hrag-questions --no-cache --critic
+  C: python scripts/system_demo_run.py --label crit_C --hrag-questions --no-cache --critic --hrag-all-langs --lang en
+  # the router's own response cache stays on (temperature 0): B's draft is identical to A's when the request is identical,
+  # so B vs A isolates the critic. Added latency of B = the critic call's own latency (recorded in answer diagnostics).
+
+metrics:
+  blind_pairwise:   # primary; read by the evaluator, who sees only the pairs file (answer X / Y in random order, key kept apart)
+    pairs: [A vs B on all questions; B vs C on the English subset]
+    verdict_per_pair: X better | Y better | tie
+    questions_with_identical_answers: counted as ties without showing them
+  automatic:
+    - key_fact_support: scripts/system_answer_fact_recall.py (bge-m3 cosine + digit numbers) on the quality_demo ids (hrag questions have no key facts)
+    - refusal_rate
+    - latency: total_s per question; median added latency of B over A (critic call latency)
+    - extra_llm_calls_tokens: critic calls and prompt+completion tokens
+    - citations: count, verified share
+    - anomalies: lang_check not in (ok, skip), foreign leaks, truncation != ok, parse_failed, numbers_not_in_sources
+    - critic: share ok / revised / issues_only / invalid / error; issue types per question
+
+adoption_rule:
+  B_adopted_if:
+    - evaluator judges B better in > 60% of the non-tied A-vs-B pairs
+    - AND anomaly count (lang_check/foreign/truncation/parse_failed) and refusal count of B are not above A
+    - AND median added latency <= 6 s
+  C_adopted_if: same three conditions for C vs B on the English subset
+  production: flags stay OFF in production until the evaluator decides.

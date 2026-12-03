@@ -1,0 +1,642 @@
+{
+ "1": {
+  "game": "ark-nova",
+  "source": "v7",
+  "level": "standard"
+ },
+ "2": {
+  "game": "pandemic",
+  "source": "v7",
+  "level": "expert"
+ },
+ "3": {
+  "game": "pandemic",
+  "source": "v7",
+  "level": "standard"
+ },
+ "4": {
+  "game": "ark-nova",
+  "source": "v7",
+  "level": "standard"
+ },
+ "5": {
+  "game": "ark-nova",
+  "source": "v6",
+  "level": null
+ },
+ "6": {
+  "game": "pandemic",
+  "source": "v7",
+  "level": "basic"
+ },
+ "7": {
+  "game": "ark-nova",
+  "source": "v7",
+  "level": "expert"
+ },
+ "8": {
+  "game": "pandemic",
+  "source": "v7",
+  "level": "standard"
+ },
+ "9": {
+  "game": "wingspan",
+  "source": "v7",
+  "level": "expert"
+ },
+ "10": {
+  "game": "pandemic",
+  "source": "v7",
+  "level": "basic"
+ },
+ "11": {
+  "game": "ark-nova",
+  "source": "v7",
+  "level": "basic"
+ },
+ "12": {
+  "game": "wingspan",
+  "source": "v7",
+  "level": "expert"
+ },
+ "13": {
+  "game": "ark-nova",
+  "source": "v7",
+  "level": "expert"
+ },
+ "14": {
+  "game": "ark-nova",
+  "source": "v7",
+  "level": "expert"
+ },
+ "15": {
+  "game": "ark-nova",
+  "source": "v7",
+  "level": "basic"
+ },
+ "16": {
+  "game": "pandemic",
+  "source": "v6",
+  "level": null
+ },
+ "17": {
+  "game": "wingspan",
+  "source": "v7",
+  "level": "standard"
+ },
+ "18": {
+  "game": "wingspan",
+  "source": "v7",
+  "level": "expert"
+ },
+ "19": {
+  "game": "pandemic",
+  "source": "v7",
+  "level": "expert"
+ },
+ "20": {
+  "game": "pandemic",
+  "source": "v7",
+  "level": "basic"
+ },
+ "21": {
+  "game": "ark-nova",
+  "source": "v7",
+  "level": "basic"
+ },
+ "22": {
+  "game": "pandemic",
+  "source": "v7",
+  "level": "expert"
+ },
+ "23": {
+  "game": "ark-nova",
+  "source": "v7",
+  "level": "standard"
+ },
+ "24": {
+  "game": "pandemic",
+  "source": "v6",
+  "level": null
+ },
+ "25": {
+  "game": "pandemic",
+  "source": "v7",
+  "level": "basic"
+ },
+ "26": {
+  "game": "wingspan",
+  "source": "v7",
+  "level": "basic"
+ },
+ "27": {
+  "game": "pandemic",
+  "source": "v6",
+  "level": null
+ },
+ "28": {
+  "game": "wingspan",
+  "source": "v7",
+  "level": "basic"
+ },
+ "29": {
+  "game": "wingspan",
+  "source": "v6",
+  "level": null
+ },
+ "30": {
+  "game": "wingspan",
+  "source": "v7",
+  "level": "expert"
+ },
+ "31": {
+  "game": "ark-nova",
+  "source": "v7",
+  "level": "standard"
+ },
+ "32": {
+  "game": "wingspan",
+  "source": "v7",
+  "level": "basic"
+ },
+ "33": {
+  "game": "pandemic",
+  "source": "v7",
+  "level": "expert"
+ },
+ "34": {
+  "game": "wingspan",
+  "source": "v7",
+  "level": "basic"
+ },
+ "35": {
+  "game": "pandemic",
+  "source": "v7",
+  "level": "basic"
+ },
+ "36": {
+  "game": "pandemic",
+  "source": "v7",
+  "level": "basic"
+ },
+ "37": {
+  "game": "ark-nova",
+  "source": "v7",
+  "level": "standard"
+ },
+ "38": {
+  "game": "ark-nova",
+  "source": "v7",
+  "level": "expert"
+ },
+ "39": {
+  "game": "pandemic",
+  "source": "v7",
+  "level": "standard"
+ },
+ "40": {
+  "game": "ark-nova",
+  "source": "v7",
+  "level": "standard"
+ },
+ "41": {
+  "game": "pandemic",
+  "source": "v7",
+  "level": "basic"
+ },
+ "42": {
+  "game": "pandemic",
+  "source": "v7",
+  "level": "standard"
+ },
+ "43": {
+  "game": "wingspan",
+  "source": "v7",
+  "level": "basic"
+ },
+ "44": {
+  "game": "ark-nova",
+  "source": "v7",
+  "level": "basic"
+ },
+ "45": {
+  "game": "ark-nova",
+  "source": "v7",
+  "level": "expert"
+ },
+ "46": {
+  "game": "wingspan",
+  "source": "v7",
+  "level": "standard"
+ },
+ "47": {
+  "game": "pandemic",
+  "source": "v6",
+  "level": null
+ },
+ "48": {
+  "game": "pandemic",
+  "source": "v7",
+  "level": "standard"
+ },
+ "49": {
+  "game": "ark-nova",
+  "source": "v7",
+  "level": "basic"
+ },
+ "50": {
+  "game": "wingspan",
+  "source": "v7",
+  "level": "basic"
+ },
+ "51": {
+  "game": "wingspan",
+  "source": "v7",
+  "level": "standard"
+ },
+ "52": {
+  "game": "wingspan",
+  "source": "v6",
+  "level": null
+ },
+ "53": {
+  "game": "ark-nova",
+  "source": "v6",
+  "level": null
+ },
+ "54": {
+  "game": "ark-nova",
+  "source": "v7",
+  "level": "basic"
+ },
+ "55": {
+  "game": "ark-nova",
+  "source": "v7",
+  "level": "expert"
+ },
+ "56": {
+  "game": "ark-nova",
+  "source": "v7",
+  "level": "expert"
+ },
+ "57": {
+  "game": "pandemic",
+  "source": "v7",
+  "level": "basic"
+ },
+ "58": {
+  "game": "pandemic",
+  "source": "v7",
+  "level": "basic"
+ },
+ "59": {
+  "game": "wingspan",
+  "source": "v7",
+  "level": "standard"
+ },
+ "60": {
+  "game": "ark-nova",
+  "source": "v7",
+  "level": "standard"
+ },
+ "61": {
+  "game": "wingspan",
+  "source": "v7",
+  "level": "expert"
+ },
+ "62": {
+  "game": "pandemic",
+  "source": "v7",
+  "level": "standard"
+ },
+ "63": {
+  "game": "pandemic",
+  "source": "v7",
+  "level": "standard"
+ },
+ "64": {
+  "game": "wingspan",
+  "source": "v7",
+  "level": "expert"
+ },
+ "65": {
+  "game": "pandemic",
+  "source": "v7",
+  "level": "expert"
+ },
+ "66": {
+  "game": "wingspan",
+  "source": "v7",
+  "level": "basic"
+ },
+ "67": {
+  "game": "wingspan",
+  "source": "v7",
+  "level": "basic"
+ },
+ "68": {
+  "game": "ark-nova",
+  "source": "v7",
+  "level": "basic"
+ },
+ "69": {
+  "game": "pandemic",
+  "source": "v6",
+  "level": null
+ },
+ "70": {
+  "game": "ark-nova",
+  "source": "v7",
+  "level": "standard"
+ },
+ "71": {
+  "game": "wingspan",
+  "source": "v6",
+  "level": null
+ },
+ "72": {
+  "game": "ark-nova",
+  "source": "v7",
+  "level": "standard"
+ },
+ "73": {
+  "game": "pandemic",
+  "source": "v7",
+  "level": "expert"
+ },
+ "74": {
+  "game": "ark-nova",
+  "source": "v7",
+  "level": "standard"
+ },
+ "75": {
+  "game": "ark-nova",
+  "source": "v7",
+  "level": "expert"
+ },
+ "76": {
+  "game": "pandemic",
+  "source": "v7",
+  "level": "basic"
+ },
+ "77": {
+  "game": "wingspan",
+  "source": "v7",
+  "level": "basic"
+ },
+ "78": {
+  "game": "wingspan",
+  "source": "v7",
+  "level": "standard"
+ },
+ "79": {
+  "game": "pandemic",
+  "source": "v7",
+  "level": "standard"
+ },
+ "80": {
+  "game": "wingspan",
+  "source": "v7",
+  "level": "expert"
+ },
+ "81": {
+  "game": "ark-nova",
+  "source": "v7",
+  "level": "basic"
+ },
+ "82": {
+  "game": "ark-nova",
+  "source": "v6",
+  "level": null
+ },
+ "83": {
+  "game": "pandemic",
+  "source": "v7",
+  "level": "expert"
+ },
+ "84": {
+  "game": "wingspan",
+  "source": "v7",
+  "level": "basic"
+ },
+ "85": {
+  "game": "ark-nova",
+  "source": "v6",
+  "level": null
+ },
+ "86": {
+  "game": "ark-nova",
+  "source": "v7",
+  "level": "basic"
+ },
+ "87": {
+  "game": "pandemic",
+  "source": "v7",
+  "level": "basic"
+ },
+ "88": {
+  "game": "pandemic",
+  "source": "v6",
+  "level": null
+ },
+ "89": {
+  "game": "wingspan",
+  "source": "v7",
+  "level": "expert"
+ },
+ "90": {
+  "game": "ark-nova",
+  "source": "v7",
+  "level": "basic"
+ },
+ "91": {
+  "game": "pandemic",
+  "source": "v7",
+  "level": "expert"
+ },
+ "92": {
+  "game": "wingspan",
+  "source": "v7",
+  "level": "expert"
+ },
+ "93": {
+  "game": "wingspan",
+  "source": "v7",
+  "level": "expert"
+ },
+ "94": {
+  "game": "wingspan",
+  "source": "v6",
+  "level": null
+ },
+ "95": {
+  "game": "ark-nova",
+  "source": "v7",
+  "level": "expert"
+ },
+ "96": {
+  "game": "ark-nova",
+  "source": "v7",
+  "level": "standard"
+ },
+ "97": {
+  "game": "pandemic",
+  "source": "v7",
+  "level": "expert"
+ },
+ "98": {
+  "game": "pandemic",
+  "source": "v7",
+  "level": "standard"
+ },
+ "99": {
+  "game": "wingspan",
+  "source": "v7",
+  "level": "standard"
+ },
+ "100": {
+  "game": "pandemic",
+  "source": "v6",
+  "level": null
+ },
+ "101": {
+  "game": "pandemic",
+  "source": "v7",
+  "level": "expert"
+ },
+ "102": {
+  "game": "pandemic",
+  "source": "v7",
+  "level": "expert"
+ },
+ "103": {
+  "game": "ark-nova",
+  "source": "v7",
+  "level": "expert"
+ },
+ "104": {
+  "game": "wingspan",
+  "source": "v6",
+  "level": null
+ },
+ "105": {
+  "game": "wingspan",
+  "source": "v7",
+  "level": "standard"
+ },
+ "106": {
+  "game": "ark-nova",
+  "source": "v7",
+  "level": "basic"
+ },
+ "107": {
+  "game": "wingspan",
+  "source": "v7",
+  "level": "expert"
+ },
+ "108": {
+  "game": "ark-nova",
+  "source": "v6",
+  "level": null
+ },
+ "109": {
+  "game": "ark-nova",
+  "source": "v6",
+  "level": null
+ },
+ "110": {
+  "game": "wingspan",
+  "source": "v6",
+  "level": null
+ },
+ "111": {
+  "game": "pandemic",
+  "source": "v7",
+  "level": "standard"
+ },
+ "112": {
+  "game": "wingspan",
+  "source": "v7",
+  "level": "standard"
+ },
+ "113": {
+  "game": "wingspan",
+  "source": "v6",
+  "level": null
+ },
+ "114": {
+  "game": "ark-nova",
+  "source": "v7",
+  "level": "expert"
+ },
+ "115": {
+  "game": "pandemic",
+  "source": "v6",
+  "level": null
+ },
+ "116": {
+  "game": "pandemic",
+  "source": "v7",
+  "level": "basic"
+ },
+ "117": {
+  "game": "ark-nova",
+  "source": "v6",
+  "level": null
+ },
+ "118": {
+  "game": "pandemic",
+  "source": "v7",
+  "level": "standard"
+ },
+ "119": {
+  "game": "wingspan",
+  "source": "v7",
+  "level": "standard"
+ },
+ "120": {
+  "game": "wingspan",
+  "source": "v6",
+  "level": null
+ },
+ "121": {
+  "game": "ark-nova",
+  "source": "v7",
+  "level": "expert"
+ },
+ "122": {
+  "game": "wingspan",
+  "source": "v7",
+  "level": "expert"
+ },
+ "123": {
+  "game": "pandemic",
+  "source": "v7",
+  "level": "standard"
+ },
+ "124": {
+  "game": "ark-nova",
+  "source": "v7",
+  "level": "basic"
+ },
+ "125": {
+  "game": "ark-nova",
+  "source": "v6",
+  "level": null
+ },
+ "126": {
+  "game": "pandemic",
+  "source": "v7",
+  "level": "expert"
+ },
+ "127": {
+  "game": "ark-nova",
+  "source": "v6",
+  "level": null
+ },
+ "128": {
+  "game": "ark-nova",
+  "source": "v7",
+  "level": "standard"
+ }
+}

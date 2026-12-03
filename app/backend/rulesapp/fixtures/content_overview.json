@@ -1,0 +1,34 @@
+{
+  "kind": "overview",
+  "status": "ready",
+  "lang": "en",
+  "job_id": null,
+  "model": "openai/gpt-oss-120b",
+  "provider": "groq",
+  "prompt_version": "overview-v1",
+  "content": {
+    "kind": "overview",
+    "paragraphs": [
+      {
+        "heading": "Goal",
+        "text": "Be the first player to reach 10 victory points.",
+        "sources": [
+          {
+            "document_id": "catan-base",
+            "page": 2
+          }
+        ]
+      },
+      {
+        "heading": "Turn structure",
+        "text": "Roll dice, collect resources, trade, then build.",
+        "sources": [
+          {
+            "document_id": "catan-base",
+            "page": 4
+          }
+        ]
+      }
+    ]
+  }
+}

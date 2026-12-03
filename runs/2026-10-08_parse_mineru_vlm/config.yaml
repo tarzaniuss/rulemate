@@ -1,0 +1,38 @@
+meta:
+  backfilled: true
+  run_started_at: '2026-10-07T19:22:12.549456+00:00'
+  git:
+    commit: 956361e21aaaa677362865484f6c7056381417b7
+    branch: null
+    dirty: null
+    dirty_files: null
+  packages:
+    pymupdf: 1.28.2
+    pymupdf4llm: 1.28.2
+    pymupdf_layout: 1.28.2
+    docling: 2.135.0
+    torch: 2.11.0+cu128
+    torchvision: 0.26.0+cu128
+    transformers: 5.19.0
+    sentence-transformers: 6.1.0
+    qdrant-client: 1.19.1
+    litellm: 1.104.0
+    bm25s: 0.3.13
+    pydantic: 2.13.5
+    numpy: 2.5.3
+    mineru: 2.7.6
+  packages_as_of_backfill: true
+  hardware:
+    cpu: AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD
+    cores_logical: 12
+    ram_gb: 31.6
+    gpu:
+    - name: NVIDIA GeForce RTX 4070
+      vram_gb: 12.0
+      driver: '591.86'
+    cuda_available: true
+  python: 3.12.15
+  seed: null
+  created_at: '2026-10-07T21:24:48.821989+00:00'
+note: stopped_early
+note_detail: stopped manually after 18 of 48 documents (188 pages) due to speed (~37 s/page on this GPU)

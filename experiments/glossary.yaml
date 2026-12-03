@@ -1,0 +1,12 @@
+# Glossary experiment (outside the product). Success criteria fixed BEFORE the v2 generation run.
+name: glossary
+max_iterations: 2          # v1 was iteration 0 (exploratory); v2 = iteration 1; if iteration 2 fails, the idea is dropped
+criteria:
+  a_correct_and_useful: ">= 85% of explanations in the verifier's random sample are correct and useful (judged against the PDF text)"
+  b_min_terms_per_game: ">= 12 terms per game for Catan, Dominion, Scythe"
+  c_language_errors: "<= 1 language error per 20 sampled terms"
+  d_generic_words: "<= 10% generic (non game-specific) words among accepted terms"
+sample: "15 random accepted terms per game, fixed seed"
+games: [Catan, Dominion, Scythe, Pandemic, Wingspan, "The Witcher: Old World"]
+quote_threshold: 0.8
+token_budget_target: 250000

@@ -1,0 +1,63 @@
+# Layout experiment: stop gluing diagram labels / sidebars into rule chunks. Written BEFORE the first run.
+# Scope: every PDF in data/pdfs (the library PDFs as the app uses them: parser pymupdf_layout, method structural).
+# No LLM calls; scratch indexes only (in-memory / scratch dir). The live app DB and Qdrant are not touched.
+variants:
+  B0: {description: "current behaviour (all flags off)", parser: {figure_blocks: false}, chunker: {}}
+  B1:
+    description: "figure blocks: layout picture box text without raster, and short-line label clusters, become region=figure;
+                  excluded from main chunks; one small chunk per figure block (id <doc>:structural:fig:<i>)"
+    parser: {figure_blocks: true}
+    chunker: {figure_chunks: true}
+  B2:
+    description: "B1 + geometric break (next block on the same page without horizontal overlap that starts above the
+                  previous one opens a new chunk) + split_on_path_change"
+    parser: {figure_blocks: true}
+    chunker: {figure_chunks: true, geometric_break: true, split_on_path_change: true}
+figure_rules:   # general, no per-game or per-word lists
+  picture_box: "text lines of a layout picture box that are not over a real raster image -> figure"
+  label_cluster: "layout text box with >= 4 lines, median <= 3 words per line, no line ending in . ! ? : ; -> figure"
+metrics:
+  a_retrieval:
+    what: "gold key-fact quote (annotations/questions/quality_demo.jsonl, 100 facts) hit in the retrieved context"
+    method: "replica of scripts/system_retrieval_coverage.py hit rule (>= 80% quote words, evidence_check.quote_coverage):
+             bge-m3 dense top-30 over the chunks of the question scope documents (+ fact documents), bge-reranker-v2-m3,
+             whole chunks under a 2500-token budget (retrieve.budget.select_by_tokens); no planner / term bridge / section
+             expansion (the full select_context needs the live DB). Same replica for B0/B1/B2. Also: share of facts that
+             some chunk holds at all (chunk_holds)."
+    guard: "B1/B2 may not lose more than 1 percentage point of facts vs B0"
+  b_purity:
+    what: "for the best chunk that hits each gold quote: number of distinct blocks (= layout boxes) in the chunk, and the
+           share of chunk words outside the gold block (block of the chunk with most quote words)"
+    improves_clearly: "mean distinct boxes down >= 10% relative AND mean outside-share down >= 10% relative"
+  c_parse_coverage:
+    what: "ragrules.eval.parse_coverage.page_coverage lost-words total over all pages (figure blocks count like text);
+           and chunk word conservation: words in chunks (main + figure) vs B0 chunks"
+    guard: "lost_total_pct of B1/B2 not higher than B0 by more than 0.1 point; figure words not dropped"
+decision_rule: "adopt the best variant (B2 over B1 over B0 by purity) if (a) holds and (b) improves clearly and (c) holds;
+                otherwise keep B0. Defaults in the app stay unchanged either way; this run only decides a recommendation."
+
+# ---- amendment_1 (2026-11-18, written BEFORE the real-pipeline run; code: scripts/layout_real_ab.py)
+# Why: the replica retrieval (metric a above) is not the product. A live chunk (ark-nova:structural:31) glues the base Build text to the
+# paragraph "In addition, you now have the opportunity to build several buildings ..." that belongs to the UPGRADED Build box (lead-in
+# "Build as many different buildings as you like ..." sits in another chunk), so answers claim kiosk + enclosure in one Build action.
+# Cause found on page 9: the layout model orders the boxes of a two-column page in a zig-zag by height, so the two columns interleave;
+# the geometric break only fires when the next block starts ABOVE the previous one, which a zig-zag by height never does.
+amendment_1:
+  scope: "Ark Nova + Pandemic only (documents ark-nova, pandemic; the other games are not rebuilt)"
+  arms:
+    B0: "current chunking (flags off)"
+    B2: "figure blocks + geometric break + split_on_path_change (as above)"
+    B3: "B2 + column_order (XY-cut reading order per page, vertical gutter first, page-wide blocks as bands; chunking/reading_order.py)
+         + title_box_break (a layout title box too long to be a heading, i.e. a box lead-in, opens a new chunk)"
+  pipeline: "real: scratch sqlite + in-memory Qdrant built with the app ingest code (only parse+chunk differ per arm), figdesc chunks
+             (product filter, page-anchored) in every arm, real rulesapp.qa.service.ask (planner, select_with_slots, figdesc_pool, generation),
+             product chat model; understanding layers absent from the scratch DB (equal in all arms)"
+  questions: "quality_demo (12 questions of the two games) + annotations/figdesc_questions.jsonl (4 extra fd_*); hrag_questions.jsonl has none for these games"
+  metrics:
+    a: "gold key facts of quality_demo (34 facts) present in the context given to the model (>= 80% quote words); guard: B2/B3 lose at most 1 fact vs B0"
+    b: "chunk purity as above (mean boxes, mean outside share) on the whole chunk lists"
+    c: "blind answer comparison by the evaluator (annotations/layout_pairs.md, key hidden in layout_key.json); decisive for the Build question"
+    build_case: "for the Ark Nova Build question: which chunk holds 'In addition, you now have the opportunity to build several buildings' and
+                 whether the upgrade lead-in 'Build as many different buildings as you like' is in the same chunk"
+  decision_rule: "recommend B3 if (a) holds, the Build chunk has its lead-in and the blind answers are not worse; else B2 if (a) holds; else B0.
+                  Production defaults are not changed by this run."

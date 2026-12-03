@@ -1,0 +1,59 @@
+{"id": "C1", "game": "catan", "text": "Випала сімка. Оля каже, що скидати половину карт мусить кожен гравець, у кого більше 7 карт ресурсів. Ігор каже, що скидає лише той, хто кинув кубики.", "positive": true, "dispute": true, "failure": null}
+{"id": "C2", "game": "catan", "text": "У мене поселення на спеціальній гавані руди 2:1. Я кажу, що тепер можу міняти 2:1 будь-який ресурс. Друг каже, що 2:1 лише для руди.", "positive": true, "dispute": true, "failure": null}
+{"id": "C3", "game": "catan", "text": "У Марка 9 карт, випала сімка. Марко каже, що скидає 5 карт, бо половина округлюється вгору. Ліза каже, що 4.", "positive": true, "dispute": true, "failure": null}
+{"id": "C4", "game": "catan", "text": "Петро каже, що поселення можна поставити на будь-якому вільному перехресті, якщо поруч немає інших поселень. Марія каже, що ще треба, щоб до нього вела твоя дорога.", "positive": true, "dispute": true, "failure": null}
+{"id": "P1", "game": "pandemic", "text": "Я кажу, що для прямого перельоту скидаєш карту міста, куди летиш. Сашко каже, що треба скинути карту міста, в якому стоїш.", "positive": true, "dispute": true, "failure": null}
+{"id": "P2", "game": "pandemic", "text": "Марко набрав карт і в нього 8 на руці. Марко каже, що скине зайву в кінці свого ходу. Юля каже, що скидати треба одразу.", "positive": true, "dispute": true, "failure": null}
+{"id": "P3", "game": "pandemic", "text": "Ми з другом обидва в Парижі, ніхто з нас не Дослідник. Друг каже, що я можу дати йому свою карту Москви, бо ми в одному місті. Я кажу, що можна передати лише карту Парижа.", "positive": true, "dispute": true, "failure": null}
+{"id": "P4", "game": "pandemic", "text": "Оля каже, що Медик за одну дію лікування прибирає всі кубики одного кольору з міста. Тарас каже, що Медик, як і всі, прибирає лише один кубик.", "positive": true, "dispute": true, "failure": null}
+{"id": "W1", "game": "wingspan", "text": "Я кажу, що коли всі кубики в годівниці показують однакову грань, перед тим як брати їжу можна перекинути всі 5. Друг каже, що перекидати можна тільки коли годівниця порожня.", "positive": true, "dispute": true, "failure": null}
+{"id": "W2", "game": "wingspan", "text": "У нас нічия за очками. Маша каже, що перемагає той, у кого більше яєць. Діма каже, що той, у кого більше невикористаної їжі.", "positive": true, "dispute": true, "failure": null}
+{"id": "W3", "game": "wingspan", "text": "Друг каже, що коли граєш птаха в ліс, спрацьовують коричневі здібності птахів у лісовому ряду. Я кажу, що розіграш птаха ряд не активує.", "positive": true, "dispute": true, "failure": null}
+{"id": "W4", "game": "wingspan", "text": "Друг каже, що на початку гри можна залишити собі обидві бонусні карти. Я кажу, що треба залишити одну, а іншу скинути.", "positive": true, "dispute": true, "failure": null}
+{"id": "X1", "game": "wingspan", "text": "Друг каже, що гравці можуть обмінюватися картами птахів між собою. Я кажу, що не можуть.", "positive": true, "dispute": true, "failure": null}
+{"id": "E1", "game": "catan", "text": "Ми посварились: я вважаю, що розбійника можна ставити на пустелю, а брат каже, що не можна. Хто правий?", "positive": true, "dispute": true, "failure": null}
+{"id": "E2", "game": "pandemic", "text": "Хто правий? Аня думає, що епідемія збільшує рівень зараження, а Олег — що ні.", "positive": true, "dispute": true, "failure": null}
+{"id": "E3", "game": "wingspan", "text": "We argue: Tom says you can play a bird without paying eggs in the first column, Kate says you always pay eggs. Who is right?", "positive": true, "dispute": true, "failure": null}
+{"id": "E4", "game": "catan", "text": "Друг вважає, що місто дає 2 ресурси, а я думаю, що 1, як поселення", "positive": true, "dispute": true, "failure": null}
+{"id": "E5", "game": "wingspan", "text": "суперечка: чи можна активувати рожеву здібність у свій хід? я кажу ні, друг каже так", "positive": true, "dispute": true, "failure": null}
+{"id": "E6", "game": "pandemic", "text": "Ігор каже, що дослідницьку станцію можна будувати будь-де, а я що лише з картою міста. Розсуди нас", "positive": true, "dispute": true, "failure": null}
+{"id": "qd_catan_01", "game": "catan", "text": "Скільки зазвичай триває одна партія в Catan?", "positive": false, "dispute": false, "failure": null}
+{"id": "qd_catan_02", "game": "catan", "text": "Як почати гру в Catan: хто і в якому порядку розставляє перші поселення та дороги?", "positive": false, "dispute": false, "failure": null}
+{"id": "qd_catan_03", "game": "catan", "text": "Що таке правило відстані (Distance Rule) в Catan?", "positive": false, "dispute": false, "failure": null}
+{"id": "qd_catan_04", "game": "catan", "text": "My longest road got split by an opponent's settlement and now I'm tied with another player for the longest road. Who holds the Longest Road card?", "positive": false, "dispute": false, "failure": null}
+{"id": "qd_catan_05", "game": "catan", "text": "Випала 7. У мене 13 карт ресурсів, а в сусіда рівно 7. Скільки карт скидаємо ми обоє?", "positive": false, "dispute": false, "failure": null}
+{"id": "qd_catan_06", "game": "catan", "text": "Чи можна грати в Catan: Seafarers, якщо в мене є лише коробка Seafarers, без базової гри?", "positive": false, "dispute": false, "failure": null}
+{"id": "qd_dominion_01", "game": "dominion", "text": "Про що гра Dominion і як у ній перемогти та коли гра закінчується?", "positive": false, "dispute": false, "failure": null}
+{"id": "qd_dominion_02", "game": "dominion", "text": "Що робити у свій хід у Dominion і в якому порядку?", "positive": false, "dispute": false, "failure": null}
+{"id": "qd_dominion_03", "game": "dominion", "text": "What does 'Gain' mean in Dominion? Does a gained card go to my hand, and can I use its ability right away?", "positive": false, "dispute": false, "failure": null}
+{"id": "qd_dominion_04", "game": "dominion", "text": "Я граю Militia, а в опонента в руці лише 3 карти. Що йому треба скинути?", "positive": false, "dispute": false, "failure": null}
+{"id": "qd_dominion_05", "game": "dominion", "text": "Я граю Remodel і викидаю з руки Estate. Карту якої максимальної вартості я можу взяти? А якщо в мене ще є 3 Gold в руці, можу доплатити й узяти дорожчу карту?", "positive": false, "dispute": false, "failure": null}
+{"id": "qd_dominion_06", "game": "dominion", "text": "Чи можна грати Dominion: Intrigue окремо від базової гри, чи змішувати з нею, і на скількох гравців?", "positive": false, "dispute": false, "failure": null}
+{"id": "qd_pandemic_01", "game": "pandemic", "text": "Скільки часу займає одна партія в Pandemic?", "positive": false, "dispute": false, "failure": null}
+{"id": "qd_pandemic_02", "game": "pandemic", "text": "Покроково: як підготувати Pandemic до гри втрьох?", "positive": false, "dispute": false, "failure": null}
+{"id": "qd_pandemic_03", "game": "pandemic", "text": "Що таке спалах (outbreak) у Pandemic і що таке ланцюгова реакція?", "positive": false, "dispute": false, "failure": null}
+{"id": "qd_pandemic_04", "game": "pandemic", "text": "Do we have to eradicate all four diseases to win Pandemic?", "positive": false, "dispute": false, "failure": null}
+{"id": "qd_pandemic_05", "game": "pandemic", "text": "Нас троє, граємо на рівні складності Standard. Скільки карт отримує кожен на початку і скільки карт Epidemic іде в колоду гравців?", "positive": false, "dispute": false, "failure": null}
+{"id": "qd_pandemic_06", "game": "pandemic", "text": "Що додає доповнення Pandemic: On the Brink і скільки гравців можна з ним?", "positive": false, "dispute": false, "failure": null}
+{"id": "qd_carcassonne_01", "game": "carcassonne", "text": "How many people can play Carcassonne, and how do you win?", "positive": false, "dispute": false, "failure": null}
+{"id": "qd_carcassonne_02", "game": "carcassonne", "text": "Як почати гру в Carcassonne і що робити в свій хід?", "positive": false, "dispute": false, "failure": null}
+{"id": "qd_carcassonne_03", "game": "carcassonne", "text": "Що таке абат (abbot) у Carcassonne і як він ходить та рахується?", "positive": false, "dispute": false, "failure": null}
+{"id": "qd_carcassonne_04", "game": "carcassonne", "text": "Що буде, якщо в одному місті в нас із суперником рівно по однаковій кількості лицарів?", "positive": false, "dispute": false, "failure": null}
+{"id": "qd_carcassonne_05", "game": "carcassonne", "text": "Місто з 5 плиток і 2 гербами: скільки очок воно дасть, якщо добудоване? А якщо гра закінчилася, а місто недобудоване?", "positive": false, "dispute": false, "failure": null}
+{"id": "qd_carcassonne_06", "game": "carcassonne", "text": "Чи потрібна базова гра для доповнення Princess & Dragon і чи можна додати його лише частково?", "positive": false, "dispute": false, "failure": null}
+{"id": "qd_wingspan_01", "game": "wingspan", "text": "Для скількох гравців Wingspan, скільки триває партія і як перемогти?", "positive": false, "dispute": false, "failure": null}
+{"id": "qd_wingspan_02", "game": "wingspan", "text": "Як почати гру у Wingspan: що я отримую на початку і що з цього можна залишити?", "positive": false, "dispute": false, "failure": null}
+{"id": "qd_wingspan_03", "game": "wingspan", "text": "Що таке 'cache' (кешувати) їжу у Wingspan і чи можна цю їжу потім витратити?", "positive": false, "dispute": false, "failure": null}
+{"id": "qd_wingspan_04", "game": "wingspan", "text": "If I play a bird into a habitat, do the brown powers of the other birds in that row trigger?", "positive": false, "dispute": false, "failure": null}
+{"id": "qd_wingspan_05", "game": "wingspan", "text": "Я хочу зіграти птаха в четвертий стовпчик ряду. Скільки яєць треба скинути і звідки їх брати? А якщо в другий?", "positive": false, "dispute": false, "failure": null}
+{"id": "qd_wingspan_06", "game": "wingspan", "text": "Can I shuffle the European Expansion birds into my regular Wingspan deck, and which side of the goal board is recommended with it?", "positive": false, "dispute": false, "failure": null}
+{"id": "qd_arknova_01", "game": "ark-nova", "text": "Як виграти в Ark Nova і коли гра закінчується?", "positive": false, "dispute": false, "failure": null}
+{"id": "qd_arknova_02", "game": "ark-nova", "text": "Як почати гру в Ark Nova: які карти і скільки грошей я беру на початку?", "positive": false, "dispute": false, "failure": null}
+{"id": "qd_arknova_03", "game": "ark-nova", "text": "What is the display in Ark Nova and what does 'within reputation range' mean?", "positive": false, "dispute": false, "failure": null}
+{"id": "qd_arknova_04", "game": "ark-nova", "text": "З якою силою дії Cards можна взяти карту з дисплея (snap), і чи залежить це від апгрейду картки?", "positive": false, "dispute": false, "failure": null}
+{"id": "qd_arknova_05", "game": "ark-nova", "text": "Скільки грошей коштує стандартний вольєр на 4 клітинки? А кіоск? Чи можу я збудувати обидва за одну дію Build?", "positive": false, "dispute": false, "failure": null}
+{"id": "qd_arknova_06", "game": "ark-nova", "text": "Чи є для Ark Nova доповнення і як їх підключити до гри?", "positive": false, "dispute": false, "failure": null}
+{"id": "N1", "game": "catan", "text": "Чи можна ставити розбійника на пустелю?", "positive": false, "dispute": false, "failure": null}
+{"id": "N2", "game": "pandemic", "text": "Мій друг питає, скільки епідемій класти в колоду для стандартної гри", "positive": false, "dispute": false, "failure": null}
+{"id": "N3", "game": "wingspan", "text": "Друг каже, що гра складна. Як коротко пояснити правила?", "positive": false, "dispute": false, "failure": null}
+{"id": "N4", "game": "catan", "text": "Я думаю почати з Catan. Скільки триває партія?", "positive": false, "dispute": false, "failure": null}

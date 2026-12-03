@@ -1,0 +1,218 @@
+{
+ "1": {
+  "relevant": true,
+  "new": true,
+  "language": true,
+  "note": ""
+ },
+ "2": {
+  "relevant": true,
+  "new": false,
+  "language": true,
+  "note": "answer already says size must not exceed strength"
+ },
+ "3": {
+  "relevant": true,
+  "new": true,
+  "language": true,
+  "note": ""
+ },
+ "4": {
+  "relevant": true,
+  "new": true,
+  "language": true,
+  "note": ""
+ },
+ "5": {
+  "relevant": true,
+  "new": true,
+  "language": true,
+  "note": ""
+ },
+ "6": {
+  "relevant": true,
+  "new": true,
+  "language": true,
+  "note": ""
+ },
+ "7": {
+  "relevant": false,
+  "new": true,
+  "language": false,
+  "note": "unclear situation; 'один фішка' agreement error"
+ },
+ "8": {
+  "relevant": true,
+  "new": false,
+  "language": true,
+  "note": "answer already says eggs come from birds on the mat"
+ },
+ "9": {
+  "relevant": true,
+  "new": true,
+  "language": true,
+  "note": ""
+ },
+ "10": {
+  "relevant": true,
+  "new": true,
+  "language": true,
+  "note": ""
+ },
+ "11": {
+  "relevant": true,
+  "new": true,
+  "language": true,
+  "note": ""
+ },
+ "12": {
+  "relevant": true,
+  "new": true,
+  "language": true,
+  "note": ""
+ },
+ "13": {
+  "relevant": true,
+  "new": true,
+  "language": true,
+  "note": ""
+ },
+ "14": {
+  "relevant": true,
+  "new": true,
+  "language": true,
+  "note": ""
+ },
+ "15": {
+  "relevant": true,
+  "new": true,
+  "language": true,
+  "note": ""
+ },
+ "16": {
+  "relevant": true,
+  "new": true,
+  "language": true,
+  "note": ""
+ },
+ "17": {
+  "relevant": true,
+  "new": false,
+  "language": true,
+  "note": "answer already says buildings must differ"
+ },
+ "18": {
+  "relevant": true,
+  "new": false,
+  "language": false,
+  "note": "already answered; 'розраховується очки' agreement error"
+ },
+ "19": {
+  "relevant": true,
+  "new": true,
+  "language": true,
+  "note": ""
+ },
+ "20": {
+  "relevant": true,
+  "new": true,
+  "language": true,
+  "note": ""
+ },
+ "21": {
+  "relevant": true,
+  "new": true,
+  "language": true,
+  "note": ""
+ },
+ "22": {
+  "relevant": true,
+  "new": true,
+  "language": true,
+  "note": ""
+ },
+ "23": {
+  "relevant": true,
+  "new": true,
+  "language": true,
+  "note": ""
+ },
+ "24": {
+  "relevant": true,
+  "new": true,
+  "language": true,
+  "note": ""
+ },
+ "25": {
+  "relevant": true,
+  "new": true,
+  "language": true,
+  "note": ""
+ },
+ "26": {
+  "relevant": true,
+  "new": true,
+  "language": true,
+  "note": ""
+ },
+ "27": {
+  "relevant": true,
+  "new": true,
+  "language": true,
+  "note": ""
+ },
+ "28": {
+  "relevant": true,
+  "new": true,
+  "language": true,
+  "note": ""
+ },
+ "29": {
+  "relevant": true,
+  "new": true,
+  "language": true,
+  "note": ""
+ },
+ "30": {
+  "relevant": true,
+  "new": true,
+  "language": true,
+  "note": ""
+ },
+ "31": {
+  "relevant": false,
+  "new": false,
+  "language": true,
+  "note": "'two different kiosks' is malformed; same-building rule already given"
+ },
+ "32": {
+  "relevant": true,
+  "new": false,
+  "language": true,
+  "note": "per-coat scoring already given"
+ },
+ "33": {
+  "relevant": true,
+  "new": true,
+  "language": true,
+  "note": ""
+ },
+ "34": {
+  "relevant": true,
+  "new": true,
+  "language": true,
+  "note": ""
+ },
+ "35": {
+  "relevant": true,
+  "new": true,
+  "language": true,
+  "note": ""
+ },
+ "36": {
+  "relevant": true,
+  "new": true,
+  "language": true,
+  "note": ""
+ }
+}

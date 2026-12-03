@@ -1,0 +1,14 @@
+cfg:
+  depth: basic
+  hypothesis: same as v1a but JSON mode + salvage parser + prompt v2 (<90 words, no
+    escapes). Expect 0 parse errors, others equal.
+  json_mode: true
+  mode: web_only
+  name: v1a2
+  queries:
+  - '{game} {q}'
+  raw: true
+n: 20
+run: 2026-10-18_webfb_v1a2_research
+set: research
+version: v1a2

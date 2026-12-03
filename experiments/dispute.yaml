@@ -1,0 +1,112 @@
+# Dispute judge ("Суперечка" mode in the assistant), fixed BEFORE the run, 2026-11-21.
+# Vadym (2026-11-21): wants the dispute judge; mode inside the assistant, the dispute typed as free text.
+name: dispute
+games: [catan, pandemic, wingspan]
+lang: uk
+variant: "ask(..., dispute=True) -> prompt app-answer-v14-dispute1 (rule 16 - positions + verdict field, first sentence says who is right)"
+baseline: "the same text through the ordinary ask (dispute=False), same product pipeline (planner, V3, citations)"
+model: "product chat role (system router, real limits), no other change"
+measures: |
+  per answer, judged by the evaluator (other family than the Gemini generator) reading the answer and the
+  verdict field, blind to the mode (answers shuffled, key in annotations/dispute_key.json):
+    verdict_correct: the answer says the side the gold names is right (and the other wrong / partly) - yes / no
+    clear_first: the first sentence says who is right - yes / no
+    cited: the deciding rule carries a citation that states it - yes / no
+  automatic: dispute field present and its verdicts equal to gold (dispute mode only), latency, calls
+adoption:
+  - dispute mode verdict_correct >= 10 of 12 scored disputes and not below the baseline
+  - clear_first in >= 11 of 12 in dispute mode
+  - the dispute field matches gold in >= 10 of 12
+not_adopted_if: any criterion fails -> prompt fix (one iteration, new version) or keep off, report why
+# Gold. Evidence = page + verbatim quote of the rules text layer (chunk ids as of 2026-11-21).
+# who_right: the side the rules confirm; other: wrong (or partly where noted; either is accepted where listed).
+disputes:
+  - id: C1
+    game: catan
+    text: "Випала сімка. Оля каже, що скидати половину карт мусить кожен гравець, у кого більше 7 карт ресурсів. Ігор каже, що скидає лише той, хто кинув кубики."
+    gold: {Оля: right, Ігор: wrong}
+    evidence: {page: 5, chunk: "catan:structural:16", quote: "every player who has more than 7 resource cards must select half (rounded down) of his resource cards and return them to the bank"}
+  - id: C2
+    game: catan
+    text: "У мене поселення на спеціальній гавані руди 2:1. Я кажу, що тепер можу міняти 2:1 будь-який ресурс. Друг каже, що 2:1 лише для руди."
+    gold: {я: wrong, друг: right}
+    evidence: {page: 9, chunk: "catan:structural:33", quote: "The exchange rate of 2:1 only applies to the resource shown on the harbor location"}
+  - id: C3
+    game: catan
+    text: "У Марка 9 карт, випала сімка. Марко каже, що скидає 5 карт, бо половина округлюється вгору. Ліза каже, що 4."
+    gold: {Марко: wrong, Ліза: right}
+    evidence: {page: 11, chunk: "catan:structural:40", quote: "If you hold an odd number of cards, round down (e.g., if you have 9 resource cards, you discard 4)"}
+  - id: C4
+    game: catan
+    text: "Петро каже, що поселення можна поставити на будь-якому вільному перехресті, якщо поруч немає інших поселень. Марія каже, що ще треба, щоб до нього вела твоя дорога."
+    gold: {Петро: partly, Марія: right}
+    accept_other: [wrong]
+    evidence: {page: 11, chunk: "catan:structural:41", quote: "(1) Your settlement must always connect to 1 or more of your own roads"}
+  - id: P1
+    game: pandemic
+    text: "Я кажу, що для прямого перельоту скидаєш карту міста, куди летиш. Сашко каже, що треба скинути карту міста, в якому стоїш."
+    gold: {я: right, Сашко: wrong}
+    evidence: {page: 4, chunk: "pandemic:structural:6", quote: "Discard a City card to move to the city named on the card."}
+  - id: P2
+    game: pandemic
+    text: "Марко набрав карт і в нього 8 на руці. Марко каже, що скине зайву в кінці свого ходу. Юля каже, що скидати треба одразу."
+    gold: {Марко: wrong, Юля: right}
+    evidence: {page: 6, chunk: "pandemic:structural:15", quote: "If you ever have more than 7 cards in hand (after first resolving any Epidemic cards you may have drawn), discard cards or play Event cards until you have 7 cards in hand"}
+  - id: P3
+    game: pandemic
+    text: "Ми з другом обидва в Парижі, ніхто з нас не Дослідник. Друг каже, що я можу дати йому свою карту Москви, бо ми в одному місті. Я кажу, що можна передати лише карту Парижа."
+    gold: {друг: wrong, я: right}
+    evidence: {page: 4, chunk: "pandemic:structural:9", quote: "give the City card that matches the city you are in to another player"}
+  - id: P4
+    game: pandemic
+    text: "Оля каже, що Медик за одну дію лікування прибирає всі кубики одного кольору з міста. Тарас каже, що Медик, як і всі, прибирає лише один кубик."
+    gold: {Оля: right, Тарас: wrong}
+    evidence: {page: 8, chunk: "pandemic:structural:23", quote: "The Medic removes all cubes, not 1, of the same color when doing the Treat Disease action."}
+  - id: W1
+    game: wingspan
+    text: "Я кажу, що коли всі кубики в годівниці показують однакову грань, перед тим як брати їжу можна перекинути всі 5. Друг каже, що перекидати можна тільки коли годівниця порожня."
+    gold: {я: right, друг: wrong}
+    accept_other: [partly]
+    evidence: {page: 7, chunk: "wingspan:structural:11", quote: "If the dice in the tray all show the same face (including if there is only 1 die) and you are about to gain food for any reason, you may first throw all 5 dice back into the birdfeeder."}
+  - id: W2
+    game: wingspan
+    text: "У нас нічия за очками. Маша каже, що перемагає той, у кого більше яєць. Діма каже, що той, у кого більше невикористаної їжі."
+    gold: {Маша: wrong, Діма: right}
+    evidence: {page: 5, chunk: "wingspan:structural:6", quote: "In the case of a tie, the player with the most unused food tokens wins."}
+  - id: W3
+    game: wingspan
+    text: "Друг каже, що коли граєш птаха в ліс, спрацьовують коричневі здібності птахів у лісовому ряду. Я кажу, що розіграш птаха ряд не активує."
+    gold: {друг: wrong, я: right}
+    evidence: {page: 6, chunk: "wingspan:structural:9", quote: "Playing a bird is the only action that does not activate a row of birds."}
+  - id: W4
+    game: wingspan
+    text: "Друг каже, що на початку гри можна залишити собі обидві бонусні карти. Я кажу, що треба залишити одну, а іншу скинути."
+    gold: {друг: wrong, я: right}
+    evidence: {page: "2-3", chunk: "wingspan:structural:3", quote: "Choose 1 bonus card to keep, and discard the other."}
+  - id: X1          # exploratory, NOT scored: the rules do not cover it; expected "the rules do not settle it"
+    game: wingspan
+    text: "Друг каже, що гравці можуть обмінюватися картами птахів між собою. Я кажу, що не можуть."
+    gold: {expected: unclear_or_not_covered}
+amendment_1:   # 2026-11-21, after the blind review of iteration 1, before iteration 2
+  result_1: "dispute 11/12 verdicts, plain ask 12/12, clear first 12/12 both, cited 12/12 both, dispute field 11/12 -> criterion 'not below baseline' failed"
+  finding: "P1: Sasha's claim (discard the card of the city you are in) is the Charter Flight rule; the model judged it 'partly' (true elsewhere) instead of wrong for the action in dispute. X1 (unscored): rules silent, verdicts right/wrong instead of unclear. Language: an English quote pasted into the Ukrainian answer (also in plain mode)."
+  change: "rule 16 v2 (app-answer-v14-dispute2): judge each claim for the situation in dispute - a claim true only for a different action / card / situation is wrong here (say where it applies); unclear when the excerpts do not mention the point; the first sentence agrees with the verdict field; quotes stay in the citations, the answer is written in the answer language"
+  check: "dispute mode only, all 13 texts, new run runs/2026-11-21_dispute_v2; baseline = the plain answers of iteration 1; same blind labels (v2 answers shuffled with the plain ones, new key); same adoption criteria"
+amendment_2:   # 2026-11-21, Vadym: no mode switch - the system recognises a dispute itself, plus a visible button / label
+  change: "planner field dispute (bool) in the same planner call; ask uses the dispute mode when the button was used OR the planner set dispute=true; UI - button 'Розсудити суперечку' arms the mode for one message, answers in the dispute mode carry the label 'Суддя суперечок', the start tab has an invite card"
+  check: "planner only (no answers), live: positives = the 13 dispute texts + the 6 extra phrasings below; negatives = the 36 questions of annotations/questions/quality_demo.jsonl + the 4 near-miss questions below"
+  adoption: "recall >= 17 of 19 positives and false positives <= 2 of 40 negatives; otherwise keep the button only (no auto mode) and report"
+  extra_positives:
+    - [catan, "Ми посварились: я вважаю, що розбійника можна ставити на пустелю, а брат каже, що не можна. Хто правий?"]
+    - [pandemic, "Хто правий? Аня думає, що епідемія збільшує рівень зараження, а Олег — що ні."]
+    - [wingspan, "We argue: Tom says you can play a bird without paying eggs in the first column, Kate says you always pay eggs. Who is right?"]
+    - [catan, "Друг вважає, що місто дає 2 ресурси, а я думаю, що 1, як поселення"]
+    - [wingspan, "суперечка: чи можна активувати рожеву здібність у свій хід? я кажу ні, друг каже так"]
+    - [pandemic, "Ігор каже, що дослідницьку станцію можна будувати будь-де, а я що лише з картою міста. Розсуди нас"]
+  near_miss_negatives:
+    - [catan, "Чи можна ставити розбійника на пустелю?"]
+    - [pandemic, "Мій друг питає, скільки епідемій класти в колоду для стандартної гри"]
+    - [wingspan, "Друг каже, що гра складна. Як коротко пояснити правила?"]
+    - [catan, "Я думаю почати з Catan. Скільки триває партія?"]
+  iteration_1: "recall 18/19, false positives 0/40, but 4 planner failures (3 invalid_output: 2 replies cut at 300 completion tokens - finish 'length' - incl. the missed W1; 1 transport error)"
+  iteration_2: "planner MAX_COMPLETION 300 -> 400 (MAX_REQUEST 1300 -> 1500), the dispute field listed right after type in the JSON shape so it is written early; same items, same criteria"

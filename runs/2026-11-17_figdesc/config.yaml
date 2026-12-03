@@ -1,0 +1,9 @@
+experiment: figure_descriptions
+yaml: experiments/figure_descriptions.yaml
+model_role: content
+model: gemini-3.1-flash-lite
+prompt_version: figdesc-v1b
+games:
+- ark-nova
+- pandemic
+date: '2026-11-17'

@@ -1,0 +1,16 @@
+# Trial limits for scripts/system_card_model_compare.py (experiment mode only; NOT for limits_system.yaml).
+# Same as gemini_probe_limits.yaml, but a 16000-token request cap (the product's Gemini cap, DECISIONS 34) and rpd 12
+# (the hard cap of 12 real calls is also enforced in the script). Retries on 503 are done by the script, not the router.
+max_request_tokens: 16000
+max_retries: 0
+max_wait_s: 120
+exp_max_attempts: 1
+
+providers:
+  gemini:
+    api_key_env: GEMINI_API_KEY
+    models:
+      gemini-3.6-flash: {rpm: 4, rpd: 12, tpm: 250000, tpd: null, source: trial_unverified}
+
+roles: {}
+fallbacks: {}

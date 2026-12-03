@@ -1,0 +1,46 @@
+warning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights: 100%|##########| 391/391 [00:00<00:00, 36699.10it/s]
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/393 [00:00<?, ?it/s]Loading weights:  18%|#7        | 69/393 [00:00<00:00, 687.91it/s]Loading weights:  35%|###5      | 138/393 [00:00<00:00, 628.88it/s]Loading weights:  51%|#####1    | 202/393 [00:00<00:00, 611.65it/s]Loading weights:  67%|######7   | 264/393 [00:00<00:00, 593.92it/s]Loading weights:  82%|########2 | 324/393 [00:00<00:00, 586.04it/s]Loading weights:  97%|#########7| 383/393 [00:00<00:00, 575.47it/s]Loading weights: 100%|##########| 393/393 [00:00<00:00, 590.16it/s]
+22:44:20 - LiteLLM:WARNING: vertex_and_google_ai_studio_gemini.py:1104 - DeprecationWarning: `temperature`, `top_p`, and `top_k` continue to function for Gemini 3+ (gemini-3.6-flash) but are planned for removal in a future release. Move sampling guidance into the `system` instructions instead.
+
+[1;31mGive Feedback / Get Help: https://github.com/BerriAI/litellm/issues/new[0m
+LiteLLM.Info: If you need to debug this error, use `litellm._turn_on_debug()'.
+
+22:44:38 - LiteLLM:WARNING: vertex_and_google_ai_studio_gemini.py:1104 - DeprecationWarning: `temperature`, `top_p`, and `top_k` continue to function for Gemini 3+ (gemini-3.6-flash) but are planned for removal in a future release. Move sampling guidance into the `system` instructions instead.
+game:overview replaced calls 2 503 1 gate True sections 5 > 7
+22:44:58 - LiteLLM:WARNING: vertex_and_google_ai_studio_gemini.py:1104 - DeprecationWarning: `temperature`, `top_p`, and `top_k` continue to function for Gemini 3+ (gemini-3.6-flash) but are planned for removal in a future release. Move sampling guidance into the `system` instructions instead.
+game:checklist replaced calls 1 503 0 gate True sections 8 > 8
+22:45:13 - LiteLLM:WARNING: vertex_and_google_ai_studio_gemini.py:1104 - DeprecationWarning: `temperature`, `top_p`, and `top_k` continue to function for Gemini 3+ (gemini-3.6-flash) but are planned for removal in a future release. Move sampling guidance into the `system` instructions instead.
+
+[1;31mGive Feedback / Get Help: https://github.com/BerriAI/litellm/issues/new[0m
+LiteLLM.Info: If you need to debug this error, use `litellm._turn_on_debug()'.
+
+22:45:30 - LiteLLM:WARNING: vertex_and_google_ai_studio_gemini.py:1104 - DeprecationWarning: `temperature`, `top_p`, and `top_k` continue to function for Gemini 3+ (gemini-3.6-flash) but are planned for removal in a future release. Move sampling guidance into the `system` instructions instead.
+wingspan:overview kept calls 2 503 1 gate True sections 6 > 6
+22:45:50 - LiteLLM:WARNING: vertex_and_google_ai_studio_gemini.py:1104 - DeprecationWarning: `temperature`, `top_p`, and `top_k` continue to function for Gemini 3+ (gemini-3.6-flash) but are planned for removal in a future release. Move sampling guidance into the `system` instructions instead.
+
+[1;31mGive Feedback / Get Help: https://github.com/BerriAI/litellm/issues/new[0m
+LiteLLM.Info: If you need to debug this error, use `litellm._turn_on_debug()'.
+
+22:46:12 - LiteLLM:WARNING: vertex_and_google_ai_studio_gemini.py:1104 - DeprecationWarning: `temperature`, `top_p`, and `top_k` continue to function for Gemini 3+ (gemini-3.6-flash) but are planned for removal in a future release. Move sampling guidance into the `system` instructions instead.
+
+[1;31mGive Feedback / Get Help: https://github.com/BerriAI/litellm/issues/new[0m
+LiteLLM.Info: If you need to debug this error, use `litellm._turn_on_debug()'.
+
+22:46:44 - LiteLLM:WARNING: vertex_and_google_ai_studio_gemini.py:1104 - DeprecationWarning: `temperature`, `top_p`, and `top_k` continue to function for Gemini 3+ (gemini-3.6-flash) but are planned for removal in a future release. Move sampling guidance into the `system` instructions instead.
+
+[1;31mGive Feedback / Get Help: https://github.com/BerriAI/litellm/issues/new[0m
+LiteLLM.Info: If you need to debug this error, use `litellm._turn_on_debug()'.
+
+22:48:00 - LiteLLM:WARNING: vertex_and_google_ai_studio_gemini.py:1104 - DeprecationWarning: `temperature`, `top_p`, and `top_k` continue to function for Gemini 3+ (gemini-3.6-flash) but are planned for removal in a future release. Move sampling guidance into the `system` instructions instead.
+
+[1;31mGive Feedback / Get Help: https://github.com/BerriAI/litellm/issues/new[0m
+LiteLLM.Info: If you need to debug this error, use `litellm._turn_on_debug()'.
+
+22:50:06 - LiteLLM:WARNING: vertex_and_google_ai_studio_gemini.py:1104 - DeprecationWarning: `temperature`, `top_p`, and `top_k` continue to function for Gemini 3+ (gemini-3.6-flash) but are planned for removal in a future release. Move sampling guidance into the `system` instructions instead.
+
+[1;31mGive Feedback / Get Help: https://github.com/BerriAI/litellm/issues/new[0m
+LiteLLM.Info: If you need to debug this error, use `litellm._turn_on_debug()'.
+
+real calls this invocation: 10 | stop: quota (429) on gemini-3.6-flash at wingspan:checklist: gemini-3.6-flash: retries exhausted | pending: ['wingspan:checklist', 'catan:overview', 'catan:checklist', 'ark-nova:overview', 'ark-nova:checklist', 'dominion:overview', 'dominion:checklist', 'pandemic:overview', 'pandemic:checklist', 'carcassonne:overview', 'carcassonne:checklist', 'the-witcher-old-world:overview', 'the-witcher-old-world:checklist', 'game-of-thrones-hbo:overview', 'game-of-thrones-hbo:checklist', 'rules-uno-colors-rule-mattel:overview', 'rules-uno-colors-rule-mattel:checklist', 'scythe:overview', 'scythe:checklist', 'terraforming-mars:overview', 'terraforming-mars:checklist']

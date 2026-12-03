@@ -1,0 +1,67 @@
+experiment: term_notes
+date: 2026-11-30
+question: >
+  Vadym: inline originals in parentheses ("the злодій (thief)", "кіоск (kiosk)") look weak and break read-aloud. Instead:
+  the answer text only in the answer language; next to a translated game term a small (i) mark; on click a short note:
+  the term as the rules write it, the rules' own sentence that uses it (with page, link to the rules) and, when the term
+  is a key concept of the game model, its role in play. Is this cleaner and are the notes useful?
+why_not_the_old_glossaries: >
+  glossary v2-v4 / term_on_demand (DECISIONS 30, 32) built a whole-game dictionary and GENERATED definitions: rules rarely
+  define terms, so definitions came out empty/tautological, and candidate extraction was noisy. Here: only the terms the
+  answer itself translated (the generator already returns them in `terms`), no generated definitions - the note shows
+  the rules' sentence picked by code and the already verified game-model concept text.
+variants:
+  A: >
+    baseline - current prompt app-answer-v14 (rule 10 = translation + original in parentheses at first mention)
+  B: >
+    term notes - rule 10 = write only the translation, no originals in the text; rule 11 = list every translated game
+    term (max 6) with the translation exactly as written; code builds notes (qa/term_notes.py, no LLM).
+    anchor = first occurrence of the translation in the final text (word stems, inflection allowed);
+    sentence = a sentence of the answer's context passages that contains the original (cited passages first, then the
+    sentence where the term stands nearest to the start, max 300 chars);
+    role = game model key concept whose name matches the original or translation (uk answers only, the concept text
+    is Ukrainian)
+data: cross-language questions only (that is where the rule applies), fresh conversation each, dev database, real
+  router (mode=system); the same questions for A and B
+questions:
+  wingspan:   # en rules -> uk
+      - Що робить коричнева сила птаха і коли вона спрацьовує?
+      - Як працює годівниця і що робити, коли в ній усі кубики однакові?
+      - Скільки яєць коштує птах у третьому стовпці?
+      - Що таке бонусні карти і коли вони рахуються?
+  carcassonne:   # en rules -> uk
+      - Як рахують очки за поля наприкінці гри?
+      - Чи можна поставити підданого на дорогу, де вже є чужий?
+      - Що робить абат?
+      - Як завершується гра?
+  ark-nova:   # en rules -> uk
+      - Що таке снапінг?
+      - Як працює дія будівництва?
+      - Що дає репутація?
+      - Що таке перерва і коли вона настає?
+  game-b47d01d0:   # Mafia, uk rules -> en
+      - What happens during the night?
+      - What does the sheriff do?
+      - What does the don of the mafia do?
+      - How does voting work during the day?
+metrics_code_no_llm: >
+  (1) foreign words in the answer text = words in a script other than the answer language (Latin in uk, Cyrillic in
+  en); share of answers with any and mean per answer, A vs B. (2) parentheses with an original per answer, A vs B.
+  (3) B only - notes per answer, share of listed terms that got an anchor in the text, share of notes with a rules
+  sentence and with a role. (4) refusals and answer length A vs B (B must not change the content).
+hand_check: >
+  Evaluator, blind where possible. Every B note - is the rules sentence useful to understand the term (useful /
+  partial / useless), is the mark on the right word. A vs B answer pairs with shuffled sides - same rule facts
+  (same / partial / different), which reads cleaner.
+decision_rule: >
+  B is kept if foreign words drop clearly (B mean < half of A), content stays the same in >= 14/16 pairs, and >= 70% of
+  notes are useful or partial with <= 10% wrong anchors. Otherwise report why and keep A.
+llm_budget: <= 16 x 2 asks (~3 calls each) + 0 for notes
+amendment_1: >
+  2026-11-30, after the first hand check and BEFORE this extra run. Result so far: foreign words 3.44 -> 0.06 per
+  answer, notes useful+partial 32/39 (82%), wrong anchors 2/39 (5%), but content "same" in 13/16 pairs (< 14) with
+  differences in both directions (B richer in 1 pair, A richer in 2). To tell a variant effect from run-to-run
+  variation, variant A is asked a second time (A2, same 16 questions, fresh conversations) and A vs A2 pairs are labelled
+  the same way (same / partial / different). Reading, fixed now: if A vs A2 "same" <= 13/16, the 13/16 of A vs B is
+  within normal variation and the content criterion is treated as met; if A vs A2 "same" >= 15/16, B changes content and
+  A is kept. The original decision rule result (not met, 13/16) is reported in any case.

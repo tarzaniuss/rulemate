@@ -1,0 +1,25 @@
+cfg:
+  context_tokens: 2000
+  depth: basic
+  hypothesis: 'Rulebook excerpts as a reference (2 excerpts, marked R1/R2, ''rulebook
+    wins on conflict'') next to the web excerpts help the model to judge web claims
+    and answer when the web is thin; risk: the old problem (the rulebook makes it
+    refuse or anchors it on a wrong page). Same retrieval as v2b. Success = more useful
+    or fewer wrong than v2b without more refusals.
+
+    '
+  k_windows: 6
+  mode: web_pdf
+  name: v2d
+  overlap_words: 30
+  pdf_k: 2
+  per_page: 3
+  queries:
+  - '{game} {q}'
+  - '{game} {kw} rules'
+  raw: true
+  window_words: 150
+n: 20
+run: 2026-10-18_webfb_v2d_research
+set: research
+version: v2d

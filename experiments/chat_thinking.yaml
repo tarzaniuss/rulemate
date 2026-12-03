@@ -1,0 +1,23 @@
+# Chat answer thinking experiment. Written BEFORE any run (2026-11-17). Rules below are fixed; do not edit after the first run.
+name: chat_thinking
+date: 2026-11-17
+hypothesis: >
+  gemini-3.5-flash-lite (chat generator, no reasoning in limits_system.yaml) drops conditions and does not answer the asked
+  question directly although all gold facts are in the context (runs/2026-11-17_demo_audit1117). A small thinking budget on the
+  chat answer call alone may fix this with no extra request.
+variants:
+  T0: current system (Settings.CHAT_REASONING=None, nothing passed to the provider)
+  T1: Settings.CHAT_REASONING="low" -> reasoning_effort="low" on the chat answer call only (not repair/critic/service calls)
+both: HRAG_ALL_LANGS on (product default), ANSWER_CRITIC off (product default), router mode=system, max completion 4000 (limits cap)
+questions (10, annotations/questions/quality_demo.jsonl): [qd_arknova_05, qd_arknova_04, qd_pandemic_05, qd_dominion_06, qd_dominion_05,
+  qd_catan_04, qd_catan_02, qd_wingspan_05, qd_carcassonne_05, qd_arknova_02]
+repeats: each variant TWICE (R1, R2; generation is noisy)
+measure: latency, completion + reasoning tokens (router ledger), requests per question, gold facts in model context, key-fact
+  support (existing scoring: system_demo_compare / quality scripts), anomalies (parse failures, refusals, truncation, fallback model,
+  numbers not in sources), blind pairs T0 vs T1 for the evaluator (random order, ids R1:qd_x / R2:qd_x)
+adoption (all must hold): evaluator prefers T1 in >60% of non-tied pairs across both repeats; no new anomalies;
+  median latency increase <= 4 s; free daily quota not consumed faster in REQUESTS (tokens are fine)
+commands:
+  T0: python scripts/system_demo_run.py --label think_T0_R{1,2} --no-cache --hrag-all-langs --ids <10 ids>
+  T1: python scripts/system_demo_run.py --label think_T1_R{1,2} --no-cache --hrag-all-langs --chat-reasoning low --ids <10 ids>
+default is NOT changed by this experiment.

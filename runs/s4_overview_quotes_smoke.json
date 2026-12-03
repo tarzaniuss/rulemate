@@ -1,0 +1,63 @@
+{
+ "kind": "overview",
+ "paragraphs": [
+  {
+   "heading": "Мета гри",
+   "text": "Мета Catan – набирати переможні очки, будуючи поселення, міста та отримуючи спеціальні карти.",
+   "sources": [
+    {
+     "document_id": "catan",
+     "page": 14
+    }
+   ],
+   "quote": "Players acquire victory points (VPs) for the following:"
+  },
+  {
+   "heading": "Як виграти",
+   "text": "Гра закінчується, коли гравець під час свого ходу досягає 10 переможних очок і оголошує перемогу.",
+   "sources": [
+    {
+     "document_id": "catan",
+     "page": 14
+    }
+   ],
+   "quote": "The first player to reach (be at) 10 victory points (VPs) on his/her turn wins the game."
+  },
+  {
+   "heading": "Структура ходу",
+   "text": "Під час свого ходу гравець виконує дії у зазначеному порядку: кидок кубиків, торгівля, будівництво та/або купівля карт розвитку, після чого передає хід наступному гравцю.",
+   "sources": [
+    {
+     "document_id": "catan",
+     "page": 4
+    }
+   ],
+   "quote": "On your turn, you can do the following in the order listed:"
+  },
+  {
+   "heading": "Компоненти та основні дії",
+   "text": "На полі розташовуються 19 гексов місцевості, 18 номерних жетонів, 95 ресурсних карт, 25 карт розвитку та інші елементи. Під час ходу можна будувати дороги, поселення, міста та купувати карти розвитку.",
+   "sources": [
+    {
+     "document_id": "catan",
+     "page": 2
+    }
+   ],
+   "quote": "19 terrain hexes (tiles)"
+  },
+  {
+   "heading": "Інші важливі правила",
+   "text": "У другій фазі ходу гравець може торгувати ресурсними картами з іншими гравцями, а карти переможних очок розкриваються лише коли гравець досягає 10 очок і виграє гру.",
+   "sources": [
+    {
+     "document_id": "catan",
+     "page": 11
+    }
+   ],
+   "quote": "In the second phase of your turn, you may trade with the other players."
+  }
+ ],
+ "players": null,
+ "duration": null,
+ "age": null
+}

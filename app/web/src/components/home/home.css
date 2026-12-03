@@ -1,0 +1,46 @@
+.add-tile-box { transition: background-color 120ms, border-color 120ms; }
+.add-tile:hover .add-tile-box,
+.add-tile:focus-visible .add-tile-box {
+  background: light-dark(var(--mantine-color-gray-1), var(--mantine-color-dark-6));
+  border-color: var(--mantine-color-blue-5);
+}
+.result-row {
+  display: block;
+  width: 100%;
+  border-radius: 10px;
+  border: 1px solid light-dark(var(--mantine-color-gray-3), var(--mantine-color-dark-4));
+  background: light-dark(var(--mantine-color-white), var(--mantine-color-dark-7));
+  transition: background-color 120ms, border-color 120ms;
+}
+.result-row:hover,
+.result-row:focus-visible {
+  background: light-dark(var(--mantine-color-gray-0), var(--mantine-color-dark-6));
+  border-color: var(--mantine-color-blue-5);
+  outline: none;
+}
+.src-marker {
+  display: inline-block;
+  margin-inline-start: 6px;
+  padding: 0 8px;
+  border-radius: 999px;
+  font-size: 12px;
+  line-height: 20px;
+  font-weight: 500;
+  white-space: nowrap;
+  text-decoration: none;
+  vertical-align: baseline;
+  color: light-dark(var(--mantine-color-gray-7), var(--mantine-color-dark-1));
+  background: light-dark(var(--mantine-color-gray-1), var(--mantine-color-dark-5));
+  transition: background-color 120ms, color 120ms;
+}
+.src-marker:hover,
+.src-marker:focus-visible {
+  background: light-dark(var(--mantine-color-blue-1), var(--mantine-color-dark-4));
+  color: light-dark(var(--mantine-color-blue-8), var(--mantine-color-blue-2));
+  outline: none;
+}
+.src-marker:focus-visible { box-shadow: 0 0 0 2px var(--mantine-color-blue-5); }
+.src-marker[data-active] {
+  background: var(--mantine-color-blue-6);
+  color: #fff;
+}

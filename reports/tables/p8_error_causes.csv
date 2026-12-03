@@ -1,0 +1,15 @@
+subset,cause,pymupdf_layout_missed,mineru_missed
+all_misses,text_lost,0,0
+all_misses,split_or_order,0,0
+all_misses,altered_text,0,0
+all_misses,ranking,14,3
+all_misses,other,0,0
+discordant_only,text_lost,0,0
+discordant_only,split_or_order,0,0
+discordant_only,altered_text,0,0
+discordant_only,ranking,12,1
+discordant_only,other,0,0
+question_classes,both_hit,52,
+question_classes,neither_hit,2,
+question_classes,mineru_only,12,
+question_classes,pymupdf_layout_only,1,

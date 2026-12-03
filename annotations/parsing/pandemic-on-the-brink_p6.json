@@ -1,0 +1,774 @@
+{
+ "document_id": "pandemic-on-the-brink",
+ "page": 6,
+ "pdf_sha256": "edb2ee64dd420e71dc9db1bae7d4e187b55dfcefe1f2f2a7ade205582a136cf4",
+ "source_parser": "textlayer",
+ "annotator": "llm (annotator)",
+ "checked_by": "checker",
+ "created_at": "2026-10-07",
+ "notes": "EXPANSION page. Two columns. Level 1: BIO-TERRORIST ACTIONS (0); level 2: ACTIONS (7) and the right-column bold headings (15, 18, 23, 35); level 3: the individual action names (Escape 3, Draw Card 12, Drive/Ferry 17, Direct Flight 19, Charter Flight 22, Infect Locally 27, Infect Remotely 30, Sabotage 34). Almost every heading is FUSED with its body text in one textlayer block (see split_note on 3, 12, 15, 17, 18, 19, 22, 23, 27, 30, 34, 35) -> region title with split_note. Yellow italic text in framed banners is classified as sidebar: 4+6, 8+10+11, 13+14+16, 20+21, 25+26, 31+32, 33, 36 (the text layer cuts several banners into 2-3 blocks; merge_with links them). Block 24 \"Hidden Actions:\" is body text with a bold run-in; its section is the nearest heading above (Charter Flight) although it semantically starts a new group of actions. Block 1 (While Captured) belongs semantically to BIO-TERRORIST ACTIONS. 5 (ROLE) and 29 (CITY) are icon labels: picture. Reading order: left column then right column. Page number 37 = header_footer. Pawn/cube icons are images with no text. REVIEW: levels by visual style: ACTIONS = 2; all 12pt yellow headings (action names and right-column headings) = 3. Block 24 section = ACTIONS.",
+ "blocks": [
+  {
+   "block_id": "pandemic-on-the-brink:textlayer:p6:b0",
+   "bbox": [
+    46.0,
+    43.0,
+    285.5,
+    72.4
+   ],
+   "text_preview": "BIO-TERRORIST ACTIONS",
+   "region": "title",
+   "header_level": 1,
+   "order": 0,
+   "section": "BIO-TERRORIST ACTIONS",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "pandemic-on-the-brink:textlayer:p6:b1",
+   "bbox": [
+    305.4,
+    74.7,
+    569.8,
+    87.0
+   ],
+   "text_preview": "While Captured: the Bio-Terrorist can do only Draw Card or E",
+   "region": "text",
+   "header_level": null,
+   "order": 18,
+   "section": "BIO-TERRORIST ACTIONS",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "pandemic-on-the-brink:textlayer:p6:b2",
+   "bbox": [
+    34.0,
+    75.0,
+    290.0,
+    110.5
+   ],
+   "text_preview": "On his turn, the Bio-Terrorist may take up to 2 actions, plu",
+   "region": "text",
+   "header_level": null,
+   "order": 1,
+   "section": "BIO-TERRORIST ACTIONS",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "pandemic-on-the-brink:textlayer:p6:b3",
+   "bbox": [
+    376.3,
+    92.8,
+    574.4,
+    130.8
+   ],
+   "text_preview": "\u0007Escape\nDiscard an Infection Card to move to its city. Annou",
+   "region": "title",
+   "header_level": 3,
+   "order": 19,
+   "section": "Escape",
+   "merge_with": null,
+   "split_note": "Fused: heading \"Escape\" + description.",
+   "heading_text": "Escape",
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "pandemic-on-the-brink:textlayer:p6:b4",
+   "bbox": [
+    49.3,
+    124.5,
+    277.6,
+    135.5
+   ],
+   "text_preview": "As the Bio-Terrorist, record your actions on your Location s",
+   "region": "sidebar",
+   "header_level": null,
+   "order": 2,
+   "section": "BIO-TERRORIST ACTIONS",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "pandemic-on-the-brink:textlayer:p6:b5",
+   "bbox": [
+    307.2,
+    126.5,
+    331.9,
+    144.0
+   ],
+   "text_preview": "ROLE",
+   "region": "picture",
+   "header_level": null,
+   "order": null,
+   "section": "Escape",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": false
+  },
+  {
+   "block_id": "pandemic-on-the-brink:textlayer:p6:b6",
+   "bbox": [
+    50.7,
+    136.5,
+    272.0,
+    147.5
+   ],
+   "text_preview": "to track your current location. Suggested notation is provid",
+   "region": "sidebar",
+   "header_level": null,
+   "order": 3,
+   "section": "BIO-TERRORIST ACTIONS",
+   "merge_with": "pandemic-on-the-brink:textlayer:p6:b4",
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "pandemic-on-the-brink:textlayer:p6:b7",
+   "bbox": [
+    34.0,
+    170.9,
+    97.1,
+    192.9
+   ],
+   "text_preview": "ACTIONS",
+   "region": "title",
+   "header_level": 2,
+   "order": 4,
+   "section": "ACTIONS",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "pandemic-on-the-brink:textlayer:p6:b8",
+   "bbox": [
+    318.7,
+    161.5,
+    563.8,
+    208.5
+   ],
+   "text_preview": "Since the Bio-Terrorist loses all cards in hand when capture",
+   "region": "sidebar",
+   "header_level": null,
+   "order": 20,
+   "section": "Escape",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "pandemic-on-the-brink:textlayer:p6:b9",
+   "bbox": [
+    34.0,
+    197.0,
+    288.9,
+    220.5
+   ],
+   "text_preview": "Each of these actions may be done twice per turn (up to 3 ti",
+   "region": "text",
+   "header_level": null,
+   "order": 5,
+   "section": "ACTIONS",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "pandemic-on-the-brink:textlayer:p6:b10",
+   "bbox": [
+    320.0,
+    209.5,
+    560.6,
+    220.5
+   ],
+   "text_preview": "his turn normally (taking a 2nd action if he escaped on his ",
+   "region": "sidebar",
+   "header_level": null,
+   "order": 21,
+   "section": "Escape",
+   "merge_with": "pandemic-on-the-brink:textlayer:p6:b8",
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "pandemic-on-the-brink:textlayer:p6:b11",
+   "bbox": [
+    374.7,
+    221.5,
+    503.7,
+    232.5
+   ],
+   "text_preview": "plus his optional Drive/Ferry action).",
+   "region": "sidebar",
+   "header_level": null,
+   "order": 22,
+   "section": "Escape",
+   "merge_with": "pandemic-on-the-brink:textlayer:p6:b8",
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "pandemic-on-the-brink:textlayer:p6:b12",
+   "bbox": [
+    90.7,
+    226.6,
+    252.3,
+    252.6
+   ],
+   "text_preview": "Draw Card\nDraw 1 card from the Infection Deck into hand.",
+   "region": "title",
+   "header_level": 3,
+   "order": 6,
+   "section": "Draw Card",
+   "merge_with": null,
+   "split_note": "Fused: heading \"Draw Card\" + description.",
+   "heading_text": "Draw Card",
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "pandemic-on-the-brink:textlayer:p6:b13",
+   "bbox": [
+    51.5,
+    270.3,
+    276.0,
+    281.2
+   ],
+   "text_preview": "The Bio-Terrorist’s hand limit is 7 cards; if he has more th",
+   "region": "sidebar",
+   "header_level": null,
+   "order": 7,
+   "section": "Draw Card",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "pandemic-on-the-brink:textlayer:p6:b14",
+   "bbox": [
+    61.8,
+    282.2,
+    265.7,
+    293.2
+   ],
+   "text_preview": "he must discard the 8th card to the Infection Discard Pile",
+   "region": "sidebar",
+   "header_level": null,
+   "order": 8,
+   "section": "Draw Card",
+   "merge_with": "pandemic-on-the-brink:textlayer:p6:b13",
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "pandemic-on-the-brink:textlayer:p6:b15",
+   "bbox": [
+    376.3,
+    242.0,
+    570.3,
+    294.8
+   ],
+   "text_preview": "The Bio-Terrorist (Purple) Disease\nThe purple disease is lik",
+   "region": "title",
+   "header_level": 3,
+   "order": 23,
+   "section": "The Bio-Terrorist (Purple) Disease",
+   "merge_with": null,
+   "split_note": "Fused: heading \"The Bio-Terrorist (Purple) Disease\" + paragraph.",
+   "heading_text": "The Bio-Terrorist (Purple) Disease",
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "pandemic-on-the-brink:textlayer:p6:b16",
+   "bbox": [
+    132.7,
+    294.2,
+    190.6,
+    305.2
+   ],
+   "text_preview": "(without effect).",
+   "region": "sidebar",
+   "header_level": null,
+   "order": 9,
+   "section": "Draw Card",
+   "merge_with": "pandemic-on-the-brink:textlayer:p6:b13",
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "pandemic-on-the-brink:textlayer:p6:b17",
+   "bbox": [
+    90.7,
+    316.3,
+    179.0,
+    342.2
+   ],
+   "text_preview": "Drive/Ferry\nMove to a connected city.",
+   "region": "title",
+   "header_level": 3,
+   "order": 10,
+   "section": "Drive/Ferry",
+   "merge_with": null,
+   "split_note": "Fused: heading \"Drive/Ferry\" + description.",
+   "heading_text": "Drive/Ferry",
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "pandemic-on-the-brink:textlayer:p6:b18",
+   "bbox": [
+    305.4,
+    304.2,
+    574.8,
+    366.1
+   ],
+   "text_preview": "Infections\nDuring Infections, if an Infection card is drawn ",
+   "region": "title",
+   "header_level": 3,
+   "order": 24,
+   "section": "Infections",
+   "merge_with": null,
+   "split_note": "Fused: heading \"Infections\" + paragraph.",
+   "heading_text": "Infections",
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "pandemic-on-the-brink:textlayer:p6:b19",
+   "bbox": [
+    90.7,
+    366.0,
+    282.3,
+    404.0
+   ],
+   "text_preview": "\u0007Direct Flight\nDiscard an Infection card to move to its city",
+   "region": "title",
+   "header_level": 3,
+   "order": 11,
+   "section": "Direct Flight",
+   "merge_with": null,
+   "split_note": "Fused: heading \"Direct Flight\" + description.",
+   "heading_text": "Direct Flight",
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "pandemic-on-the-brink:textlayer:p6:b20",
+   "bbox": [
+    317.3,
+    383.0,
+    563.2,
+    418.0
+   ],
+   "text_preview": "An Infection draw is the only time when cubes of both colors",
+   "region": "sidebar",
+   "header_level": null,
+   "order": 25,
+   "section": "Infections",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "pandemic-on-the-brink:textlayer:p6:b21",
+   "bbox": [
+    408.8,
+    419.0,
+    469.4,
+    430.0
+   ],
+   "text_preview": "color are placed.",
+   "region": "sidebar",
+   "header_level": null,
+   "order": 26,
+   "section": "Infections",
+   "merge_with": "pandemic-on-the-brink:textlayer:p6:b20",
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "pandemic-on-the-brink:textlayer:p6:b22",
+   "bbox": [
+    90.7,
+    427.7,
+    291.7,
+    477.7
+   ],
+   "text_preview": "Charter Flight\nDiscard the Infection card that matches the c",
+   "region": "title",
+   "header_level": 3,
+   "order": 12,
+   "section": "Charter Flight",
+   "merge_with": null,
+   "split_note": "Fused: heading \"Charter Flight\" + description.",
+   "heading_text": "Charter Flight",
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "pandemic-on-the-brink:textlayer:p6:b23",
+   "bbox": [
+    305.6,
+    462.4,
+    573.0,
+    500.3
+   ],
+   "text_preview": "Purple “Flare-Out” Outbreaks\nOutbreaks of the Bio-Terrorist’",
+   "region": "title",
+   "header_level": 3,
+   "order": 27,
+   "section": "Purple \"Flare-Out\" Outbreaks",
+   "merge_with": null,
+   "split_note": "Fused: heading \"Purple Flare-Out Outbreaks\" + paragraph.",
+   "heading_text": "Purple “Flare-Out” Outbreaks",
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "pandemic-on-the-brink:textlayer:p6:b24",
+   "bbox": [
+    34.0,
+    491.9,
+    290.3,
+    515.9
+   ],
+   "text_preview": "Hidden Actions: each of these actions may be done only once ",
+   "region": "text",
+   "header_level": null,
+   "order": 13,
+   "section": "ACTIONS",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "pandemic-on-the-brink:textlayer:p6:b25",
+   "bbox": [
+    355.1,
+    512.8,
+    526.9,
+    523.8
+   ],
+   "text_preview": "This applies to the Bio-Terrorist challenge only,",
+   "region": "sidebar",
+   "header_level": null,
+   "order": 28,
+   "section": "Purple \"Flare-Out\" Outbreaks",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "pandemic-on-the-brink:textlayer:p6:b26",
+   "bbox": [
+    389.4,
+    524.8,
+    488.5,
+    535.8
+   ],
+   "text_preview": "not the Mutation challenge.",
+   "region": "sidebar",
+   "header_level": null,
+   "order": 29,
+   "section": "Purple \"Flare-Out\" Outbreaks",
+   "merge_with": "pandemic-on-the-brink:textlayer:p6:b25",
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "pandemic-on-the-brink:textlayer:p6:b27",
+   "bbox": [
+    90.7,
+    522.0,
+    231.2,
+    547.9
+   ],
+   "text_preview": "Infect Locally\nPlace 1 purple cube on your current city.",
+   "region": "title",
+   "header_level": 3,
+   "order": 14,
+   "section": "Infect Locally",
+   "merge_with": null,
+   "split_note": "Fused: heading \"Infect Locally\" + description.",
+   "heading_text": "Infect Locally",
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "pandemic-on-the-brink:textlayer:p6:b28",
+   "bbox": [
+    305.6,
+    542.5,
+    568.2,
+    578.0
+   ],
+   "text_preview": "To do a purple outbreak, remove 2 purple cubes from that cit",
+   "region": "text",
+   "header_level": null,
+   "order": 30,
+   "section": "Purple \"Flare-Out\" Outbreaks",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "pandemic-on-the-brink:textlayer:p6:b29",
+   "bbox": [
+    35.8,
+    578.3,
+    56.7,
+    593.9
+   ],
+   "text_preview": "CITY",
+   "region": "picture",
+   "header_level": null,
+   "order": null,
+   "section": "Infect Remotely",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": false
+  },
+  {
+   "block_id": "pandemic-on-the-brink:textlayer:p6:b30",
+   "bbox": [
+    90.7,
+    571.7,
+    281.7,
+    609.7
+   ],
+   "text_preview": "\u0007Infect Remotely\nDiscard an Infection card to place 1 purple",
+   "region": "title",
+   "header_level": 3,
+   "order": 15,
+   "section": "Infect Remotely",
+   "merge_with": null,
+   "split_note": "Fused: heading \"Infect Remotely\" + description.",
+   "heading_text": "Infect Remotely",
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "pandemic-on-the-brink:textlayer:p6:b31",
+   "bbox": [
+    319.2,
+    591.3,
+    560.6,
+    614.3
+   ],
+   "text_preview": "If a purple disease outbreak results in “chain reaction” out",
+   "region": "sidebar",
+   "header_level": null,
+   "order": 31,
+   "section": "Purple \"Flare-Out\" Outbreaks",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "pandemic-on-the-brink:textlayer:p6:b32",
+   "bbox": [
+    339.3,
+    615.3,
+    537.2,
+    626.3
+   ],
+   "text_preview": "as part of resolving the current action or Infection card.",
+   "region": "sidebar",
+   "header_level": null,
+   "order": 32,
+   "section": "Purple \"Flare-Out\" Outbreaks",
+   "merge_with": "pandemic-on-the-brink:textlayer:p6:b31",
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "pandemic-on-the-brink:textlayer:p6:b33",
+   "bbox": [
+    64.8,
+    625.3,
+    258.0,
+    636.3
+   ],
+   "text_preview": "The Bio-Terrorist may Infect Remotely the city he is in.",
+   "region": "sidebar",
+   "header_level": null,
+   "order": 16,
+   "section": "Infect Remotely",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "pandemic-on-the-brink:textlayer:p6:b34",
+   "bbox": [
+    90.7,
+    644.6,
+    284.5,
+    694.5
+   ],
+   "text_preview": "Sabotage\nRemove a Research Station in your city, discarding ",
+   "region": "title",
+   "header_level": 3,
+   "order": 17,
+   "section": "Sabotage",
+   "merge_with": null,
+   "split_note": "Fused: heading \"Sabotage\" + description.",
+   "heading_text": "Sabotage",
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "pandemic-on-the-brink:textlayer:p6:b35",
+   "bbox": [
+    351.7,
+    661.8,
+    574.4,
+    711.8
+   ],
+   "text_preview": "Curing the Purple Disease\nWhen Discovering a Cure for the pu",
+   "region": "title",
+   "header_level": 3,
+   "order": 33,
+   "section": "Curing the Purple Disease",
+   "merge_with": null,
+   "split_note": "Fused: heading \"Curing the Purple Disease\" + paragraph.",
+   "heading_text": "Curing the Purple Disease",
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "pandemic-on-the-brink:textlayer:p6:b36",
+   "bbox": [
+    321.2,
+    730.8,
+    556.6,
+    753.8
+   ],
+   "text_preview": "When a Scientist or Field Operative turns in fewer City card",
+   "region": "sidebar",
+   "header_level": null,
+   "order": 34,
+   "section": "Curing the Purple Disease",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "pandemic-on-the-brink:textlayer:p6:b37",
+   "bbox": [
+    19.7,
+    784.5,
+    38.9,
+    831.4
+   ],
+   "text_preview": "6",
+   "region": "header_footer",
+   "header_level": null,
+   "order": null,
+   "section": null,
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": false
+  }
+ ],
+ "review_applied": "annotations/parsing/review.md",
+ "corrections_applied": 5
+}

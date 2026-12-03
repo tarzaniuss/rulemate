@@ -1,0 +1,21 @@
+document_id,truth_kind,step1_kind,final_kind,kind_ok_step1,kind_ok_final,evidence_ok,truth_base,base_game,pred_base,base_ok,prompt_tokens,completion_tokens,reasoning_tokens,calls,latency_s
+catan-seafarers,expansion,expansion,expansion,True,True,True,catan,The Settlers of Catan,catan,True,1944,178,74,2,5.235
+catan-5-6-player-extension,expansion,expansion,expansion,True,True,True,catan,Catan (The Settlers of Catan),,False,2251,192,82,3,1.218
+catan-starfarers,standalone,standalone,standalone,True,True,True,,,,True,2991,225,112,2,1.953
+ticket-to-ride-nordic-countries,standalone,standalone,standalone,True,True,True,,,,True,2469,318,218,2,1.515
+ticket-to-ride-germany,standalone,standalone,standalone,True,True,True,,,,True,2781,194,104,2,1.437
+dominion-seaside,expansion,expansion,expansion,True,True,True,dominion,Dominion,dominion,True,3004,183,54,2,1.313
+dominion-alchemy,expansion,expansion,expansion,True,True,True,dominion,Dominion,dominion,True,2488,166,64,2,0.874
+dominion-intrigue,standalone_compatible,standalone_compatible,standalone_compatible,True,True,True,dominion,Dominion,dominion,True,3569,264,166,2,1.577
+7-wonders-leaders,expansion,expansion,expansion,True,True,True,7-wonders,7 Wonders,7-wonders,True,1189,146,64,2,2.047
+7-wonders-duel,standalone,standalone,standalone,True,True,True,,,,True,1086,287,205,2,2.453
+7-wonders-duel-pantheon,expansion,expansion,expansion,True,True,True,7-wonders-duel,7 Wonders Duel,7-wonders-duel,True,1000,156,72,2,1.14
+7-wonders-babel-mimrod-goodie,appendix,appendix,appendix,True,True,True,7-wonders-babel,7 Wonders: Babel,7-wonders-babel,True,791,226,132,2,2.25
+pandemic-on-the-brink,expansion,expansion,expansion,True,True,True,pandemic,Pandemic,pandemic,True,4151,140,65,2,1.36
+pandemic-iberia,standalone,standalone,standalone,True,True,True,,,,True,3412,199,116,2,2.11
+pandemic-the-cure--experimental-meds,expansion,expansion,expansion,True,True,True,pandemic-the-cure,Pandemic: The Cure,pandemic-the-cure,True,3053,165,72,2,2.0
+carcassonne-over-hill-and-dale,standalone,expansion,expansion,False,False,True,,Carcassonne,carcassonne,False,2100,192,111,2,2.985
+carcassonne-south-seas,standalone,standalone,standalone,True,True,True,,,,True,2077,244,159,2,1.688
+wingspan-european-expansion,expansion,expansion,expansion,True,True,True,wingspan,Wingspan,wingspan,True,2724,193,101,2,1.579
+wingspan-automa,appendix,expansion,expansion,False,False,True,wingspan,Wingspan,wingspan,True,2579,287,201,2,2.656
+wingspan-appendix,appendix,appendix,appendix,True,True,True,wingspan,Wingspan,wingspan,True,2116,131,67,2,1.015

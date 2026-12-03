@@ -1,0 +1,76 @@
+# Glossary v4 (PROTOTYPE, outside the product). Criteria and rules fixed BEFORE the first real run.
+# v1-v3 failed (DECISIONS 30, reports/system/glossary_v3_check.md): 58.5% strict-correct, 56% generic picks,
+# tautological definitions, several editions mixed into one game, invented words.
+name: glossary_v4
+max_iterations: 2                       # this prototype may be run/changed at most twice (iteration 1 = first run)
+games: [Wingspan, Catan, "Ark Nova"]     # base document of each game only (Game.base_document_id)
+writer_model: gemini-3.1-flash-lite     # role content
+repair_model: openai/gpt-oss-120b       # other family, used for the ONE repair retry and as judge
+judge_model: openai/gpt-oss-120b        # other family than the writer
+llm_call_cap: 120                       # hard cap on REAL (non-cached) LLM calls for the whole experiment
+max_request_tokens: 6000                # prompt estimate + max_completion_tokens
+criteria:
+  a_strict_correct: ">= 85% of the judged sample (20 random accepted terms per game, seed below) get verdict 'correct'"
+  b_generic: "<= 10% of the judged sample flagged generic (not specific to this game) by the judge"
+  c_language_errors: "<= 1 Ukrainian language error per 20 sampled terms (judge count + langcheck)"
+  d_min_terms: ">= 12 accepted terms per game, where the document has that many specific terms"
+sample: {per_game: 20, seed: 20261021}
+
+# ---- candidate extraction (no LLM)
+candidates:
+  ngram_max: 3                # plain repeated n-grams: 1..3 words (emphasised / capitalised phrases up to 4)
+  min_count: 2                # a candidate must occur in >= 2 places of the base document
+  single_word_min_len: 4
+  emph_size_tolerance: 1.6    # pt: emphasised spans are within +-1.6 pt of the body size (larger = heading)
+  emph_max_words: 5
+  # score = specificity * (1 + emphasis_share) * ln(1 + count) * (1 + ln(1 + n_pages))      (fixed a priori)
+  retrieval_pool: 160         # top-ranked candidates for which a defining passage is searched
+  passages_per_term: 2        # [reranked best (or glossary entry), first mention in document order]
+  retrieval_candidates: 30    # N_CAND of the project's first stage
+  batch_terms_max: 5          # smoke run (1 Wingspan batch): Gemini counts reasoning tokens in the completion, 6-8 terms did not fit 6000
+  gen_token_budget: 70000     # per game, prompt+completion tokens of generation requests (decides how many terms)
+
+# ---- generic filter: a term is generic if its document frequency over the OTHER games' rulebooks >= tau
+generic:
+  df_fraction_rule: "generic iff (games of the corpus that contain the term, excluding the target game) / (all other games) >= tau"
+  tau: calibrated            # chosen from the labelled rows below (accuracy-maximising cut, middle of the best interval)
+  # Labelled rows from reports/system/glossary_v3_check.md (the expert labelled each term G = generic / S = game-specific).
+  # Only games that are NOT evaluated here (leakage) are used.  [game title, term, label]
+  calibration:
+    - [Dominion, supply, G]
+    - [Dominion, discard, G]
+    - [Dominion, buy phase, S]
+    - [Dominion, expansion, G]
+    - [Dominion, action phase, S]
+    - [Dominion, deck, G]
+    - [Dominion, hand, G]
+    - [Scythe, deck, G]
+    - [Scythe, expansion, G]
+    - [Scythe, trophy, S]
+    - [Scythe, meeple, S]
+    - [Scythe, faction, S]
+    - [Scythe, supply, G]
+    - [Scythe, discard pile, G]
+    - [Scythe, mech, S]
+    - [Pandemic, outbreak, S]
+    - [Pandemic, hand limit, S]
+    - [Pandemic, discard pile, G]
+    - [Pandemic, deck, G]
+    - [Pandemic, supply, G]
+    - [Pandemic, expansion, G]
+    - [Pandemic, epidemic, S]
+    - [Pandemic, hand, G]
+    - ["The Witcher: Old World", monster, S]
+    - ["The Witcher: Old World", deck, G]
+    - ["The Witcher: Old World", trophy, S]
+    - ["The Witcher: Old World", discard pile, G]
+
+# ---- no-LLM verification gates
+gates:
+  quote_threshold: 0.8                  # verify_quote: share of quote words found in a passage of the base document
+  support: "definition vs verbatim quote, bge-m3 cosine (cross-lingual); threshold = 95th percentile of the NEGATIVE baseline (definition vs the quote of a DIFFERENT term of the same game), computed on this run's data before any gate is applied (same idea as reports/system/support_score_check.md)"
+  support_negative_percentile: 95
+  tautology_min_new_content_words: 3    # = MIN_CONTENT_WORDS of qa/cite_align.py; content stems of the definition that are not in the term / its Ukrainian name
+  language: "qa/langcheck.check(definition, 'uk', ignore=[term originals]) must not be 'wrong' or 'unsure'; ukrainian_name must be >= 80% Cyrillic letters"
+  truncation: "qa/truncation.signals(definition) must be empty"
+  repair: "ONE retry by repair_model for failed quote / language / truncation / tautology / support gates; then dropped"

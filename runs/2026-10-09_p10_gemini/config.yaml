@@ -1,0 +1,69 @@
+run_id: 2026-10-09_p10_gemini
+stage: P10
+generator: gemini-3.5-flash-lite
+judge: gpt-oss-120b
+reasoning_effort: null
+max_completion_tokens: 1600
+judge_max_completion_tokens: 1200
+judge_reasoning_effort: low
+prompt_version: p10-answer-v1
+contexts_file: runs\2026-10-09_p9\contexts_A0.jsonl
+contexts_sha256: 28e4f243867eededa7b9751989010657b76e5d76b3acadc677c6fd7194fdb9a8
+n_questions: 76
+router_mode: experiment
+dry_run: false
+config_hash: c7bb13edf51d
+meta:
+  git:
+    commit: c8a3ec44a759db5735eb5bb4db8a5c582911affc
+    branch: master
+    dirty: true
+    dirty_files:
+    - eports/tables/p6_edges.csv
+    - reports/tables/p9r_by_qtype.csv
+    - reports/tables/p9r_graph_vs_nograph.csv
+    - runs/2026-10-08_p6_enrich/config.yaml
+    - runs/2026-10-08_p6_enrich/results.jsonl
+    - runs/2026-10-08_p6_enrich/summary.md
+    - scripts/run_p9.py
+    - src/ragrules/retrieve/graph_expand.py
+    - runs/p10_120b_err2.txt
+    - runs/p10_120b_log2.txt
+    - runs/p10_120b_resume_err.txt
+    - runs/p10_120b_resume_log.txt
+    - runs/p10_gemini_err.txt
+    - runs/p10_gemini_log.txt
+    - runs/p6_enrich2_log.txt
+    - runs/p6_enrich_err.txt
+    - runs/p6_enrich_log.txt
+    - runs/p9_log.txt
+    - runs/p9_repeat2_err.txt
+    - runs/p9_repeat2_log.txt
+  packages:
+    pymupdf: 1.28.2
+    pymupdf4llm: 1.28.2
+    pymupdf_layout: 1.28.2
+    docling: 2.135.0
+    torch: 2.11.0+cu128
+    torchvision: 0.26.0+cu128
+    transformers: 5.19.0
+    sentence-transformers: 6.1.0
+    qdrant-client: 1.19.1
+    litellm: 1.104.0
+    bm25s: 0.3.13
+    pydantic: 2.13.5
+    numpy: 2.5.3
+    mineru: 2.7.6
+  hardware:
+    cpu: AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD
+    cores_logical: 12
+    ram_gb: 31.6
+    gpu:
+    - name: NVIDIA GeForce RTX 4070
+      vram_gb: 12.0
+      driver: '591.86'
+    cuda_available: true
+  python: 3.12.15
+  platform: Windows-11-10.0.26200-SP0
+  seed: null
+  created_at: '2026-10-09T12:43:24.202554+00:00'

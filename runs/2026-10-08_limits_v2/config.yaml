@@ -1,0 +1,74 @@
+task: T4.6
+scripts:
+- scripts/t46_gemini_models.py
+- scripts/t46_quota_probes.py
+- scripts/t46_local_vs_remote.py
+- scripts/compute_throughput.py
+params:
+  local_model: qwen3:8b
+  local_options:
+    think: false
+    temperature: 0
+    num_ctx: 8192
+    format: json
+  remote_model: openai/gpt-oss-120b
+  remote_effort: low
+  gemini_models_probed:
+  - gemini-3.8-flash
+  - gemini-3.5-flash-lite
+  - gemini-3.1-flash-lite(id check)
+  - gemini-2.5-flash(id check)
+  groq_header_calls: 6
+  qwen3_14b: 'not pulled: 23.4 GB free < 25 GB'
+meta:
+  git:
+    commit: 655b0ee503a6adf690e76ab5864ada1ae9c45cf6
+    branch: master
+    dirty: true
+    dirty_files:
+    - eports/gemini_models.md
+    - reports/limits.md
+    - reports/tables/p4_throughput.csv
+    - runs/2026-10-08_limits_v2/results.jsonl
+    - runs/2026-10-08_throughput/config.yaml
+    - runs/2026-10-08_throughput/summary.md
+    - scripts/compute_throughput.py
+    - scripts/t46_quota_probes.py
+    - src/ragrules/llm/limits.yaml
+    - src/ragrules/llm/router.py
+    - tests/test_router.py
+    - reports/tables/p4_local_vs_remote.csv
+    - scripts/t46_local_vs_remote.py
+    - src/ragrules/llm/ollama_client.py
+    - tests/test_ollama_client.py
+    - tests/test_t46_helpers.py
+  packages:
+    pymupdf: 1.28.2
+    pymupdf4llm: 1.28.2
+    pymupdf_layout: 1.28.2
+    docling: 2.135.0
+    torch: 2.11.0+cu128
+    torchvision: 0.26.0+cu128
+    transformers: 5.19.0
+    sentence-transformers: 6.1.0
+    qdrant-client: 1.19.1
+    litellm: 1.104.0
+    bm25s: 0.3.13
+    pydantic: 2.13.5
+    numpy: 2.5.3
+    httpx: 0.28.1
+    tiktoken: 0.14.0
+    mineru: 2.7.6
+  hardware:
+    cpu: AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD
+    cores_logical: 12
+    ram_gb: 31.6
+    gpu:
+    - name: NVIDIA GeForce RTX 4070
+      vram_gb: 12.0
+      driver: '591.86'
+    cuda_available: true
+  python: 3.12.15
+  platform: Windows-11-10.0.26200-SP0
+  seed: 0
+  created_at: '2026-10-08T18:20:00.853751+00:00'

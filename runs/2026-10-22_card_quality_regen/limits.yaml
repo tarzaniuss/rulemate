@@ -1,0 +1,93 @@
+fallbacks:
+  gemini-3.1-flash-lite:
+  - gemini-3.5-flash-lite
+  - openai/gpt-oss-120b
+  - qwen3:8b
+  gemini-3.5-flash-lite:
+  - gemini-3.1-flash-lite
+  - openai/gpt-oss-120b
+  - qwen3:8b
+  gemini-3.6-flash: []
+  openai/gpt-oss-120b:
+  - gemini-3.1-flash-lite
+  - gemini-3.5-flash-lite
+  - qwen3:8b
+  openai/gpt-oss-20b:
+  - gemini-3.5-flash-lite
+  - qwen3:8b
+max_request_tokens: 6000
+max_retries: 0
+max_wait_s: 120
+prefer_available: true
+prefer_available_roles:
+- content
+- service
+providers:
+  gemini:
+    api_key_env: GEMINI_API_KEY
+    models:
+      gemini-3.1-flash-lite:
+        max_request_tokens: 16000
+        params:
+          max_completion_tokens: 1200
+          max_completion_tokens_max: 4000
+        rpd: 500
+        rpm: 15
+        source: user_aistudio
+        tpd: null
+        tpm: 250000
+      gemini-3.5-flash-lite:
+        max_request_tokens: 16000
+        params:
+          max_completion_tokens: 1200
+          max_completion_tokens_max: 4000
+        rpd: 500
+        rpm: 15
+        source: user_aistudio
+        tpd: null
+        tpm: 250000
+      gemini-3.6-flash:
+        max_request_tokens: 16000
+        rpd: null
+        rpm: 4
+        source: trial_unverified
+        tpd: null
+        tpm: 250000
+  groq:
+    api_key_env: GROQ_API_KEY
+    models:
+      openai/gpt-oss-120b:
+        max_request_tokens: 6000
+        params:
+          max_completion_tokens: 1600
+          reasoning_effort: medium
+        rpd: 1000
+        rpm: 30
+        source: docs
+        tpd: 200000
+        tpm: 8000
+      openai/gpt-oss-20b:
+        max_request_tokens: 6000
+        params:
+          max_completion_tokens: 1600
+          reasoning_effort: medium
+        rpd: 1000
+        rpm: 30
+        source: docs
+        tpd: 200000
+        tpm: 8000
+  ollama:
+    models:
+      qwen3:8b:
+        max_request_tokens: 6000
+        params:
+          max_completion_tokens: 1200
+        rpd: null
+        rpm: null
+        source: local
+        tpd: null
+        tpm: null
+roles:
+  chat: gemini-3.5-flash-lite
+  content: gemini-3.1-flash-lite
+  service: openai/gpt-oss-120b

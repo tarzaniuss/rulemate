@@ -1,0 +1,108 @@
+{"id":"g01","label":"general","lang":"uk","text":"Ні разу не грав в цю гру. поясни зрозумілою мовою основні правила"}
+{"id":"g02","label":"general","lang":"uk","text":"привіт, ми з друзями вирішили зіграти, але ніхто не знає правил. розкажи, як це все працює"}
+{"id":"g03","label":"general","lang":"uk","text":"Можеш пояснити гру з нуля, для людини яка вперше бачить коробку?"}
+{"id":"g04","label":"general","lang":"uk","text":"розкажи в двох словах суть гри та як вона закінчується"}
+{"id":"g05","label":"general","lang":"uk","text":"Поясни як грати"}
+{"id":"g06","label":"general","lang":"uk","text":"що треба робити в цій грі щоб перемогти і як проходить партія"}
+{"id":"g07","label":"general","lang":"uk","text":"дай загальне уявлення про правила"}
+{"id":"g08","label":"general","lang":"uk","text":"я новачок, поясни мені основи цієї гри будь ласка"}
+{"id":"g09","label":"general","lang":"uk","text":"стисло перекажи правила щоб я міг пояснити друзям"}
+{"id":"g10","label":"general","lang":"uk","text":"Про що ця гра і в чому її сенс"}
+{"id":"g11","label":"general","lang":"uk","text":"Допоможи розібратися в правилах, ми зовсім ніколи не грали в подібне"}
+{"id":"g12","label":"general","lang":"uk","text":"основні правила гри коротко"}
+{"id":"g13","label":"general","lang":"uk","text":"Як взагалі грають в цю настолку"}
+{"id":"g14","label":"general","lang":"uk","text":"розкажи про правила цієї гри простими словами, я зовсім не розуміюся на настільних іграх"}
+{"id":"g15","label":"general","lang":"en","text":"I've never played this before, could you walk me through the rules in plain language?"}
+{"id":"g16","label":"general","lang":"en","text":"Explain how this game works, I'm brand new to it"}
+{"id":"g17","label":"general","lang":"en","text":"give me the basics of the game"}
+{"id":"g18","label":"general","lang":"en","text":"What's the gist of this game and what are we trying to achieve?"}
+{"id":"g19","label":"general","lang":"en","text":"can you teach me this game"}
+{"id":"g20","label":"general","lang":"en","text":"Quick rules summary for first-time players please"}
+{"id":"g21","label":"general","lang":"pl","text":"Nigdy nie grałem w tę grę, wytłumacz mi proszę podstawowe zasady"}
+{"id":"g22","label":"general","lang":"pl","text":"opowiedz mi ogólnie o co chodzi w tej grze"}
+{"id":"g23","label":"general","lang":"pl","text":"Jak się w to gra, jestem początkującym"}
+{"id":"g24","label":"general","lang":"uk","text":"розкажи пр правила гри, ніколи не грав"}
+{"id":"s01","label":"setup","lang":"uk","text":"Ми щойно відкрили коробку. З чого почати розкладати гру?"}
+{"id":"s02","label":"setup","lang":"uk","text":"Як правильно підготувати стіл до партії на трьох гравців"}
+{"id":"s03","label":"setup","lang":"uk","text":"розкажи про підготовку до гри"}
+{"id":"s04","label":"setup","lang":"uk","text":"Що кожен гравець бере собі перед першим ходом?"}
+{"id":"s05","label":"setup","lang":"uk","text":"яка стартова позиція та що де лежить на початку"}
+{"id":"s06","label":"setup","lang":"uk","text":"Пояснюй по порядку, як ми розкладаємо компоненти перед грою"}
+{"id":"s07","label":"setup","lang":"uk","text":"з чого починається партія і як роздаються початкові карти"}
+{"id":"s08","label":"setup","lang":"uk","text":"Як налаштувати гру перед стартом"}
+{"id":"s09","label":"setup","lang":"uk","text":"що треба викласти на стіл до початку гри"}
+{"id":"s10","label":"setup","lang":"uk","text":"Опиши початковий етап, коли ми ще не почали ходити"}
+{"id":"s11","label":"setup","lang":"uk","text":"які кроки перед тим як зробити перший хід в партії"}
+{"id":"s12","label":"setup","lang":"uk","text":"хто і які ресурси отримує в самому початку"}
+{"id":"s13","label":"setup","lang":"en","text":"We just opened the box, how do we lay everything out?"}
+{"id":"s14","label":"setup","lang":"en","text":"What's the initial setup for a two player game"}
+{"id":"s15","label":"setup","lang":"en","text":"how do I prepare the board and the cards before we begin"}
+{"id":"s16","label":"setup","lang":"en","text":"what does each person start the game with"}
+{"id":"s17","label":"setup","lang":"en","text":"Setting up the game, what are the steps?"}
+{"id":"s18","label":"setup","lang":"en","text":"before the first turn what do we put on the table"}
+{"id":"s19","label":"setup","lang":"pl","text":"Jak przygotować stół przed rozpoczęciem gry"}
+{"id":"s20","label":"setup","lang":"pl","text":"co trzeba zrobić na samym początku partii"}
+{"id":"s21","label":"setup","lang":"pl","text":"jakie są kroki przygotowania do pierwszej rozgrywki?"}
+{"id":"s22","label":"setup","lang":"uk","text":"як підготувти гру до партії"}
+{"id":"s23","label":"setup","lang":"uk","text":"які карти і жетони кожен гравець отримує на старті, і як їх розкласти"}
+{"id":"s24","label":"setup","lang":"uk","text":"Налаштування гри на двох?"}
+{"id":"t01","label":"turn","lang":"uk","text":"Коли приходить моя черга, що саме мені треба робити?"}
+{"id":"t02","label":"turn","lang":"uk","text":"розкажи, з яких частин складається один хід"}
+{"id":"t03","label":"turn","lang":"uk","text":"Які дії доступні гравцеві під час його ходу, і чи є обмеження на їх порядок?"}
+{"id":"t04","label":"turn","lang":"uk","text":"Як виглядає раунд від першого до останнього гравця"}
+{"id":"t05","label":"turn","lang":"uk","text":"опиши послідовність фаз в одному ході"}
+{"id":"t06","label":"turn","lang":"uk","text":"що я можу зробити у свій хід"}
+{"id":"t07","label":"turn","lang":"uk","text":"Поясни як ходити в цій грі, крок за кроком"}
+{"id":"t08","label":"turn","lang":"uk","text":"що відбувається по черзі коли ходить кожен учасник"}
+{"id":"t09","label":"turn","lang":"uk","text":"які є варіанти дій на ході"}
+{"id":"t10","label":"turn","lang":"uk","text":"в якому порядку виконуються фази ходу, мені треба зрозуміти сам цикл"}
+{"id":"t11","label":"turn","lang":"uk","text":"Ну а далі що, коли всі розставлено, як виглядає хід гравця"}
+{"id":"t12","label":"turn","lang":"uk","text":"перелічи що можна робити в хід"}
+{"id":"t13","label":"turn","lang":"en","text":"Can you describe what a player does during one turn?"}
+{"id":"t14","label":"turn","lang":"en","text":"what are the stages of my turn in order"}
+{"id":"t15","label":"turn","lang":"en","text":"Which actions am I allowed to choose from when it's my go?"}
+{"id":"t16","label":"turn","lang":"en","text":"explain the round structure"}
+{"id":"t17","label":"turn","lang":"en","text":"so what happens on a player's turn from start to finish"}
+{"id":"t18","label":"turn","lang":"en","text":"turn sequence please"}
+{"id":"t19","label":"turn","lang":"pl","text":"Co mogę zrobić, kiedy przychodzi moja kolej?"}
+{"id":"t20","label":"turn","lang":"pl","text":"opisz przebieg jednej tury po kolei"}
+{"id":"t21","label":"turn","lang":"pl","text":"jakie akcje ma do wyboru gracz w swojej turze"}
+{"id":"t22","label":"turn","lang":"uk","text":"що робить гравець на своєму ході"}
+{"id":"t23","label":"turn","lang":"uk","text":"як ходять гравці, що відбувається коли я закінчив свій хід і наступний починає"}
+{"id":"t24","label":"turn","lang":"uk","text":"хід гравця: фази?"}
+{"id":"c01","label":"specific","lang":"uk","text":"Скільки гравців може бути в грі з розширенням на 6 осіб?"}
+{"id":"c02","label":"specific","lang":"uk","text":"Чи можна ходити двічі підряд, якщо в мене немає карт?"}
+{"id":"c03","label":"specific","lang":"uk","text":"Скільки очок перемоги треба набрати, щоб виграти партію на двох?"}
+{"id":"c04","label":"specific","lang":"uk","text":"Правила кажуть про початок гри, але чи можна обміняти карту після роздачі?"}
+{"id":"c05","label":"specific","lang":"uk","text":"Що станеться, якщо під час мого ходу закінчаться жетони?"}
+{"id":"c06","label":"specific","lang":"uk","text":"чи можна будувати дорогу через чужу територію"}
+{"id":"c07","label":"specific","lang":"uk","text":"Коли саме підраховуються очки за найбільшу армію?"}
+{"id":"c08","label":"specific","lang":"uk","text":"Яка максимальна кількість карт у руці наприкінці раунду?"}
+{"id":"c09","label":"specific","lang":"uk","text":"Чи можна використати здатність героя в фазі купівлі?"}
+{"id":"c10","label":"specific","lang":"uk","text":"Що означає ця іконка у верхньому куті карти?"}
+{"id":"c11","label":"specific","lang":"uk","text":"Скільки ресурсів потрібно для будівництва міста"}
+{"id":"c12","label":"specific","lang":"uk","text":"Якщо у двох гравців однаково очок, хто перемагає?"}
+{"id":"c13","label":"specific","lang":"uk","text":"Чи залишається у грі карта після того, як її скинули з руки наприкінці ходу?"}
+{"id":"c14","label":"specific","lang":"uk","text":"Підготовка гри на двох: чи потрібно прибирати частину карт з колоди і скільки саме?"}
+{"id":"c15","label":"specific","lang":"uk","text":"що робити якщо кубик впав на край столу"}
+{"id":"c16","label":"specific","lang":"uk","text":"Чи є обмеження на кількість будівель одного типу?"}
+{"id":"c17","label":"specific","lang":"en","text":"If I have no legal move on my turn do I have to pass?"}
+{"id":"c18","label":"specific","lang":"en","text":"how many workers does each player have in a four player game"}
+{"id":"c19","label":"specific","lang":"en","text":"Does the rulebook allow me to trade resources with another player before rolling?"}
+{"id":"c20","label":"specific","lang":"en","text":"What happens to unused action points at the end of the round?"}
+{"id":"c21","label":"specific","lang":"en","text":"Can the starting player look at the top card of the deck during setup?"}
+{"id":"c22","label":"specific","lang":"pl","text":"Czy mogę zagrać kartę zdarzenia w trakcie cudzej tury?"}
+{"id":"c23","label":"specific","lang":"pl","text":"Ile punktów zwycięstwa daje budowa drugiej osady?"}
+{"id":"c24","label":"specific","lang":"pl","text":"co oznacza symbol błyskawicy na kafelku"}
+{"id": "w01", "label": "terms", "lang": "uk", "text": "поясни мені ігрові терміни"}
+{"id": "w02", "label": "terms", "lang": "uk", "text": "що означають терміни"}
+{"id": "w03", "label": "terms", "lang": "uk", "text": "поясни терміни цієї гри для новачка"}
+{"id": "w04", "label": "terms", "lang": "uk", "text": "потрібен глосарій по грі"}
+{"id": "w05", "label": "terms", "lang": "en", "text": "glossary"}
+{"id": "w06", "label": "terms", "lang": "en", "text": "explain the terminology"}
+{"id": "w07", "label": "terms", "lang": "en", "text": "explain the game terms"}
+{"id": "w08", "label": "terms", "lang": "en", "text": "what are the key terms I should learn before playing?"}
+{"id": "w09", "label": "terms", "lang": "pl", "text": "wytłumacz mi terminy z gry"}
+{"id": "w10", "label": "terms", "lang": "uk", "text": "Розкажи, що означають усі ці слова з правил, я нічого не розумію"}
+{"id": "c25", "label": "specific", "lang": "uk", "text": "що означає термін «стримування» на картці?"}
+{"id": "c26", "label": "specific", "lang": "en", "text": "what does the term \"soft lock\" mean here"}

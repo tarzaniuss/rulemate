@@ -1,0 +1,57 @@
+stage: P8 error analysis (read-only, scope A)
+source: runs\2026-10-08_p8_parser_choice\results.jsonl
+parsers:
+  pymupdf_layout: runs/2026-10-07_parse_pymupdf_layout
+  mineru: runs/2026-10-08_parse_mineru
+thresholds:
+  lost_page_cov_lt: 0.2
+  hit: 0.8
+  altered:
+  - 0.4
+  - 0.8
+device: none (no embedding)
+meta:
+  git:
+    commit: f41efc420cc8c625631fc78328cea59840b86ec5
+    branch: master
+    dirty: true
+    dirty_files:
+    - reports/tables/p8_error_causes.csv
+    - runs/2026-10-07_parse_gpu_chain.bat
+    - runs/2026-10-08_p8_error_analysis/
+    - runs/2026-10-08_parse_mineru_fallback/
+    - runs/run_chain.bat
+    - scripts/build_mineru_fallback.py
+    - scripts/p8_coverage_check.py
+    - scripts/p8_error_analysis.py
+    - src/ragrules/chunking/fixed.py
+    - src/ragrules/parsing/mineru_fallback.py
+    - tests/test_p8_analysis.py
+  packages:
+    pymupdf: 1.28.2
+    pymupdf4llm: 1.28.2
+    pymupdf_layout: 1.28.2
+    docling: 2.135.0
+    torch: 2.11.0+cu128
+    torchvision: 0.26.0+cu128
+    transformers: 5.19.0
+    sentence-transformers: 6.1.0
+    qdrant-client: 1.19.1
+    litellm: 1.104.0
+    bm25s: 0.3.13
+    pydantic: 2.13.5
+    numpy: 2.5.3
+    mineru: 2.7.6
+  hardware:
+    cpu: AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD
+    cores_logical: 12
+    ram_gb: 31.6
+    gpu:
+    - name: NVIDIA GeForce RTX 4070
+      vram_gb: 12.0
+      driver: '591.86'
+    cuda_available: true
+  python: 3.12.15
+  platform: Windows-11-10.0.26200-SP0
+  seed: null
+  created_at: '2026-10-08T15:38:56.163910+00:00'

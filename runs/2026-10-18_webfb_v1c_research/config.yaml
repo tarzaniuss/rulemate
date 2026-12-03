@@ -1,0 +1,17 @@
+cfg:
+  depth: basic
+  hypothesis: 'A keyword query (stop words removed, ''<game> <6 longest content words>
+    rules'') finds better pages than the whole question. Cost 1 credit. Success =
+    fewer ''search miss'' refusals than v1a2 and >= 14/20 useful.
+
+    '
+  json_mode: true
+  mode: web_only
+  name: v1c
+  queries:
+  - '{game} {kw} rules'
+  raw: true
+n: 20
+run: 2026-10-18_webfb_v1c_research
+set: research
+version: v1c

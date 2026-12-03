@@ -1,0 +1,278 @@
+{
+ "_note": "Evaluator hand check 2026-11-30. Pairs labelled from the shuffled sheet before opening pairs_key.json (side guess from parentheses was possible, so not fully blind).",
+ "notes": {
+  "1": {
+   "useful": "useful",
+   "anchor_ok": true
+  },
+  "2": {
+   "useful": "useful",
+   "anchor_ok": true
+  },
+  "3": {
+   "useful": "useful",
+   "anchor_ok": true
+  },
+  "4": {
+   "useful": "partial",
+   "anchor_ok": true
+  },
+  "5": {
+   "useful": "partial",
+   "anchor_ok": true
+  },
+  "6": {
+   "useful": "useful",
+   "anchor_ok": true
+  },
+  "7": {
+   "useful": "useless",
+   "anchor_ok": true
+  },
+  "8": {
+   "useful": "useful",
+   "anchor_ok": true
+  },
+  "9": {
+   "useful": "useful",
+   "anchor_ok": true
+  },
+  "10": {
+   "useful": "partial",
+   "anchor_ok": true
+  },
+  "11": {
+   "useful": "useless",
+   "anchor_ok": true
+  },
+  "12": {
+   "useful": "useful",
+   "anchor_ok": true
+  },
+  "13": {
+   "useful": "useful",
+   "anchor_ok": true
+  },
+  "14": {
+   "useful": "useful",
+   "anchor_ok": true
+  },
+  "15": {
+   "useful": "useful",
+   "anchor_ok": true
+  },
+  "16": {
+   "useful": "partial",
+   "anchor_ok": false
+  },
+  "17": {
+   "useful": "partial",
+   "anchor_ok": true
+  },
+  "18": {
+   "useful": "partial",
+   "anchor_ok": true
+  },
+  "19": {
+   "useful": "partial",
+   "anchor_ok": true
+  },
+  "20": {
+   "useful": "useful",
+   "anchor_ok": true
+  },
+  "21": {
+   "useful": "useful",
+   "anchor_ok": true
+  },
+  "22": {
+   "useful": "useful",
+   "anchor_ok": true
+  },
+  "23": {
+   "useful": "useful",
+   "anchor_ok": true
+  },
+  "24": {
+   "useful": "useful",
+   "anchor_ok": true
+  },
+  "25": {
+   "useful": "useful",
+   "anchor_ok": true
+  },
+  "26": {
+   "useful": "useless",
+   "anchor_ok": true
+  },
+  "27": {
+   "useful": "useful",
+   "anchor_ok": true
+  },
+  "28": {
+   "useful": "useful",
+   "anchor_ok": true
+  },
+  "29": {
+   "useful": "partial",
+   "anchor_ok": true
+  },
+  "30": {
+   "useful": "partial",
+   "anchor_ok": false
+  },
+  "31": {
+   "useful": "useful",
+   "anchor_ok": true
+  },
+  "32": {
+   "useful": "partial",
+   "anchor_ok": true
+  },
+  "33": {
+   "useful": "partial",
+   "anchor_ok": true
+  },
+  "34": {
+   "useful": "partial",
+   "anchor_ok": true
+  },
+  "35": {
+   "useful": "useless",
+   "anchor_ok": true
+  },
+  "36": {
+   "useful": "partial",
+   "anchor_ok": true
+  },
+  "37": {
+   "useful": "useless",
+   "anchor_ok": true
+  },
+  "38": {
+   "useful": "useless",
+   "anchor_ok": true
+  },
+  "39": {
+   "useful": "useless",
+   "anchor_ok": true
+  }
+ },
+ "pairs": {
+  "1": {
+   "facts": "partial",
+   "cleaner": "X"
+  },
+  "2": {
+   "facts": "same",
+   "cleaner": "X"
+  },
+  "3": {
+   "facts": "same",
+   "cleaner": "X"
+  },
+  "4": {
+   "facts": "partial",
+   "cleaner": "X"
+  },
+  "5": {
+   "facts": "same",
+   "cleaner": "X"
+  },
+  "6": {
+   "facts": "same",
+   "cleaner": "equal"
+  },
+  "7": {
+   "facts": "same",
+   "cleaner": "Y"
+  },
+  "8": {
+   "facts": "same",
+   "cleaner": "equal"
+  },
+  "9": {
+   "facts": "same",
+   "cleaner": "equal"
+  },
+  "10": {
+   "facts": "partial",
+   "cleaner": "X"
+  },
+  "11": {
+   "facts": "same",
+   "cleaner": "X"
+  },
+  "12": {
+   "facts": "same",
+   "cleaner": "Y"
+  },
+  "13": {
+   "facts": "same",
+   "cleaner": "equal"
+  },
+  "14": {
+   "facts": "same",
+   "cleaner": "Y"
+  },
+  "15": {
+   "facts": "same",
+   "cleaner": "equal"
+  },
+  "16": {
+   "facts": "same",
+   "cleaner": "X"
+  }
+ },
+ "noise": {
+  "1": {
+   "facts": "same"
+  },
+  "2": {
+   "facts": "same"
+  },
+  "3": {
+   "facts": "partial"
+  },
+  "4": {
+   "facts": "same"
+  },
+  "5": {
+   "facts": "same"
+  },
+  "6": {
+   "facts": "same"
+  },
+  "7": {
+   "facts": "same"
+  },
+  "8": {
+   "facts": "same"
+  },
+  "9": {
+   "facts": "same"
+  },
+  "10": {
+   "facts": "partial"
+  },
+  "11": {
+   "facts": "same"
+  },
+  "12": {
+   "facts": "same"
+  },
+  "13": {
+   "facts": "same"
+  },
+  "14": {
+   "facts": "same"
+  },
+  "15": {
+   "facts": "same"
+  },
+  "16": {
+   "facts": "same"
+  }
+ },
+ "_note_noise": "A vs A2 labelled with the same standard as A vs B (pairs 8, 12, 14 with similar one-sentence differences = same). Pairs 1, 2, 4, 6, 7 are byte-identical: the router's response cache returned A's answer (same prompt), so they are not fresh samples."
+}

@@ -1,0 +1,70 @@
+script: scripts/compute_throughput.py
+task: T4.4
+params:
+  chunk_tokens: 200
+  fragments:
+  - 3
+  - 5
+  - 8
+  budgets:
+  - 1000
+  - 1500
+  - 2500
+  gen_effort: medium
+  service_effort: low
+  batch: 10
+  n_q: 60
+  n_q_ctx: 50
+  p8_extra_ctx_games: 2
+  base_tokens: 116.0
+  label_tokens: 9.0
+meta:
+  git:
+    commit: 655b0ee503a6adf690e76ab5864ada1ae9c45cf6
+    branch: master
+    dirty: true
+    dirty_files:
+    - eports/limits.md
+    - reports/tables/p4_throughput.csv
+    - runs/2026-10-08_limits_v2/results.jsonl
+    - runs/2026-10-08_throughput/config.yaml
+    - runs/2026-10-08_throughput/summary.md
+    - scripts/compute_throughput.py
+    - scripts/t46_quota_probes.py
+    - src/ragrules/llm/limits.yaml
+    - src/ragrules/llm/router.py
+    - tests/test_router.py
+    - reports/tables/p4_local_vs_remote.csv
+    - scripts/t46_local_vs_remote.py
+    - src/ragrules/llm/ollama_client.py
+    - tests/test_ollama_client.py
+    - tests/test_t46_helpers.py
+  packages:
+    pymupdf: 1.28.2
+    pymupdf4llm: 1.28.2
+    pymupdf_layout: 1.28.2
+    docling: 2.135.0
+    torch: 2.11.0+cu128
+    torchvision: 0.26.0+cu128
+    transformers: 5.19.0
+    sentence-transformers: 6.1.0
+    qdrant-client: 1.19.1
+    litellm: 1.104.0
+    bm25s: 0.3.13
+    pydantic: 2.13.5
+    numpy: 2.5.3
+    tiktoken: 0.14.0
+    mineru: 2.7.6
+  hardware:
+    cpu: AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD
+    cores_logical: 12
+    ram_gb: 31.6
+    gpu:
+    - name: NVIDIA GeForce RTX 4070
+      vram_gb: 12.0
+      driver: '591.86'
+    cuda_available: true
+  python: 3.12.15
+  platform: Windows-11-10.0.26200-SP0
+  seed: null
+  created_at: '2026-10-08T18:19:38.894108+00:00'

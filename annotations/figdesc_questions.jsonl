@@ -1,0 +1,13 @@
+{"id": "qd_arknova_01", "game": "Ark Nova"}
+{"id": "qd_arknova_02", "game": "Ark Nova"}
+{"id": "qd_arknova_03", "game": "Ark Nova"}
+{"id": "qd_arknova_04", "game": "Ark Nova"}
+{"id": "qd_arknova_05", "game": "Ark Nova"}
+{"id": "qd_pandemic_02", "game": "Pandemic"}
+{"id": "qd_pandemic_03", "game": "Pandemic"}
+{"id": "qd_pandemic_04", "game": "Pandemic"}
+{"id": "qd_pandemic_05", "game": "Pandemic"}
+{"id": "fd_arknova_01", "game": "Ark Nova", "language": "en", "text": "In Ark Nova, what is the difference between the two sides of the Build action card, and can I build a kiosk and a standard enclosure in the same Build action on the basic side?", "gold": "Side I (basic): build exactly 1 building of your choice with a maximum size of X on your zoo map, paying 2 money per space; so no, a kiosk and an enclosure cannot both be built in one Build action. Side II (upgraded): build as many different buildings as you like with a maximum total size of X; the Large Bird Aviary and the Reptile House also become available.", "source": "ark-nova p9 (action card headers with the I / II icons)", "figure_dependent": true}
+{"id": "fd_arknova_02", "game": "Ark Nova", "language": "en", "text": "Which buildings can I choose from when I use the unupgraded Build action in Ark Nova, and what do I pay for them?", "gold": "Side I of Build: kiosk, pavilion, standard enclosure and Petting Zoo (exactly 1 building, up to size X); you pay 2 money per space. The Large Bird Aviary and the Reptile House are newly available only on side II.", "source": "ark-nova p9", "figure_dependent": true}
+{"id": "fd_pandemic_01", "game": "Pandemic", "language": "en", "text": "Are Sydney and Los Angeles connected in Pandemic, even though they are on opposite edges of the map?", "gold": "Yes. A white line that goes off the board wraps around to the other edge and connects to a city; Sydney and Los Angeles are connected this way.", "source": "pandemic p4 (map figure + caption)", "figure_dependent": true}
+{"id": "fd_pandemic_02", "game": "Pandemic", "language": "en", "text": "How many Epidemic cards should we put in the Player Deck for our very first game of Pandemic, and how many for the Standard and Heroic difficulty levels?", "gold": "Introductory game (use this for the first game): 4 Epidemic cards; Standard: 5; Heroic: 6.", "source": "pandemic p3 (step 5 text + deck diagram captions)", "figure_dependent": true}

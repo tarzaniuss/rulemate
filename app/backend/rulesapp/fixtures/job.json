@@ -1,0 +1,9 @@
+{
+  "id": "job-prepare-1",
+  "type": "prepare_game",
+  "status": "running",
+  "progress": 40,
+  "step": "embedding",
+  "error": null,
+  "game_id": 1
+}

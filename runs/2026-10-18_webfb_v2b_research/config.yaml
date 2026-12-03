@@ -1,0 +1,24 @@
+cfg:
+  context_tokens: 2400
+  depth: basic
+  hypothesis: 'Smaller windows (150 words), more of them (6), up to 3 per page: the
+    answer window of a long official page is not always the top-ranked one (tfm_02:
+    ''Check the requirements'' window ranked below the generic intro). Same searches
+    as v2a. Success = tfm_02-type misses recovered without more wrong answers; prompt
+    tokens +<= 40%.
+
+    '
+  k_windows: 6
+  mode: web_only
+  name: v2b
+  overlap_words: 30
+  per_page: 3
+  queries:
+  - '{game} {q}'
+  - '{game} {kw} rules'
+  raw: true
+  window_words: 150
+n: 20
+run: 2026-10-18_webfb_v2b_research
+set: research
+version: v2b

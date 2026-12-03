@@ -1,0 +1,68 @@
+label: v10_35
+questions: annotations\questions\quality_demo.jsonl
+dialogs: false
+model_pin: gemini-3.5-flash-lite
+model_pool: null
+two_stage: false
+documents: none (auto-included by the app)
+prompt_version: app-answer-v10
+fake: false
+limit: null
+ids: qd_dominion_02,qd_pandemic_02,qd_arknova_01,qd_arknova_02,qd_wingspan_02,qd_catan_02
+games: null
+cache: true
+llm_limits: limits_system.yaml (mode system)
+meta:
+  git:
+    commit: 0f2da8e6e090faf454440def9bef3507dd6b82ee
+    branch: master
+    dirty: true
+    dirty_files:
+    - LAUDE.md
+    - app/backend/rulesapp/content/checklist.py
+    - app/backend/rulesapp/content/common.py
+    - app/backend/rulesapp/content/overview.py
+    - app/backend/rulesapp/content/quality.py
+    - app/backend/rulesapp/content/quiz.py
+    - app/backend/rulesapp/content/service.py
+    - app/backend/rulesapp/limits_system.yaml
+    - app/backend/rulesapp/pdf/highlight.py
+    - app/backend/rulesapp/qa/generation.py
+    - app/backend/rulesapp/qa/service.py
+    - app/backend/rulesapp/schemas_api.py
+    - app/backend/tests/test_content.py
+    - app/backend/tests/test_content_quality.py
+    - app/backend/tests/test_content_quotes.py
+    - app/backend/tests/test_content_translation.py
+    - app/backend/tests/test_generation.py
+    - app/backend/tests/test_quiz.py
+    - app/backend/tests/test_quote_translation.py
+    - app/backend/tests/test_section_completion.py
+  packages:
+    pymupdf: 1.28.2
+    pymupdf4llm: 1.28.2
+    pymupdf_layout: 1.28.2
+    docling: 2.135.0
+    torch: 2.11.0+cu128
+    torchvision: 0.26.0+cu128
+    transformers: 5.19.0
+    sentence-transformers: 6.1.0
+    qdrant-client: 1.19.1
+    litellm: 1.104.0
+    bm25s: 0.3.13
+    pydantic: 2.13.5
+    numpy: 2.5.3
+    mineru: 2.7.6
+  hardware:
+    cpu: AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD
+    cores_logical: 12
+    ram_gb: 31.6
+    gpu:
+    - name: NVIDIA GeForce RTX 4070
+      vram_gb: 12.0
+      driver: '610.88'
+    cuda_available: true
+  python: 3.12.15
+  platform: Windows-11-10.0.26200-SP0
+  seed: 0
+  created_at: '2026-10-19T20:20:30.518189+00:00'

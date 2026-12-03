@@ -1,0 +1,294 @@
+{
+ "document_id": "carcassonne-expansion-3--the-princess--the-dragon",
+ "page": 2,
+ "pdf_sha256": "68b8ac6b9803c8849c4f9bce6ed93ef3443cd018f9c5f8975be92fe1d173ac20",
+ "source_parser": "textlayer",
+ "annotator": "llm (annotator)",
+ "checked_by": "checker",
+ "created_at": "2026-10-07",
+ "notes": "EXPANSION page. Headings: 0 (banner, level 1), 1 and 4 numbered sub-headings (level 2). Example text 11 (\"Example with 4 players\") explains the tile-map figure next to it and is classified as caption (AMBIGUOUS: could be a sidebar). Digits 6,2,5,3,1,4 (blocks 6-10, 12) are labels drawn on the tile-map picture: picture, order null. Block 13 = page number.",
+ "blocks": [
+  {
+   "block_id": "carcassonne-expansion-3--the-princess--the-dragon:textlayer:p2:b0",
+   "bbox": [
+    28.3,
+    26.5,
+    233.7,
+    37.2
+   ],
+   "text_preview": "THE DRAGON: VOLCANO AND DRAGON SYMBOLS",
+   "region": "title",
+   "header_level": 1,
+   "order": 0,
+   "section": "THE DRAGON: VOLCANO AND DRAGON SYMBOLS",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "carcassonne-expansion-3--the-princess--the-dragon:textlayer:p2:b1",
+   "bbox": [
+    26.9,
+    43.1,
+    95.8,
+    54.9
+   ],
+   "text_preview": "1. Placing a tile",
+   "region": "title",
+   "header_level": 2,
+   "order": 1,
+   "section": "1. Placing a tile",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "carcassonne-expansion-3--the-princess--the-dragon:textlayer:p2:b2",
+   "bbox": [
+    76.1,
+    56.9,
+    314.2,
+    111.8
+   ],
+   "text_preview": "The Volcano (6 tiles): Volcano tiles are placed exactly like",
+   "region": "text",
+   "header_level": null,
+   "order": 2,
+   "section": "1. Placing a tile",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "carcassonne-expansion-3--the-princess--the-dragon:textlayer:p2:b3",
+   "bbox": [
+    76.1,
+    128.9,
+    310.9,
+    161.8
+   ],
+   "text_preview": "The Dragon (12 tiles): Dragon tiles are placed exactly like ",
+   "region": "text",
+   "header_level": null,
+   "order": 3,
+   "section": "1. Placing a tile",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "carcassonne-expansion-3--the-princess--the-dragon:textlayer:p2:b4",
+   "bbox": [
+    26.9,
+    176.1,
+    126.3,
+    187.9
+   ],
+   "text_preview": "1b. The dragon moves",
+   "region": "title",
+   "header_level": 2,
+   "order": 4,
+   "section": "1b. The dragon moves",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "carcassonne-expansion-3--the-princess--the-dragon:textlayer:p2:b5",
+   "bbox": [
+    27.9,
+    189.9,
+    309.7,
+    313.6
+   ],
+   "text_preview": "Starting with the active player and proceeding clockwise, pl",
+   "region": "text",
+   "header_level": null,
+   "order": 5,
+   "section": "1b. The dragon moves",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "carcassonne-expansion-3--the-princess--the-dragon:textlayer:p2:b6",
+   "bbox": [
+    63.2,
+    372.6,
+    69.1,
+    384.5
+   ],
+   "text_preview": "6",
+   "region": "picture",
+   "header_level": null,
+   "order": null,
+   "section": "1b. The dragon moves",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": false
+  },
+  {
+   "block_id": "carcassonne-expansion-3--the-princess--the-dragon:textlayer:p2:b7",
+   "bbox": [
+    127.4,
+    388.9,
+    133.3,
+    400.8
+   ],
+   "text_preview": "2",
+   "region": "picture",
+   "header_level": null,
+   "order": null,
+   "section": "1b. The dragon moves",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": false
+  },
+  {
+   "block_id": "carcassonne-expansion-3--the-princess--the-dragon:textlayer:p2:b8",
+   "bbox": [
+    38.4,
+    423.2,
+    44.3,
+    435.1
+   ],
+   "text_preview": "5",
+   "region": "picture",
+   "header_level": null,
+   "order": null,
+   "section": "1b. The dragon moves",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": false
+  },
+  {
+   "block_id": "carcassonne-expansion-3--the-princess--the-dragon:textlayer:p2:b9",
+   "bbox": [
+    101.5,
+    423.2,
+    107.4,
+    435.1
+   ],
+   "text_preview": "3",
+   "region": "picture",
+   "header_level": null,
+   "order": null,
+   "section": "1b. The dragon moves",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": false
+  },
+  {
+   "block_id": "carcassonne-expansion-3--the-princess--the-dragon:textlayer:p2:b10",
+   "bbox": [
+    163.7,
+    425.8,
+    169.6,
+    437.6
+   ],
+   "text_preview": "1",
+   "region": "picture",
+   "header_level": null,
+   "order": null,
+   "section": "1b. The dragon moves",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": false
+  },
+  {
+   "block_id": "carcassonne-expansion-3--the-princess--the-dragon:textlayer:p2:b11",
+   "bbox": [
+    192.1,
+    329.1,
+    310.7,
+    444.1
+   ],
+   "text_preview": "Example with 4 players:\nThe dragon begins at the bottom righ",
+   "region": "caption",
+   "header_level": null,
+   "order": 6,
+   "section": "1b. The dragon moves",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": true,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "carcassonne-expansion-3--the-princess--the-dragon:textlayer:p2:b12",
+   "bbox": [
+    77.0,
+    453.3,
+    82.9,
+    465.1
+   ],
+   "text_preview": "4",
+   "region": "picture",
+   "header_level": null,
+   "order": null,
+   "section": "1b. The dragon moves",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": false
+  },
+  {
+   "block_id": "carcassonne-expansion-3--the-princess--the-dragon:textlayer:p2:b13",
+   "bbox": [
+    162.6,
+    486.8,
+    169.6,
+    501.0
+   ],
+   "text_preview": "2",
+   "region": "header_footer",
+   "header_level": null,
+   "order": null,
+   "section": null,
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": false
+  }
+ ],
+ "review_applied": "annotations/parsing/review.md",
+ "corrections_applied": 0
+}

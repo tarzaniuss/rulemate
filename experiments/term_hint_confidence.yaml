@@ -1,0 +1,23 @@
+# Offline calibration of "confidence" for variant B (a clickable term shows a VERBATIM rules fragment + page).
+# Fixed BEFORE any threshold search. No new LLM calls.
+name: term_hint_confidence
+labels: "verifier grades of the explanation per pair (reports/system/term_on_demand_check.md, term_on_demand_v2_check.md): right = 'так' (strict, 'част' is NOT right)"
+split:
+  train: "iteration 1, 28 graded pairs (runs/2026-10-11_term_on_demand)"
+  heldout: "iteration 2, 38 pairs (runs/2026-10-11_term_on_demand_v2)"
+  note: "one order, fixed here; not swapped"
+unit: "a pair = (game, flagged term) that was graded; coverage = share of ALL pairs of the set for which the hint is shown"
+selection_rule: "among rules of the declared family: maximal coverage subject to precision(right among shown) >= 0.90 on train AND >= 0.85 on heldout. Ties: higher heldout precision, then fewer conditions."
+acceptance: "feature is worth building only if coverage >= 25% (checked on train and on heldout, both)"
+rule_family:
+  precondition: "quote_ok (quote exists and was located on a page of the PDF)"
+  conditions:
+    term_in_quote: "all stemmed words of the term occur in the quote"
+    def_pattern: "a sentence of the quote containing the term has is/are/means/refers to/is called/known as/represents/defined as, or ':' after term, or '— це' / 'означає'"
+    single_sentence: "quote has <= 1 sentence terminator inside"
+    quote_words_le: [20, 30, 40, 60]
+    rr_top1_ge: "train quantiles 0.2, 0.4, 0.5, 0.6, 0.8 of reranker top-1 score for '<term> definition meaning'"
+    rr_quote_ge: "same quantiles, for the candidate chunk that contains the quote"
+    mentions_ge: [1, 2, 3, 5]
+  forms: "precondition AND one condition; precondition AND two different conditions (depth <= 2). No other forms."
+extra_report: "explanation quality (strict / partial=half) for pairs that pass vs fail the chosen rule; does NOT influence selection"

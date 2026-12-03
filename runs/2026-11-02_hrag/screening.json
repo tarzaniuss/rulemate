@@ -1,0 +1,246 @@
+{
+ "run_dir": "runs/2026-11-02_hrag",
+ "complete_questions": [
+  "hr_wingspan_01",
+  "hr_wingspan_02",
+  "hr_wingspan_03",
+  "hr_wingspan_04",
+  "hr_wingspan_05",
+  "hr_wingspan_06",
+  "hr_wingspan_07",
+  "hr_wingspan_08",
+  "hr_munchkin_01",
+  "hr_munchkin_02",
+  "hr_munchkin_03",
+  "hr_munchkin_04",
+  "hr_munchkin_05",
+  "hr_munchkin_06",
+  "hr_munchkin_07",
+  "hr_munchkin_08",
+  "hr_wingspan_09",
+  "hr_munchkin_09"
+ ],
+ "summary": {
+  "V0": {
+   "n": 18,
+   "anomalies": {
+    "language": 0,
+    "mixed_script": 0,
+    "foreign_latin": 0,
+    "truncation": 0,
+    "parse_failed": 0,
+    "refusal": 1
+   },
+   "gold_recalled": 13,
+   "gold_facts": 15,
+   "weak_support": 7,
+   "scored_sentences": 67,
+   "weak_share": 0.1044776119402985,
+   "verified": 55,
+   "citations": 55,
+   "verified_share": 1.0,
+   "chars_mean": 565.2777777777778,
+   "sentences_mean": 4.944444444444445,
+   "latency_mean": 5.456444444444444,
+   "prompt_tokens_mean": 13450.277777777777,
+   "completion_tokens_mean": 1010.0,
+   "ctx_ratio_mean": 1.0,
+   "ctx_ratio_min": 1.0,
+   "ctx_ratio_max": 1.0,
+   "fallback_answers": 0,
+   "models": [
+    "gemini-3.5-flash-lite"
+   ],
+   "requests_total": 23,
+   "terms_mentioned": 50,
+   "terms_unexplained": 11,
+   "dup_term_pairs": 0,
+   "tautology": 0,
+   "one_sentence": 4,
+   "leak_labels": 0,
+   "bracket_markers": 1,
+   "bgg_in_citations": 0,
+   "bgg_mentioned": 0,
+   "plan_present": 0
+  },
+  "V1": {
+   "n": 18,
+   "anomalies": {
+    "language": 0,
+    "mixed_script": 0,
+    "foreign_latin": 0,
+    "truncation": 0,
+    "parse_failed": 0,
+    "refusal": 1
+   },
+   "gold_recalled": 13,
+   "gold_facts": 15,
+   "weak_support": 2,
+   "scored_sentences": 58,
+   "weak_share": 0.034482758620689655,
+   "verified": 58,
+   "citations": 58,
+   "verified_share": 1.0,
+   "chars_mean": 539.1111111111111,
+   "sentences_mean": 4.111111111111111,
+   "latency_mean": 5.480944444444444,
+   "prompt_tokens_mean": 13712.555555555555,
+   "completion_tokens_mean": 1329.9444444444443,
+   "ctx_ratio_mean": 0.9736205519833722,
+   "ctx_ratio_min": 0.9233416770963705,
+   "ctx_ratio_max": 0.9968297101449275,
+   "fallback_answers": 0,
+   "models": [
+    "gemini-3.5-flash-lite"
+   ],
+   "requests_total": 24,
+   "terms_mentioned": 54,
+   "terms_unexplained": 13,
+   "dup_term_pairs": 0,
+   "tautology": 1,
+   "one_sentence": 4,
+   "leak_labels": 0,
+   "bracket_markers": 1,
+   "bgg_in_citations": 0,
+   "bgg_mentioned": 0,
+   "plan_present": 0
+  },
+  "V2": {
+   "n": 18,
+   "anomalies": {
+    "language": 0,
+    "mixed_script": 0,
+    "foreign_latin": 0,
+    "truncation": 0,
+    "parse_failed": 0,
+    "refusal": 1
+   },
+   "gold_recalled": 12,
+   "gold_facts": 15,
+   "weak_support": 4,
+   "scored_sentences": 54,
+   "weak_share": 0.07407407407407407,
+   "verified": 51,
+   "citations": 51,
+   "verified_share": 1.0,
+   "chars_mean": 506.44444444444446,
+   "sentences_mean": 4.0,
+   "latency_mean": 4.212666666666667,
+   "prompt_tokens_mean": 12273.166666666666,
+   "completion_tokens_mean": 1017.4444444444445,
+   "ctx_ratio_mean": 0.9730902173323364,
+   "ctx_ratio_min": 0.9423297262889879,
+   "ctx_ratio_max": 0.9989017885158457,
+   "fallback_answers": 0,
+   "models": [
+    "gemini-3.5-flash-lite"
+   ],
+   "requests_total": 21,
+   "terms_mentioned": 47,
+   "terms_unexplained": 9,
+   "dup_term_pairs": 0,
+   "tautology": 1,
+   "one_sentence": 3,
+   "leak_labels": 0,
+   "bracket_markers": 2,
+   "bgg_in_citations": 0,
+   "bgg_mentioned": 2,
+   "plan_present": 0
+  },
+  "V3": {
+   "n": 18,
+   "anomalies": {
+    "language": 0,
+    "mixed_script": 0,
+    "foreign_latin": 0,
+    "truncation": 0,
+    "parse_failed": 0,
+    "refusal": 1
+   },
+   "gold_recalled": 12,
+   "gold_facts": 15,
+   "weak_support": 4,
+   "scored_sentences": 70,
+   "weak_share": 0.05714285714285714,
+   "verified": 58,
+   "citations": 58,
+   "verified_share": 1.0,
+   "chars_mean": 579.5,
+   "sentences_mean": 4.888888888888889,
+   "latency_mean": 5.256444444444444,
+   "prompt_tokens_mean": 14869.5,
+   "completion_tokens_mean": 1310.8333333333333,
+   "ctx_ratio_mean": 0.9715653202342269,
+   "ctx_ratio_min": 0.9423297262889879,
+   "ctx_ratio_max": 0.9989017885158457,
+   "fallback_answers": 0,
+   "models": [
+    "gemini-3.5-flash-lite"
+   ],
+   "requests_total": 25,
+   "terms_mentioned": 52,
+   "terms_unexplained": 9,
+   "dup_term_pairs": 0,
+   "tautology": 0,
+   "one_sentence": 1,
+   "leak_labels": 0,
+   "bracket_markers": 0,
+   "bgg_in_citations": 0,
+   "bgg_mentioned": 2,
+   "plan_present": 18
+  }
+ },
+ "verdict": {
+  "V1": {
+   "new": {
+    "language": [],
+    "mixed_script": [],
+    "foreign_latin": [],
+    "truncation": [],
+    "parse_failed": [],
+    "refusal": []
+   },
+   "fails": [],
+   "pass": true
+  },
+  "V2": {
+   "new": {
+    "language": [],
+    "mixed_script": [],
+    "foreign_latin": [],
+    "truncation": [],
+    "parse_failed": [],
+    "refusal": []
+   },
+   "fails": [
+    "gold recall 12 < V0 13"
+   ],
+   "pass": false
+  },
+  "V3": {
+   "new": {
+    "language": [],
+    "mixed_script": [],
+    "foreign_latin": [],
+    "truncation": [],
+    "parse_failed": [],
+    "refusal": []
+   },
+   "fails": [
+    "gold recall 12 < V0 13"
+   ],
+   "pass": false
+  }
+ },
+ "proxy_score": {
+  "V1": 18,
+  "V2": 13,
+  "V3": 10
+ },
+ "passing": [
+  "V1"
+ ],
+ "best": "V1",
+ "best_note": "chosen by the screening rules",
+ "gold_threshold": 0.66
+}

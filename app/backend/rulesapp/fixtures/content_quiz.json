@@ -1,0 +1,84 @@
+{
+  "kind": "quiz",
+  "status": "ready",
+  "lang": "en",
+  "job_id": null,
+  "model": "openai/gpt-oss-120b",
+  "provider": "groq",
+  "prompt_version": "quiz-v1",
+  "content": {
+    "kind": "quiz",
+    "questions": [
+      {
+        "question": "How many victory points win the game?",
+        "options": [
+          "8",
+          "10",
+          "12",
+          "15"
+        ],
+        "correct_index": 1,
+        "explanation": null,
+        "document_id": "catan-base",
+        "page": 2,
+        "quote": "The first player to reach 10 victory points wins."
+      },
+      {
+        "question": "How many resource cards form the starting hand per settlement?",
+        "options": [
+          "Zero",
+          "One per adjacent hex",
+          "Two",
+          "Five"
+        ],
+        "correct_index": 1,
+        "explanation": null,
+        "document_id": "catan-base",
+        "page": 3,
+        "quote": "Collect one resource card for each hex adjacent to your second settlement."
+      },
+      {
+        "question": "What happens when a 7 is rolled?",
+        "options": [
+          "Nothing",
+          "The robber moves",
+          "Everyone trades",
+          "Game ends"
+        ],
+        "correct_index": 1,
+        "explanation": null,
+        "document_id": "catan-base",
+        "page": 5,
+        "quote": "If you roll a 7, you must move the robber."
+      },
+      {
+        "question": "Can you trade on your own turn only?",
+        "options": [
+          "Yes",
+          "No, anytime",
+          "Only with bank",
+          "Only with players"
+        ],
+        "correct_index": 0,
+        "explanation": null,
+        "document_id": "catan-base",
+        "page": 6,
+        "quote": "You may trade only during your own turn."
+      },
+      {
+        "question": "How many roads gives Longest Road?",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "7"
+        ],
+        "correct_index": 2,
+        "explanation": null,
+        "document_id": "catan-base",
+        "page": 7,
+        "quote": "Longest Road requires a continuous road of at least 5 segments."
+      }
+    ]
+  }
+}

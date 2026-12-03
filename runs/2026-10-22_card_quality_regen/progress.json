@@ -1,0 +1,194 @@
+{
+ "rows": {
+  "game:overview": {
+   "game_id": 13,
+   "kind": "overview",
+   "lang": "uk",
+   "preferred_model": "gemini-3.6-flash",
+   "prompt_version": "app-overview-v8",
+   "before": {
+    "row_id": 313,
+    "model": "gemini-3.1-flash-lite",
+    "prompt_version": "app-overview-v8",
+    "complete": true,
+    "sections": 5
+   },
+   "phase": "preferred",
+   "stats": {
+    "calls": 2,
+    "n503": 1,
+    "attempts_pref": 1,
+    "attempts_other": 0,
+    "ok": 1,
+    "fails": 0
+   },
+   "wall_s": 63.1,
+   "generated_model": "gemini-3.6-flash",
+   "gate": {
+    "complete": true,
+    "sections": 7,
+    "retried": false,
+    "attempts": 2
+   },
+   "support": {
+    "threshold": 0.6,
+    "sentences": 12,
+    "unchecked": 1,
+    "unsupported_before": 0,
+    "repaired_retrieval": 0,
+    "repaired_rewrite": 0,
+    "dropped": 0,
+    "unsupported_share_before": 0.0,
+    "dropped_share": 0.0,
+    "rewrite_calls": 0
+   },
+   "after": {
+    "row_id": 313,
+    "model": "gemini-3.6-flash",
+    "prompt_version": "app-overview-v8",
+    "complete": true,
+    "sections": 7
+   },
+   "replaced": true,
+   "status": "replaced"
+  },
+  "game:checklist": {
+   "game_id": 13,
+   "kind": "checklist",
+   "lang": "uk",
+   "preferred_model": "gemini-3.6-flash",
+   "prompt_version": "app-checklist-v9",
+   "before": {
+    "row_id": 312,
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "app-checklist-v9",
+    "complete": true,
+    "sections": 8
+   },
+   "phase": "preferred",
+   "stats": {
+    "calls": 1,
+    "n503": 0,
+    "attempts_pref": 0,
+    "attempts_other": 0,
+    "ok": 1,
+    "fails": 0
+   },
+   "wall_s": 15.3,
+   "generated_model": "gemini-3.6-flash",
+   "gate": {
+    "complete": true,
+    "sections": 8,
+    "retried": false,
+    "attempts": 2
+   },
+   "support": {
+    "threshold": 0.6,
+    "sentences": 8,
+    "unchecked": 0,
+    "unsupported_before": 0,
+    "repaired_retrieval": 0,
+    "repaired_rewrite": 0,
+    "dropped": 0,
+    "unsupported_share_before": 0.0,
+    "dropped_share": 0.0,
+    "rewrite_calls": 0
+   },
+   "after": {
+    "row_id": 312,
+    "model": "gemini-3.6-flash",
+    "prompt_version": "app-checklist-v9",
+    "complete": true,
+    "sections": 8
+   },
+   "replaced": true,
+   "status": "replaced"
+  },
+  "wingspan:overview": {
+   "game_id": 5,
+   "kind": "overview",
+   "lang": "uk",
+   "preferred_model": "gemini-3.6-flash",
+   "prompt_version": "app-overview-v8",
+   "before": {
+    "row_id": 296,
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "app-overview-v8",
+    "complete": true,
+    "sections": 6
+   },
+   "phase": "preferred",
+   "stats": {
+    "calls": 2,
+    "n503": 1,
+    "attempts_pref": 1,
+    "attempts_other": 0,
+    "ok": 1,
+    "fails": 0
+   },
+   "wall_s": 36.4,
+   "generated_model": "gemini-3.6-flash",
+   "gate": {
+    "complete": true,
+    "sections": 5,
+    "retried": false,
+    "attempts": 2
+   },
+   "support": {
+    "threshold": 0.6,
+    "sentences": 8,
+    "unchecked": 0,
+    "unsupported_before": 0,
+    "repaired_retrieval": 0,
+    "repaired_rewrite": 0,
+    "dropped": 0,
+    "unsupported_share_before": 0.0,
+    "dropped_share": 0.0,
+    "rewrite_calls": 0
+   },
+   "after": {
+    "row_id": 296,
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "app-overview-v8",
+    "complete": true,
+    "sections": 6
+   },
+   "replaced": false,
+   "status": "kept"
+  }
+ },
+ "real_calls_total": 10,
+ "invocations": [
+  {
+   "start": "2026-10-22 22:43:53",
+   "prefer_model": "gemini-3.6-flash",
+   "max_real_calls": 60,
+   "real_calls": 10,
+   "end": "2026-10-22 22:50:06",
+   "stop": "quota (429) on gemini-3.6-flash at wingspan:checklist: gemini-3.6-flash: retries exhausted"
+  }
+ ],
+ "pending": [
+  "wingspan:checklist",
+  "catan:overview",
+  "catan:checklist",
+  "ark-nova:overview",
+  "ark-nova:checklist",
+  "dominion:overview",
+  "dominion:checklist",
+  "pandemic:overview",
+  "pandemic:checklist",
+  "carcassonne:overview",
+  "carcassonne:checklist",
+  "the-witcher-old-world:overview",
+  "the-witcher-old-world:checklist",
+  "game-of-thrones-hbo:overview",
+  "game-of-thrones-hbo:checklist",
+  "rules-uno-colors-rule-mattel:overview",
+  "rules-uno-colors-rule-mattel:checklist",
+  "scythe:overview",
+  "scythe:checklist",
+  "terraforming-mars:overview",
+  "terraforming-mars:checklist"
+ ]
+}

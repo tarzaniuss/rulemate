@@ -1,0 +1,914 @@
+{
+ "document_id": "pandemic",
+ "page": 6,
+ "pdf_sha256": "9529c3a5009463174af129bd60600621362ec1301d21d05991cc3fe0b1b55585",
+ "source_parser": "textlayer",
+ "annotator": "llm (annotator)",
+ "checked_by": "checker",
+ "created_at": "2026-10-07",
+ "notes": "Dense two-column page on a dark background (45 textlayer blocks, 28 of them are labels inside pictures: board/city-card images, order null). Level-1 headings: DRAW CARDS (0), INFECTIONS (2), EPIDEMIC CARDS (5), HAND LIMIT (26) share the same style. The bold run-ins \"1. Increase:\", \"2. Infect:\", \"3. Intensify:\" (8, 10, 15) are part of body text, not headings. Callouts: the three warning boxes with a \"!\" icon (3, 14, 16) and the blue framed rule box (20+22+23, split by the text layer into 3 blocks) are classified as sidebar (visually set apart from the main flow); the green \"Play Example (cont.)\" boxes (17, 19, 21, 24 in the right column; 36 bottom left) are sidebar too. Reading order: left column top to bottom (0,1,3,5,6,8,10,14,15,16,18,20,22,23,25,26,33,36) then right column (2,4,7,17,19,21,24); a sidebar is placed at its vertical position. The right-column example text (17-24) continues from the previous page, hence its section is INFECTIONS by position. Page number 44 = header_footer. Whether the \"!\" warnings are sidebar or plain text is AMBIGUOUS. REVIEW: EPIDEMIC CARDS and HAND LIMIT are level 2 (visual style rank, 18pt, no banner); DRAW CARDS/INFECTIONS level 1.",
+ "blocks": [
+  {
+   "block_id": "pandemic:textlayer:p6:b0",
+   "bbox": [
+    39.9,
+    40.2,
+    169.1,
+    69.5
+   ],
+   "text_preview": "DRAW CARDS",
+   "region": "title",
+   "header_level": 1,
+   "order": 0,
+   "section": "DRAW CARDS",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "pandemic:textlayer:p6:b1",
+   "bbox": [
+    39.9,
+    72.2,
+    274.8,
+    95.7
+   ],
+   "text_preview": "After doing 4 actions, draw the top 2 cards together from th",
+   "region": "text",
+   "header_level": null,
+   "order": 1,
+   "section": "DRAW CARDS",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "pandemic:textlayer:p6:b2",
+   "bbox": [
+    305.3,
+    69.1,
+    420.0,
+    98.4
+   ],
+   "text_preview": "INFECTIONS",
+   "region": "title",
+   "header_level": 1,
+   "order": 18,
+   "section": "INFECTIONS",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "pandemic:textlayer:p6:b3",
+   "bbox": [
+    70.7,
+    101.8,
+    279.2,
+    137.4
+   ],
+   "text_preview": "If, as you are about to draw, there are fewer than 2 cards l",
+   "region": "sidebar",
+   "header_level": null,
+   "order": 2,
+   "section": "DRAW CARDS",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": true,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "pandemic:textlayer:p6:b4",
+   "bbox": [
+    305.3,
+    101.1,
+    565.9,
+    148.6
+   ],
+   "text_preview": "Flip over as many Infection cards from the top of the Infect",
+   "region": "text",
+   "header_level": null,
+   "order": 19,
+   "section": "INFECTIONS",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "pandemic:textlayer:p6:b5",
+   "bbox": [
+    30.9,
+    144.7,
+    156.5,
+    166.7
+   ],
+   "text_preview": "EPIDEMIC CARDS",
+   "region": "title",
+   "header_level": 2,
+   "order": 3,
+   "section": "EPIDEMIC CARDS",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "pandemic:textlayer:p6:b6",
+   "bbox": [
+    30.9,
+    170.8,
+    280.8,
+    194.3
+   ],
+   "text_preview": "If your draws include any Epidemic cards, immediately do the",
+   "region": "text",
+   "header_level": null,
+   "order": 4,
+   "section": "EPIDEMIC CARDS",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "pandemic:textlayer:p6:b7",
+   "bbox": [
+    305.3,
+    154.8,
+    574.0,
+    202.3
+   ],
+   "text_preview": "To infect a city, place 1 disease cube matching its color on",
+   "region": "text",
+   "header_level": null,
+   "order": 20,
+   "section": "INFECTIONS",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "pandemic:textlayer:p6:b8",
+   "bbox": [
+    30.9,
+    200.0,
+    271.3,
+    224.0
+   ],
+   "text_preview": "1. Increase: Move the infection rate marker forward 1 space ",
+   "region": "text",
+   "header_level": null,
+   "order": 5,
+   "section": "EPIDEMIC CARDS",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "pandemic:textlayer:p6:b9",
+   "bbox": [
+    315.9,
+    267.8,
+    329.2,
+    277.4
+   ],
+   "text_preview": "cow",
+   "region": "picture",
+   "header_level": null,
+   "order": null,
+   "section": "INFECTIONS",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": false
+  },
+  {
+   "block_id": "pandemic:textlayer:p6:b10",
+   "bbox": [
+    30.9,
+    229.7,
+    278.6,
+    301.6
+   ],
+   "text_preview": "2. Infect: Draw the bottom card from the Infection Deck. Unl",
+   "region": "text",
+   "header_level": null,
+   "order": 6,
+   "section": "EPIDEMIC CARDS",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "pandemic:textlayer:p6:b11",
+   "bbox": [
+    338.8,
+    294.9,
+    360.1,
+    305.0
+   ],
+   "text_preview": "SOUTH KOREA\nSEOUL",
+   "region": "picture",
+   "header_level": null,
+   "order": null,
+   "section": "INFECTIONS",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": false
+  },
+  {
+   "block_id": "pandemic:textlayer:p6:b12",
+   "bbox": [
+    421.6,
+    294.9,
+    434.8,
+    305.0
+   ],
+   "text_preview": "FRANCE\nPARIS",
+   "region": "picture",
+   "header_level": null,
+   "order": null,
+   "section": "INFECTIONS",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": false
+  },
+  {
+   "block_id": "pandemic:textlayer:p6:b13",
+   "bbox": [
+    504.5,
+    294.9,
+    523.0,
+    305.0
+   ],
+   "text_preview": "ALGERIA\nALGIERS",
+   "region": "picture",
+   "header_level": null,
+   "order": null,
+   "section": "INFECTIONS",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": false
+  },
+  {
+   "block_id": "pandemic:textlayer:p6:b14",
+   "bbox": [
+    73.4,
+    307.8,
+    286.6,
+    367.3
+   ],
+   "text_preview": "If you cannot place the number of cubes actually needed on\nt",
+   "region": "sidebar",
+   "header_level": null,
+   "order": 7,
+   "section": "EPIDEMIC CARDS",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": true,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "pandemic:textlayer:p6:b15",
+   "bbox": [
+    30.9,
+    373.0,
+    279.4,
+    397.0
+   ],
+   "text_preview": "3. Intensify: Reshuffle just the cards in the Infection Disc",
+   "region": "text",
+   "header_level": null,
+   "order": 8,
+   "section": "EPIDEMIC CARDS",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "pandemic:textlayer:p6:b16",
+   "bbox": [
+    73.4,
+    403.1,
+    283.9,
+    438.6
+   ],
+   "text_preview": "When doing these steps, remember to draw from the bottom\nof ",
+   "region": "sidebar",
+   "header_level": null,
+   "order": 9,
+   "section": "EPIDEMIC CARDS",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": true,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "pandemic:textlayer:p6:b17",
+   "bbox": [
+    316.6,
+    432.4,
+    560.8,
+    467.3
+   ],
+   "text_preview": "Play Example (cont.): Anna ends her turn by infecting cities",
+   "region": "sidebar",
+   "header_level": null,
+   "order": 21,
+   "section": "INFECTIONS",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": true,
+   "score_order": true
+  },
+  {
+   "block_id": "pandemic:textlayer:p6:b18",
+   "bbox": [
+    30.9,
+    450.5,
+    280.8,
+    474.0
+   ],
+   "text_preview": "It is rare but possible to draw 2 Epidemic cards at once. In",
+   "region": "text",
+   "header_level": null,
+   "order": 10,
+   "section": "EPIDEMIC CARDS",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "pandemic:textlayer:p6:b19",
+   "bbox": [
+    316.6,
+    474.0,
+    553.3,
+    484.9
+   ],
+   "text_preview": "The red disease is eradicated, so Anna simply discards the S",
+   "region": "sidebar",
+   "header_level": null,
+   "order": 22,
+   "section": "INFECTIONS",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": true,
+   "score_order": true
+  },
+  {
+   "block_id": "pandemic:textlayer:p6:b20",
+   "bbox": [
+    42.8,
+    484.0,
+    273.8,
+    495.2
+   ],
+   "text_preview": "In this case in the second epidemic’s Infection card will be",
+   "region": "sidebar",
+   "header_level": null,
+   "order": 11,
+   "section": "EPIDEMIC CARDS",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "pandemic:textlayer:p6:b21",
+   "bbox": [
+    316.6,
+    491.7,
+    560.4,
+    514.6
+   ],
+   "text_preview": "Paris has a blue cube on it, so Anna adds a second blue cube",
+   "region": "sidebar",
+   "header_level": null,
+   "order": 23,
+   "section": "INFECTIONS",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": true,
+   "score_order": true
+  },
+  {
+   "block_id": "pandemic:textlayer:p6:b22",
+   "bbox": [
+    38.4,
+    496.0,
+    278.2,
+    531.2
+   ],
+   "text_preview": "only card to “reshuffle”, ending on top of the Infection Dec",
+   "region": "sidebar",
+   "header_level": null,
+   "order": 12,
+   "section": "EPIDEMIC CARDS",
+   "merge_with": "pandemic:textlayer:p6:b20",
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "pandemic:textlayer:p6:b23",
+   "bbox": [
+    104.3,
+    532.0,
+    210.0,
+    543.2
+   ],
+   "text_preview": "(see Event Cards on page 7).",
+   "region": "sidebar",
+   "header_level": null,
+   "order": 13,
+   "section": "EPIDEMIC CARDS",
+   "merge_with": "pandemic:textlayer:p6:b20",
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "pandemic:textlayer:p6:b24",
+   "bbox": [
+    316.6,
+    521.3,
+    562.8,
+    568.3
+   ],
+   "text_preview": "The black disease has been cured — but not eradicated (black",
+   "region": "sidebar",
+   "header_level": null,
+   "order": 24,
+   "section": "INFECTIONS",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": true,
+   "score_order": true
+  },
+  {
+   "block_id": "pandemic:textlayer:p6:b25",
+   "bbox": [
+    30.9,
+    557.8,
+    259.7,
+    581.3
+   ],
+   "text_preview": "After resolving any Epidemic cards, remove them from the gam",
+   "region": "text",
+   "header_level": null,
+   "order": 14,
+   "section": "EPIDEMIC CARDS",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "pandemic:textlayer:p6:b26",
+   "bbox": [
+    30.9,
+    588.7,
+    116.4,
+    610.7
+   ],
+   "text_preview": "HAND LIMIT",
+   "region": "title",
+   "header_level": 2,
+   "order": 15,
+   "section": "HAND LIMIT",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "pandemic:textlayer:p6:b27",
+   "bbox": [
+    381.2,
+    628.6,
+    409.4,
+    642.4
+   ],
+   "text_preview": "PariS",
+   "region": "picture",
+   "header_level": null,
+   "order": null,
+   "section": "INFECTIONS",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": false
+  },
+  {
+   "block_id": "pandemic:textlayer:p6:b28",
+   "bbox": [
+    472.2,
+    666.1,
+    520.2,
+    679.9
+   ],
+   "text_preview": "iStanBul",
+   "region": "picture",
+   "header_level": null,
+   "order": null,
+   "section": "INFECTIONS",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": false
+  },
+  {
+   "block_id": "pandemic:textlayer:p6:b29",
+   "bbox": [
+    201.1,
+    677.5,
+    210.2,
+    683.3
+   ],
+   "text_preview": "LIMA",
+   "region": "picture",
+   "header_level": null,
+   "order": null,
+   "section": "HAND LIMIT",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": false
+  },
+  {
+   "block_id": "pandemic:textlayer:p6:b30",
+   "bbox": [
+    207.5,
+    682.8,
+    212.8,
+    686.2
+   ],
+   "text_preview": "PERU",
+   "region": "picture",
+   "header_level": null,
+   "order": null,
+   "section": "HAND LIMIT",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": false
+  },
+  {
+   "block_id": "pandemic:textlayer:p6:b31",
+   "bbox": [
+    213.8,
+    683.7,
+    240.9,
+    688.9
+   ],
+   "text_preview": "9,121,000\n14,100/KM2",
+   "region": "picture",
+   "header_level": null,
+   "order": null,
+   "section": "HAND LIMIT",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": false
+  },
+  {
+   "block_id": "pandemic:textlayer:p6:b32",
+   "bbox": [
+    243.1,
+    680.9,
+    263.9,
+    692.3
+   ],
+   "text_preview": "UNITED STATES\nNEW YORK",
+   "region": "picture",
+   "header_level": null,
+   "order": null,
+   "section": "HAND LIMIT",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": false
+  },
+  {
+   "block_id": "pandemic:textlayer:p6:b33",
+   "bbox": [
+    30.9,
+    614.7,
+    281.9,
+    696.7
+   ],
+   "text_preview": "If you ever have more than 7 cards in hand (after first reso",
+   "region": "text",
+   "header_level": null,
+   "order": 16,
+   "section": "HAND LIMIT",
+   "merge_with": null,
+   "split_note": "Bbox is taller than its three text lines (it reaches into the example box below) although the text is only the HAND LIMIT paragraph.",
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "pandemic:textlayer:p6:b34",
+   "bbox": [
+    253.8,
+    691.3,
+    280.8,
+    698.2
+   ],
+   "text_preview": "20,464,000\n1,800/KM2",
+   "region": "picture",
+   "header_level": null,
+   "order": null,
+   "section": "HAND LIMIT",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": false
+  },
+  {
+   "block_id": "pandemic:textlayer:p6:b35",
+   "bbox": [
+    309.6,
+    690.2,
+    324.5,
+    704.0
+   ],
+   "text_preview": "rid",
+   "region": "picture",
+   "header_level": null,
+   "order": null,
+   "section": "INFECTIONS",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": false
+  },
+  {
+   "block_id": "pandemic:textlayer:p6:b36",
+   "bbox": [
+    53.4,
+    672.6,
+    192.4,
+    719.6
+   ],
+   "text_preview": "Play Example (cont.): Anna draws 2\ncards. Neither is an Epid",
+   "region": "sidebar",
+   "header_level": null,
+   "order": 17,
+   "section": "HAND LIMIT",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "pandemic:textlayer:p6:b37",
+   "bbox": [
+    208.7,
+    710.1,
+    213.5,
+    721.0
+   ],
+   "text_preview": "CANADA",
+   "region": "picture",
+   "header_level": null,
+   "order": null,
+   "section": "HAND LIMIT",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": false
+  },
+  {
+   "block_id": "pandemic:textlayer:p6:b38",
+   "bbox": [
+    202.9,
+    700.0,
+    210.5,
+    721.4
+   ],
+   "text_preview": "MONTREAL",
+   "region": "picture",
+   "header_level": null,
+   "order": null,
+   "section": "HAND LIMIT",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": false
+  },
+  {
+   "block_id": "pandemic:textlayer:p6:b39",
+   "bbox": [
+    232.7,
+    724.6,
+    238.0,
+    727.9
+   ],
+   "text_preview": "PERU",
+   "region": "picture",
+   "header_level": null,
+   "order": null,
+   "section": "HAND LIMIT",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": false
+  },
+  {
+   "block_id": "pandemic:textlayer:p6:b40",
+   "bbox": [
+    235.3,
+    727.4,
+    244.4,
+    733.3
+   ],
+   "text_preview": "LIMA",
+   "region": "picture",
+   "header_level": null,
+   "order": null,
+   "section": "HAND LIMIT",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": false
+  },
+  {
+   "block_id": "pandemic:textlayer:p6:b41",
+   "bbox": [
+    387.9,
+    727.6,
+    429.4,
+    741.4
+   ],
+   "text_preview": "algierS",
+   "region": "picture",
+   "header_level": null,
+   "order": null,
+   "section": "INFECTIONS",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": false
+  },
+  {
+   "block_id": "pandemic:textlayer:p6:b42",
+   "bbox": [
+    252.8,
+    732.1,
+    273.6,
+    743.8
+   ],
+   "text_preview": "NEW YORK\nUNITED STATES",
+   "region": "picture",
+   "header_level": null,
+   "order": null,
+   "section": "HAND LIMIT",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": false
+  },
+  {
+   "block_id": "pandemic:textlayer:p6:b43",
+   "bbox": [
+    490.6,
+    773.3,
+    518.8,
+    787.1
+   ],
+   "text_preview": "cairo",
+   "region": "picture",
+   "header_level": null,
+   "order": null,
+   "section": "INFECTIONS",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": false
+  },
+  {
+   "block_id": "pandemic:textlayer:p6:b44",
+   "bbox": [
+    22.7,
+    772.0,
+    41.9,
+    818.9
+   ],
+   "text_preview": "6",
+   "region": "header_footer",
+   "header_level": null,
+   "order": null,
+   "section": null,
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": false
+  }
+ ],
+ "review_applied": "annotations/parsing/review.md",
+ "corrections_applied": 2
+}

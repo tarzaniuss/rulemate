@@ -1,0 +1,31 @@
+# P9 EXPLORATORY run (post-hoc). FIXED 2026-10-09 BEFORE the run; no value is changed after looking at results.
+# Status: exploratory / post-hoc. It does NOT change H5 (DECISIONS №19: variant A) and does NOT block P10.
+# Motivation (reports/p9_errors.md + P9 runs): the budget is filled by seeds and a candidate's score never beats an evicted seed,
+# so the graph almost never gets a place. Here the places are RESERVED for the graph by construction.
+date: 2026-10-09
+selected: experiments/p8_selected.yaml
+mode: reserved_slots
+reserve_slots: 2                 # number of context places reserved for graph candidates
+budgets: [2500, 1500]            # both reported; first = main
+scope: A
+arms:                            # arm -> edge types ([] = no edges: control with the same seed packing)
+  A0skip: []                     # the old no-graph control (greedy skip packing of the reranker list)
+  E2: [explicit_ref, exception_of, term_def, expansion_modifies]   # same edge types as A1p (NO parent)
+pairs:
+  - [E2, A0skip]
+primary: [E2, A0skip]
+rules: >
+  K = number of chunks that A0skip packs at the given budget for this question (greedy skip packing of the reranker list).
+  Seeds: packed in reranker order with the same greedy skip rule, until K - 2 seeds are packed (they fill the budget minus 2 places).
+  Reserved places: candidates are all chunks reachable by ONE edge (either direction, only the edge types of the arm,
+  edges may cross documents) from the active seeds, not already active. They are ranked by THEIR OWN reranker score for
+  the question (the same bge-reranker-v2-m3; a candidate outside the top-30 pool is scored by the reranker on the fly).
+  The 2 best-scored candidates that fit into the remaining token budget take the 2 places. If fewer than 2 candidates exist or fit,
+  the free places are taken by the next seeds of the reranker list (greedy skip), so the context is never emptier than A0skip's.
+  Total tokens <= budget (equal budget with A0skip). Graph constants of earlier runs are not used (no decay/eviction here).
+  Edges: exactly the edge set of the earlier P9 runs, plus pandemic-on-the-brink if it exists at run time (record which).
+questions: "dev (from selected.questions: bgg + agent, 76) + control v1 (annotations/questions/control.jsonl) + control2 (annotations/questions/control2.jsonl, 9), reported together AND per dataset"
+report: >
+  Label EXPLORATORY / POST-HOC in summary.md. Compare E2 with A0skip on all-evidence recall and Recall@k: wins/losses per qtype
+  (fact, rule_exception, cross_ref, expansion, unanswerable, ukrainian) and per dataset; list each changed question id.
+  No criterion is claimed; no significance claim beyond a paired bootstrap CI of the difference (seed 0, 2000 resamples).

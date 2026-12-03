@@ -1,0 +1,193 @@
+run_id: 2026-10-10_e2_answers
+stage: E2 answers
+generator: gemini-3.5-flash-lite
+judge: qwen-3.8-27b
+judge_reasoning_effort: none
+judge_max_completion_tokens: 900
+max_completion_tokens: 1600
+prompt_version: p10-answer-v1
+router_mode: experiment
+fallback: false
+e2_config: experiments/e2.yaml
+variant: dense
+token_budget: 2500
+n_pairs: 57
+pairs:
+- - ag_wingspan_02_uk
+  - ag_wingspan_02
+- - ag_wingspan_04_uk
+  - ag_wingspan_04
+- - ag_carcassonne_04_uk
+  - ag_carcassonne_04
+- - ag_carcassonne_07_uk
+  - ag_carcassonne_07
+- - ag_catan_01_uk
+  - ag_catan_01
+- - ag_catan_05_uk
+  - ag_catan_05
+- - ag_dominion_03_uk
+  - ag_dominion_03
+- - ag_dominion_07_uk
+  - ag_dominion_07
+- - ag_pandemic_05_uk
+  - ag_pandemic_05
+- - ag_pandemic_04_uk
+  - ag_pandemic_04
+- - ag_carcassonne_01_uk
+  - ag_carcassonne_01
+- - ag_carcassonne_02_uk
+  - ag_carcassonne_02
+- - ag_carcassonne_03_uk
+  - ag_carcassonne_03
+- - ag_carcassonne_05_uk
+  - ag_carcassonne_05
+- - ag_carcassonne_06_uk
+  - ag_carcassonne_06
+- - ag_catan_02_uk
+  - ag_catan_02
+- - ag_catan_03_uk
+  - ag_catan_03
+- - ag_catan_04_uk
+  - ag_catan_04
+- - ag_catan_06_uk
+  - ag_catan_06
+- - ag_catan_07_uk
+  - ag_catan_07
+- - ag_dominion_01_uk
+  - ag_dominion_01
+- - ag_dominion_02_uk
+  - ag_dominion_02
+- - ag_dominion_04_uk
+  - ag_dominion_04
+- - ag_dominion_05_uk
+  - ag_dominion_05
+- - ag_dominion_06_uk
+  - ag_dominion_06
+- - ag_pandemic_01_uk
+  - ag_pandemic_01
+- - ag_pandemic_02_uk
+  - ag_pandemic_02
+- - ag_pandemic_03_uk
+  - ag_pandemic_03
+- - ag_pandemic_06_uk
+  - ag_pandemic_06
+- - ag_pandemic_07_uk
+  - ag_pandemic_07
+- - ag_wingspan_01_uk
+  - ag_wingspan_01
+- - ag_wingspan_03_uk
+  - ag_wingspan_03
+- - ag_wingspan_05_uk
+  - ag_wingspan_05
+- - ag_wingspan_06_uk
+  - ag_wingspan_06
+- - ag_wingspan_07_uk
+  - ag_wingspan_07
+- - bgg_carcassonne_01_uk
+  - bgg_carcassonne_01
+- - bgg_carcassonne_02_uk
+  - bgg_carcassonne_02
+- - bgg_carcassonne_03_uk
+  - bgg_carcassonne_03
+- - bgg_carcassonne_04_uk
+  - bgg_carcassonne_04
+- - bgg_catan_01_uk
+  - bgg_catan_01
+- - bgg_catan_02_uk
+  - bgg_catan_02
+- - bgg_catan_03_uk
+  - bgg_catan_03
+- - bgg_catan_04_uk
+  - bgg_catan_04
+- - bgg_catan_05_uk
+  - bgg_catan_05
+- - bgg_catan_06_uk
+  - bgg_catan_06
+- - bgg_dominion_01_uk
+  - bgg_dominion_01
+- - bgg_dominion_02_uk
+  - bgg_dominion_02
+- - bgg_dominion_05_uk
+  - bgg_dominion_05
+- - bgg_dominion_06_uk
+  - bgg_dominion_06
+- - bgg_pandemic_01_uk
+  - bgg_pandemic_01
+- - bgg_pandemic_02_uk
+  - bgg_pandemic_02
+- - bgg_pandemic_03_uk
+  - bgg_pandemic_03
+- - bgg_pandemic_04_uk
+  - bgg_pandemic_04
+- - bgg_pandemic_05_uk
+  - bgg_pandemic_05
+- - bgg_wingspan_01_uk
+  - bgg_wingspan_01
+- - bgg_wingspan_02_uk
+  - bgg_wingspan_02
+- - bgg_wingspan_04_uk
+  - bgg_wingspan_04
+contexts_sha256: cf09d45a30f5e75e947c3df393e12e9070d6a9ae7857dd954c4a9c0dce8239b5
+estimate:
+  n: 114
+  gen_prompt_tokens: 355301
+  gen_max_request: 5994
+  judge_prompt_tokens: 368815
+  judge_output_tokens_assumed: 22800
+  cerebras_usd: 0.248649
+  cerebras_usd_worst: 0.344409
+dry_run: false
+config_hash: f2e021bd5632
+meta:
+  git:
+    commit: 7ed302a2445c6f1069a7363f51149cbcfb57fc20
+    branch: master
+    dirty: true
+    dirty_files:
+    - gitignore
+    - app/backend/rulesapp/config.py
+    - app/backend/rulesapp/main.py
+    - app/backend/tests/test_api_contract.py
+    - dev_start.bat
+    - reports/RUNS.md
+    - app/backend/rulesapp/catalog/
+    - app/backend/rulesapp/jobs/
+    - app/backend/tests/fixtures/
+    - app/backend/tests/test_catalog.py
+    - app/backend/tests/test_jobs.py
+    - dev_stop.bat
+    - runs/2026-10-10_e2_answers_log.txt
+    - runs/2026-10-10_e2_log.txt
+    - runs/2026-10-10_e3_log.txt
+    - runs/p10_120b_err2.txt
+    - runs/p10_120b_judge_err.txt
+    - runs/p10_120b_judge_log.txt
+    - runs/p10_120b_log2.txt
+  packages:
+    pymupdf: 1.28.2
+    pymupdf4llm: 1.28.2
+    pymupdf_layout: 1.28.2
+    docling: 2.135.0
+    torch: 2.11.0+cu128
+    torchvision: 0.26.0+cu128
+    transformers: 5.19.0
+    sentence-transformers: 6.1.0
+    qdrant-client: 1.19.1
+    litellm: 1.104.0
+    bm25s: 0.3.13
+    pydantic: 2.13.5
+    numpy: 2.5.3
+    mineru: 2.7.6
+  hardware:
+    cpu: AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD
+    cores_logical: 12
+    ram_gb: 31.6
+    gpu:
+    - name: NVIDIA GeForce RTX 4070
+      vram_gb: 12.0
+      driver: '591.86'
+    cuda_available: true
+  python: 3.12.15
+  platform: Windows-11-10.0.26200-SP0
+  seed: null
+  created_at: '2026-10-10T13:40:09.823448+00:00'

@@ -1,0 +1,46 @@
+# Fixed dictionary of established Ukrainian equivalents (glossary experiment, iteration 2).
+# translation_uk may ONLY be a value from this file (or null). Keys are lowercase English singular forms.
+terms:
+  meeple: міпл
+  mech: мех
+  outbreak: спалах
+  epidemic: епідемія
+  victory points: переможні очки
+  expansion: доповнення
+  draw pile: колода добору
+  discard pile: скид
+  deck: колода
+  hand: рука
+  hand limit: ліміт руки
+  supply: запас
+  robber: розбійник
+  settlement: поселення
+  city: місто
+  road: дорога
+  longest road: найдовша дорога
+  harbor: гавань
+  development card: карта розвитку
+  resource card: карта ресурсу
+  knight card: карта лицаря
+  action phase: фаза дій
+  buy phase: фаза купівлі
+  clean-up phase: фаза очищення
+  council room: зала ради
+  research station: дослідницька станція
+  treat disease: лікувати хворобу
+  bio-terrorist: біотерорист
+  cure: ліки
+  territory: територія
+  faction: фракція
+  encounter: зустріч
+  upgrade: покращення
+  combat: бій
+  habitat: середовище існування
+  nest: гніздо
+  egg: яйце
+  bird tray: лоток для птахів
+  birdfeeder: годівниця
+  potion: зілля
+  monster: чудовисько
+  trophy: трофей
+  round: раунд

@@ -1,0 +1,12 @@
+[project]
+name = "ragrules"
+version = "0.0.1"
+requires-python = ">=3.12"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+markers = ["slow: tests on real seed PDFs"]

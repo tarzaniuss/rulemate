@@ -1,0 +1,10 @@
+parser,docs,unique_order_share,file_in_page_order_share,pages_per_chunk_old,pages_per_chunk_new,docs_chunks_unchanged_share,chunks,chunks_gt2pages_old,chunks_gt2pages_new
+pymupdf_layout,48,0.0208,1.0,5.7496,1.131,0.0208,1481,1179,5
+layout_residual,48,0.0208,1.0,5.811,1.1311,0.0208,1487,1194,5
+mineru,48,1.0,1.0,1.146,1.146,1.0,1459,6,6
+textlayer,48,0.0208,1.0,8.3549,1.4613,0.0208,1008,940,35
+pymupdf_layout2,48,1.0,1.0,1.129,1.129,1.0,1543,4,4
+layout_residual2,48,1.0,1.0,1.1288,1.1288,1.0,1545,4,4
+mineru_fallback,48,1.0,1.0,1.1425,1.1425,1.0,1544,3,3
+docling,48,1.0,1.0,1.1632,1.1632,1.0,1471,13,13
+mineru_vlm,18,1.0,1.0,1.1455,1.1455,1.0,543,3,3

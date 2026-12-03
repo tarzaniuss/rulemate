@@ -1,0 +1,16 @@
+document_id,kind,dry_run,chunks,edges_parent,edges_explicit_ref,edges_term_def,edges_exception_of,edges_expansion_modifies,edges_total,refs_found,refs_unresolved,refs_cross_doc,refs_cross_ambiguous,unresolved_share,exception_requests,exception_prompt_tokens_est,exception_rejected_or_null
+carcassonne,standalone,False,16,6,0,0,3,0,9,0,0,0,0,,3,2857,0
+wingspan,standalone,False,25,13,1,0,5,0,19,3,2,0,0,0.6667,5,5239,0
+catan,standalone,False,59,34,4,0,23,0,61,5,0,0,0,0.0,24,25846,1
+wingspan-european-expansion,expansion,False,15,4,0,0,3,4,11,0,0,0,0,,4,6139,1
+wingspan-appendix,appendix,False,21,9,0,0,4,3,16,1,1,0,0,1.0,4,5393,0
+wingspan-automa,appendix,False,12,6,0,0,2,3,11,0,0,0,0,,2,2162,0
+carcassonne-expansion-3--the-princess--the-dragon,expansion,False,15,5,3,0,5,1,14,3,0,0,0,0.0,5,4810,0
+catan-seafarers,expansion,False,83,55,2,0,8,6,71,3,1,0,0,0.3333,11,10513,3
+catan-5-6-player-extension,expansion,False,7,2,0,0,2,2,6,1,0,0,0,0.0,3,3033,1
+dominion,standalone,False,31,17,0,63,3,0,83,0,0,0,0,,3,3519,0
+dominion-intrigue,standalone_compatible,False,37,24,0,0,1,0,25,0,0,0,0,,2,2263,1
+dominion-seaside,expansion,False,24,16,0,7,1,0,24,0,0,0,0,,1,1166,0
+dominion-alchemy,expansion,False,21,16,0,0,0,0,16,0,0,0,0,,0,0,0
+pandemic,standalone,False,27,14,3,0,8,0,25,3,0,0,0,0.0,8,8363,0
+pandemic-on-the-brink,expansion,False,48,26,2,0,3,6,37,2,0,0,0,0.0,4,4135,1

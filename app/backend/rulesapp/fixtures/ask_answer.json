@@ -1,0 +1,33 @@
+{
+  "answer": "On your turn you roll two dice; every hex with that number produces resources for adjacent settlements and cities.",
+  "lang": "en",
+  "refusal": false,
+  "citations": [
+    {
+      "document_id": "catan-base",
+      "page": 5,
+      "quote": "Each player draws 5 cards.",
+      "verified": true,
+      "page_match": true,
+      "expansion_title": null
+    }
+  ],
+  "understood_as": null,
+  "hint": null,
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "fallback_used": false,
+  "latency_s": 3.6,
+  "tokens": {
+    "prompt": 2900,
+    "completion": 210
+  },
+  "message_id": 101,
+  "conversation_id": 11,
+  "timings": {
+    "total_s": 3.6,
+    "rewrite_s": null,
+    "retrieval_s": 0.4,
+    "generation_s": 3.1
+  }
+}

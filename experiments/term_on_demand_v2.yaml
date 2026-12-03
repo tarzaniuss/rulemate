@@ -1,0 +1,22 @@
+# Iteration 2 (LAST) of the "terms on demand" experiment. Criteria a-e of experiments/term_on_demand.yaml are UNCHANGED.
+# Only the procedure is fixed (written before the iteration-2 run).
+parent: experiments/term_on_demand.yaml
+iteration: 2
+games: [Catan, Dominion, Pandemic, Scythe, Wingspan, "Game of Thrones HBO"]
+sample_seed: 20261011            # = seed of the parent yaml (iteration 1 used 20261013 by mistake)
+sample_per_game: 10              # 6 x 10 = 60 pairs (iteration 1: 28 pairs, 8 in Dominion)
+generator_model: gemini-3.5-flash-lite
+checker_model: gemini-3.1-flash-lite   # other model: support check + language correction
+router_mode: experiment                # iteration 1 wrongly used system mode
+token_cap_per_game: 20000
+token_cap_total: 150000
+control: {questions_per_game: 5, memory: false, note: "counted separately in the report and in the 150k total; run only if the total cap allows"}
+# generic words dropped from flagged terms (lemma-matched after norm_key); real game terms are NOT here
+generic_terms: [discard pile, draw pile, deck, hand, player, turn, card, game, round, dice, die, board, token, piece, rule]
+explanation_rules:
+  - define only by what the fragments literally say; no type/category word that is not in the quote
+  - support check by the checker model; unsupported -> null
+language_rules:
+  - uk fields: no non-Ukrainian letters; Latin only in parentheses or as words of the original term
+  - answer language (lingua) != uk -> one retry
+  - correction by the checker model only for texts that failed the checks

@@ -1,0 +1,614 @@
+{
+ "document_id": "wingspan",
+ "page": 7,
+ "pdf_sha256": "eb6b55b5224dcc6619d1145f4055cd3ed1be7f5bc301ff3953b94277ebd93e51",
+ "source_parser": "textlayer",
+ "annotator": "llm (annotator)",
+ "checked_by": "checker",
+ "created_at": "2026-10-07",
+ "notes": "Two-column page. Left column: steps 1 and 2 (blocks 3, 9+12, 13, 18); right column: step 3 (block 2) followed by the image and its caption (16). Reading order follows left column steps then step 3. Block 0 contains heading + intro paragraph. Blocks 4-8,10,11,14,15,17,19-23 are text inside images (player mat, bird card): picture, order null. Block 20 POWER is a label on the card image. Bottom: two side-by-side level-2 headings each with body text (left 24,26,28 then right 25,27). REVIEW: block 20 \"Power\" is an arrow callout = caption (order 9); later orders shifted.",
+ "blocks": [
+  {
+   "block_id": "wingspan:textlayer:p7:b0",
+   "bbox": [
+    83.2,
+    88.8,
+    574.6,
+    140.5
+   ],
+   "text_preview": "OPTION 2. Gain Food and Activate Forest Bird Powers\nFood is ",
+   "region": "title",
+   "header_level": 1,
+   "order": 0,
+   "section": "OPTION 2. Gain Food and Activate Forest Bird Powers",
+   "merge_with": null,
+   "split_note": "Contains the level-1 heading line AND the intro paragraph (Food is primarily used ...) as one block; should be title + text.",
+   "heading_text": "OPTION 2. Gain Food and Activate Forest Bird Powers",
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "wingspan:textlayer:p7:b1",
+   "bbox": [
+    28.3,
+    157.5,
+    299.6,
+    180.2
+   ],
+   "text_preview": "When you choose to gain food, do the following:",
+   "region": "title",
+   "header_level": 2,
+   "order": 1,
+   "section": "When you choose to gain food, do the following:",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "wingspan:textlayer:p7:b2",
+   "bbox": [
+    312.1,
+    189.2,
+    580.9,
+    230.2
+   ],
+   "text_preview": "3.\t\u0007Activate any brown powers on your forest birds, from rig",
+   "region": "text",
+   "header_level": null,
+   "order": 7,
+   "section": "When you choose to gain food, do the following:",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "wingspan:textlayer:p7:b3",
+   "bbox": [
+    28.3,
+    190.6,
+    297.6,
+    231.2
+   ],
+   "text_preview": "1.\t\u0007Place an action cube in the leftmost exposed slot in the",
+   "region": "text",
+   "header_level": null,
+   "order": 2,
+   "section": "When you choose to gain food, do the following:",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "wingspan:textlayer:p7:b4",
+   "bbox": [
+    386.5,
+    249.5,
+    408.2,
+    253.2
+   ],
+   "text_preview": "Blue-Gray Gnatcatcher",
+   "region": "picture",
+   "header_level": null,
+   "order": null,
+   "section": "When you choose to gain food, do the following:",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": false
+  },
+  {
+   "block_id": "wingspan:textlayer:p7:b5",
+   "bbox": [
+    389.7,
+    252.2,
+    405.0,
+    255.1
+   ],
+   "text_preview": "Polioptila caerulea",
+   "region": "picture",
+   "header_level": null,
+   "order": null,
+   "section": "When you choose to gain food, do the following:",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": false
+  },
+  {
+   "block_id": "wingspan:textlayer:p7:b6",
+   "bbox": [
+    375.2,
+    264.6,
+    376.4,
+    269.9
+   ],
+   "text_preview": "1",
+   "region": "picture",
+   "header_level": null,
+   "order": null,
+   "section": "When you choose to gain food, do the following:",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": false
+  },
+  {
+   "block_id": "wingspan:textlayer:p7:b7",
+   "bbox": [
+    403.7,
+    281.0,
+    406.9,
+    283.8
+   ],
+   "text_preview": "15cm",
+   "region": "picture",
+   "header_level": null,
+   "order": null,
+   "section": "When you choose to gain food, do the following:",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": false
+  },
+  {
+   "block_id": "wingspan:textlayer:p7:b8",
+   "bbox": [
+    397.0,
+    290.4,
+    408.1,
+    293.1
+   ],
+   "text_preview": "from the supply.",
+   "region": "picture",
+   "header_level": null,
+   "order": null,
+   "section": "When you choose to gain food, do the following:",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": false
+  },
+  {
+   "block_id": "wingspan:textlayer:p7:b9",
+   "bbox": [
+    28.3,
+    252.5,
+    299.4,
+    293.2
+   ],
+   "text_preview": "For each food that you gain:\n•\t \u0007Remove a die from the birdf",
+   "region": "text",
+   "header_level": null,
+   "order": 3,
+   "section": "When you choose to gain food, do the following:",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "wingspan:textlayer:p7:b10",
+   "bbox": [
+    375.0,
+    289.9,
+    394.8,
+    293.6
+   ],
+   "text_preview": "WHEN ACTIVATED: Gain 1",
+   "region": "picture",
+   "header_level": null,
+   "order": null,
+   "section": "When you choose to gain food, do the following:",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": false
+  },
+  {
+   "block_id": "wingspan:textlayer:p7:b11",
+   "bbox": [
+    384.1,
+    297.6,
+    406.4,
+    301.4
+   ],
+   "text_preview": "Gnatcatchers’ breeding range is steadily shifting\nnorth with",
+   "region": "picture",
+   "header_level": null,
+   "order": null,
+   "section": "When you choose to gain food, do the following:",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": false
+  },
+  {
+   "block_id": "wingspan:textlayer:p7:b12",
+   "bbox": [
+    64.3,
+    294.5,
+    286.9,
+    321.2
+   ],
+   "text_preview": "place it next to your player mat. Your food tokens are\npubli",
+   "region": "text",
+   "header_level": null,
+   "order": 4,
+   "section": "When you choose to gain food, do the following:",
+   "merge_with": "wingspan:textlayer:p7:b9",
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "wingspan:textlayer:p7:b13",
+   "bbox": [
+    28.3,
+    336.1,
+    286.4,
+    363.2
+   ],
+   "text_preview": "\u0007You always gain 1 food token per die. With the die face\ntha",
+   "region": "text",
+   "header_level": null,
+   "order": 5,
+   "section": "When you choose to gain food, do the following:",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "wingspan:textlayer:p7:b14",
+   "bbox": [
+    519.0,
+    360.3,
+    576.6,
+    370.0
+   ],
+   "text_preview": "Blue-Gray Gnatcatcher",
+   "region": "picture",
+   "header_level": null,
+   "order": null,
+   "section": "When you choose to gain food, do the following:",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": false
+  },
+  {
+   "block_id": "wingspan:textlayer:p7:b15",
+   "bbox": [
+    527.5,
+    367.4,
+    568.0,
+    375.2
+   ],
+   "text_preview": "Polioptila caerulea",
+   "region": "picture",
+   "header_level": null,
+   "order": null,
+   "section": "When you choose to gain food, do the following:",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": false
+  },
+  {
+   "block_id": "wingspan:textlayer:p7:b16",
+   "bbox": [
+    312.1,
+    320.5,
+    442.0,
+    403.2
+   ],
+   "text_preview": "Example: Gain 1 food token\nfrom a die, then you may\ndiscard ",
+   "region": "caption",
+   "header_level": null,
+   "order": 8,
+   "section": "When you choose to gain food, do the following:",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "wingspan:textlayer:p7:b17",
+   "bbox": [
+    489.1,
+    400.3,
+    492.4,
+    414.2
+   ],
+   "text_preview": "1",
+   "region": "picture",
+   "header_level": null,
+   "order": null,
+   "section": "When you choose to gain food, do the following:",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": false
+  },
+  {
+   "block_id": "wingspan:textlayer:p7:b18",
+   "bbox": [
+    28.3,
+    375.7,
+    293.5,
+    447.2
+   ],
+   "text_preview": "2.\t\u0007If the slot where you placed your action cube shows a\nca",
+   "region": "text",
+   "header_level": null,
+   "order": 6,
+   "section": "When you choose to gain food, do the following:",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "wingspan:textlayer:p7:b19",
+   "bbox": [
+    564.5,
+    443.7,
+    573.1,
+    451.0
+   ],
+   "text_preview": "15cm",
+   "region": "picture",
+   "header_level": null,
+   "order": null,
+   "section": "When you choose to gain food, do the following:",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": false
+  },
+  {
+   "block_id": "wingspan:textlayer:p7:b20",
+   "bbox": [
+    426.0,
+    434.4,
+    459.0,
+    455.8
+   ],
+   "text_preview": "Power",
+   "region": "caption",
+   "header_level": null,
+   "order": 9,
+   "section": "When you choose to gain food, do the following:",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": false
+  },
+  {
+   "block_id": "wingspan:textlayer:p7:b21",
+   "bbox": [
+    546.8,
+    468.4,
+    576.2,
+    475.6
+   ],
+   "text_preview": "from the supply.",
+   "region": "picture",
+   "header_level": null,
+   "order": null,
+   "section": "When you choose to gain food, do the following:",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": false
+  },
+  {
+   "block_id": "wingspan:textlayer:p7:b22",
+   "bbox": [
+    488.6,
+    467.0,
+    541.0,
+    476.9
+   ],
+   "text_preview": "WHEN ACTIVATED: Gain 1",
+   "region": "picture",
+   "header_level": null,
+   "order": null,
+   "section": "When you choose to gain food, do the following:",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": false
+  },
+  {
+   "block_id": "wingspan:textlayer:p7:b23",
+   "bbox": [
+    512.7,
+    487.5,
+    571.7,
+    497.6
+   ],
+   "text_preview": "Gnatcatchers’ breeding range is steadily shifting\nnorth with",
+   "region": "picture",
+   "header_level": null,
+   "order": null,
+   "section": "When you choose to gain food, do the following:",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": false
+  },
+  {
+   "block_id": "wingspan:textlayer:p7:b24",
+   "bbox": [
+    28.3,
+    537.0,
+    173.4,
+    559.7
+   ],
+   "text_preview": "Managing the birdfeeder",
+   "region": "title",
+   "header_level": 2,
+   "order": 10,
+   "section": "Managing the birdfeeder",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "wingspan:textlayer:p7:b25",
+   "bbox": [
+    311.2,
+    537.0,
+    441.4,
+    559.7
+   ],
+   "text_preview": "Managing food tokens",
+   "region": "title",
+   "header_level": 2,
+   "order": 13,
+   "section": "Managing food tokens",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "wingspan:textlayer:p7:b26",
+   "bbox": [
+    28.3,
+    564.6,
+    283.0,
+    605.3
+   ],
+   "text_preview": "The birdfeeder has a tray to hold the 5 food dice. The dice\n",
+   "region": "text",
+   "header_level": null,
+   "order": 11,
+   "section": "Managing the birdfeeder",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "wingspan:textlayer:p7:b27",
+   "bbox": [
+    311.2,
+    564.6,
+    582.3,
+    647.3
+   ],
+   "text_preview": "There is no limit on how many food tokens you can have by yo",
+   "region": "text",
+   "header_level": null,
+   "order": 14,
+   "section": "Managing food tokens",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "wingspan:textlayer:p7:b28",
+   "bbox": [
+    28.3,
+    620.6,
+    297.2,
+    689.3
+   ],
+   "text_preview": "If the birdfeeder tray is ever empty, throw all 5 dice back ",
+   "region": "text",
+   "header_level": null,
+   "order": 12,
+   "section": "Managing the birdfeeder",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "wingspan:textlayer:p7:b29",
+   "bbox": [
+    581.7,
+    765.2,
+    586.8,
+    781.2
+   ],
+   "text_preview": "7",
+   "region": "header_footer",
+   "header_level": null,
+   "order": null,
+   "section": null,
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": false
+  }
+ ],
+ "review_applied": "annotations/parsing/review.md",
+ "corrections_applied": 7
+}

@@ -1,0 +1,302 @@
+{
+ "1": {
+  "miss": true,
+  "group": "c",
+  "note": "Phase II must choose Fight/Meditate/Explore; text names only fight"
+ },
+ "2": {
+  "miss": false,
+  "group": "c",
+  "note": ""
+ },
+ "3": {
+  "miss": false,
+  "group": "n",
+  "note": ""
+ },
+ "4": {
+  "miss": false,
+  "group": "c",
+  "note": ""
+ },
+ "5": {
+  "miss": false,
+  "group": "c",
+  "note": ""
+ },
+ "6": {
+  "miss": false,
+  "group": "c",
+  "note": ""
+ },
+ "7": {
+  "miss": false,
+  "group": "n",
+  "note": ""
+ },
+ "8": {
+  "miss": true,
+  "group": "n",
+  "note": "Catan longest road: next exception (no longer longest, tie -> aside) missing"
+ },
+ "9": {
+  "miss": false,
+  "group": "c",
+  "note": ""
+ },
+ "10": {
+  "miss": false,
+  "group": "n",
+  "note": ""
+ },
+ "11": {
+  "miss": false,
+  "group": "n",
+  "note": ""
+ },
+ "12": {
+  "miss": false,
+  "group": "c",
+  "note": ""
+ },
+ "13": {
+  "miss": false,
+  "group": "c",
+  "note": ""
+ },
+ "14": {
+  "miss": false,
+  "group": "c",
+  "note": ""
+ },
+ "15": {
+  "miss": false,
+  "group": "c",
+  "note": ""
+ },
+ "16": {
+  "miss": false,
+  "group": "n",
+  "note": ""
+ },
+ "17": {
+  "miss": false,
+  "group": "n",
+  "note": ""
+ },
+ "18": {
+  "miss": false,
+  "group": "c",
+  "note": ""
+ },
+ "19": {
+  "miss": false,
+  "group": "c",
+  "note": ""
+ },
+ "20": {
+  "miss": false,
+  "group": "c",
+  "note": ""
+ },
+ "21": {
+  "miss": true,
+  "group": "c",
+  "note": "Catan longest road: 'same if no one has 5+ road' missing"
+ },
+ "22": {
+  "miss": false,
+  "group": "c",
+  "note": ""
+ },
+ "23": {
+  "miss": false,
+  "group": "c",
+  "note": ""
+ },
+ "24": {
+  "miss": false,
+  "group": "n",
+  "note": ""
+ },
+ "25": {
+  "miss": false,
+  "group": "c",
+  "note": ""
+ },
+ "26": {
+  "miss": false,
+  "group": "c",
+  "note": ""
+ },
+ "27": {
+  "miss": false,
+  "group": "c",
+  "note": ""
+ },
+ "28": {
+  "miss": false,
+  "group": "n",
+  "note": ""
+ },
+ "29": {
+  "miss": false,
+  "group": "n",
+  "note": ""
+ },
+ "30": {
+  "miss": false,
+  "group": "c",
+  "note": ""
+ },
+ "31": {
+  "miss": false,
+  "group": "n",
+  "note": ""
+ },
+ "32": {
+  "miss": false,
+  "group": "n",
+  "note": ""
+ },
+ "33": {
+  "miss": false,
+  "group": "c",
+  "note": ""
+ },
+ "34": {
+  "miss": true,
+  "group": "c",
+  "note": "Wingspan: one fewer cube per round (8/7/6/5 turns) missing"
+ },
+ "35": {
+  "miss": false,
+  "group": "c",
+  "note": ""
+ },
+ "36": {
+  "miss": false,
+  "group": "n",
+  "note": ""
+ },
+ "37": {
+  "miss": false,
+  "group": "c",
+  "note": ""
+ },
+ "38": {
+  "miss": false,
+  "group": "n",
+  "note": ""
+ },
+ "39": {
+  "miss": false,
+  "group": "n",
+  "note": ""
+ },
+ "40": {
+  "miss": false,
+  "group": "c",
+  "note": ""
+ },
+ "41": {
+  "miss": false,
+  "group": "n",
+  "note": ""
+ },
+ "42": {
+  "miss": false,
+  "group": "c",
+  "note": ""
+ },
+ "43": {
+  "miss": false,
+  "group": "c",
+  "note": ""
+ },
+ "44": {
+  "miss": true,
+  "group": "c",
+  "note": "Catan setup: Distance Rule applies to all other settlements missing"
+ },
+ "45": {
+  "miss": false,
+  "group": "c",
+  "note": ""
+ },
+ "46": {
+  "miss": false,
+  "group": "n",
+  "note": ""
+ },
+ "47": {
+  "miss": false,
+  "group": "c",
+  "note": ""
+ },
+ "48": {
+  "miss": false,
+  "group": "c",
+  "note": ""
+ },
+ "49": {
+  "miss": false,
+  "group": "c",
+  "note": ""
+ },
+ "50": {
+  "miss": false,
+  "group": "n",
+  "note": ""
+ },
+ "51": {
+  "miss": false,
+  "group": "c",
+  "note": ""
+ },
+ "52": {
+  "miss": false,
+  "group": "c",
+  "note": ""
+ },
+ "53": {
+  "miss": false,
+  "group": "n",
+  "note": ""
+ },
+ "54": {
+  "miss": false,
+  "group": "c",
+  "note": ""
+ },
+ "55": {
+  "miss": false,
+  "group": "c",
+  "note": ""
+ },
+ "56": {
+  "miss": false,
+  "group": "c",
+  "note": ""
+ },
+ "57": {
+  "miss": false,
+  "group": "c",
+  "note": ""
+ },
+ "58": {
+  "miss": false,
+  "group": "c",
+  "note": ""
+ },
+ "59": {
+  "miss": false,
+  "group": "c",
+  "note": ""
+ },
+ "60": {
+  "miss": false,
+  "group": "n",
+  "note": ""
+ }
+}

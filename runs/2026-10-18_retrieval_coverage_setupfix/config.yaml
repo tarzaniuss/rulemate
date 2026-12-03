@@ -1,0 +1,63 @@
+questions: annotations\questions\quality_demo.jsonl
+threshold: 0.8
+method: structural
+use_scope_as_selection: true
+llm_calls: 0
+planner: false
+planner_cached: 0
+planner_fallbacks: 0
+limit: null
+meta:
+  git:
+    commit: 35ae10a122240f0192fce37ea47fa69a827e8b68
+    branch: master
+    dirty: true
+    dirty_files:
+    - pp/backend/rulesapp/qa/general.py
+    - app/backend/rulesapp/qa/sections.py
+    - app/backend/rulesapp/qa/service.py
+    - app/backend/tests/test_select_context.py
+    - app/web/tsconfig.tsbuildinfo
+    - reports/system/s1_prepare_timing.md
+    - reports/system/s2_regression.md
+    - reports/ui/S3.2-1280.png
+    - reports/ui/S3.2-390.png
+    - reports/ui/S3.2b-game-1280.png
+    - reports/ui/S3.2b-game-390.png
+    - reports/ui/S3.3-answer-1280.png
+    - reports/ui/S3.3-answer-390.png
+    - reports/ui/S3.3-refusal-1280.png
+    - reports/ui/S3.3-refusal-390.png
+    - reports/ui/S3.4-highlight-1280.png
+    - reports/ui/S3.4-highlight-390.png
+    - reports/ui/S4.2u-checklist-ready-1280.png
+    - reports/ui/S4.2u-checklist-ready-390.png
+    - reports/ui/S4.2u-failed-1280.png
+  packages:
+    pymupdf: 1.28.2
+    pymupdf4llm: 1.28.2
+    pymupdf_layout: 1.28.2
+    docling: 2.135.0
+    torch: 2.11.0+cu128
+    torchvision: 0.26.0+cu128
+    transformers: 5.19.0
+    sentence-transformers: 6.1.0
+    qdrant-client: 1.19.1
+    litellm: 1.104.0
+    bm25s: 0.3.13
+    pydantic: 2.13.5
+    numpy: 2.5.3
+    mineru: 2.7.6
+  hardware:
+    cpu: AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD
+    cores_logical: 12
+    ram_gb: 31.6
+    gpu:
+    - name: NVIDIA GeForce RTX 4070
+      vram_gb: 12.0
+      driver: '610.88'
+    cuda_available: true
+  python: 3.12.15
+  platform: Windows-11-10.0.26200-SP0
+  seed: 0
+  created_at: '2026-10-18T19:40:24.849531+00:00'

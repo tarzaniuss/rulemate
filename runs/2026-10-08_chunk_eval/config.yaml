@@ -1,0 +1,125 @@
+stage: P3 / T3.4 nearest heading on chunks (attempt 3)
+blocks_dir: runs/2026-10-08_parse_pymupdf_layout2/blocks
+parser: pymupdf_layout2
+documents:
+- carcassonne
+- carcassonne-expansion-3--the-princess--the-dragon
+- catan
+- catan-seafarers
+- dominion
+- dominion-intrigue
+- pandemic
+- pandemic-on-the-brink
+- wingspan
+- wingspan-european-expansion
+gold_pages:
+  carcassonne-expansion-3--the-princess--the-dragon:
+  - 2
+  carcassonne:
+  - 3
+  - 5
+  catan-seafarers:
+  - 8
+  catan:
+  - 4
+  - 6
+  dominion-intrigue:
+  - 3
+  dominion:
+  - 2
+  - 7
+  pandemic-on-the-brink:
+  - 6
+  pandemic:
+  - 6
+  wingspan-european-expansion:
+  - 4
+  wingspan:
+  - 4
+  - 7
+methods:
+- fixed
+- recursive
+- semantic
+- structural
+device: cpu
+params:
+  fixed:
+    size: 500
+    overlap: 50
+  recursive:
+    max_tokens: 400
+    min_tokens: 200
+  semantic:
+    model: sentence-transformers/all-MiniLM-L6-v2
+    percentile: 90
+    min_tokens: 100
+    max_tokens: 400
+  structural:
+    target: 350
+    hard_cap: 512
+    min_flush: 80
+meta:
+  git:
+    commit: 6f4603ed32fad608fe79729a4d32fe53265fd422
+    branch: master
+    dirty: true
+    dirty_files:
+    - rc/ragrules/chunking/__init__.py
+    - src/ragrules/chunking/structural.py
+    - src/ragrules/eval/chunk_eval.py
+    - reports/gemini_models.md
+    - runs/2026-10-08_limits_v2/
+    - scripts/run_section_nearest.py
+    - scripts/t46_gemini_models.py
+    - scripts/t46_quota_probes.py
+  packages:
+    pymupdf: 1.28.2
+    pymupdf4llm: 1.28.2
+    pymupdf_layout: 1.28.2
+    docling: 2.135.0
+    torch: 2.11.0+cu128
+    torchvision: 0.26.0+cu128
+    transformers: 5.19.0
+    sentence-transformers: 6.1.0
+    qdrant-client: 1.19.1
+    litellm: 1.104.0
+    bm25s: 0.3.13
+    pydantic: 2.13.5
+    numpy: 2.5.3
+    mineru: 2.7.6
+  hardware:
+    cpu: AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD
+    cores_logical: 12
+    ram_gb: 31.6
+    gpu:
+    - name: NVIDIA GeForce RTX 4070
+      vram_gb: 12.0
+      driver: '591.86'
+    cuda_available: true
+  python: 3.12.15
+  platform: Windows-11-10.0.26200-SP0
+  seed: 0
+  created_at: '2026-10-08T17:56:48.496455+00:00'
+variants:
+  structural (base): {}
+  +clean_headings:
+    clean_headings: true
+  +flush level<=1:
+    heading_flush_level: 1
+  +flush level<=2:
+    heading_flush_level: 2
+  +flush level<=3:
+    heading_flush_level: 3
+  +flush any heading:
+    heading_flush_level: 9
+  +split_on_path_change:
+    split_on_path_change: true
+  structural_v2 (clean+flush any):
+    clean_headings: true
+    heading_flush_level: 9
+  clean+flush any+path_change:
+    clean_headings: true
+    heading_flush_level: 9
+    split_on_path_change: true
+criterion: chunk_start nearest heading >= 85% (strict and soft reported)

@@ -1,0 +1,167 @@
+stage: S2.6 regression
+pilot_run: runs/2026-10-08_p8_context_curve
+pilot_variant: tok2500
+tolerance: 0.02
+budget_tokens: 2500
+regression_db: rulesapp_regression
+qdrant_collection: reg_app_chunks_structural
+method: structural
+answer_sample:
+  n: 20
+  seed: 20261010
+  ids:
+  - bgg_carcassonne_05
+  - bgg_catan_03
+  - bgg_dominion_02
+  - bgg_dominion_06
+  - bgg_pandemic_06
+  - ag_wingspan_01
+  - ag_wingspan_02
+  - ag_wingspan_03
+  - ag_wingspan_06
+  - ag_carcassonne_03
+  - ag_carcassonne_06
+  - ag_dominion_01
+  - ag_dominion_04
+  - ag_pandemic_02
+  - ag_pandemic_05
+  - ag_pandemic_06
+  - ag_pandemic_07
+  - ag_wingspan_02_uk
+  - ag_wingspan_04_uk
+  - ag_dominion_03_uk
+generator_router:
+  limits: app\backend\rulesapp\limits_system.yaml
+  mode: experiment
+  fallback: false
+judge:
+  model: qwen-3.8-27b
+  provider: cerebras
+  reasoning_effort: none
+  max_completion: 900
+selected:
+  chunking: structural
+  embedding: bge-m3
+  indexing: hybrid
+  contextualization: none
+  reranker: bge-reranker-v2-m3
+  strategy: topk
+  context_budget_tokens: 1500
+  blocks_dir: runs/2026-10-07_parse_pymupdf_layout/blocks
+  questions:
+  - annotations/questions/bgg.jsonl
+  - annotations/questions/agent.jsonl
+  ctx_run: runs/2026-10-08_p6_enrich
+  ctx_models:
+  - gemini-3.5-flash-lite
+  - qwen3:8b
+  - openai/gpt-oss-120b
+  - openai/gpt-oss-20b
+  first_stage_candidates: 30
+  rerank_top: 30
+  final_k: 5
+  parent_core_k: 2
+  seed: 0
+  bootstrap_n: 2000
+  context_curve:
+    ks:
+    - 3
+    - 4
+    - 5
+    - 6
+    - 8
+    token_budgets:
+    - 1000
+    - 1500
+    - 2500
+    adaptive_cap_k: 8
+    adaptive_cap_tokens: 2500
+    thresholds:
+      bge-reranker-v2-m3:
+      - -6.0
+      - -4.0
+      - -2.0
+      - 0.0
+      - 2.0
+      qwen3-reranker-0.6b:
+      - 0.05
+      - 0.2
+      - 0.5
+      - 0.8
+  structural_v2_budget:
+    ks:
+    - 3
+    - 5
+    - 8
+    token_budgets:
+    - 1000
+    - 1500
+    - 2500
+device: cuda
+limit_questions: null
+retrieval:
+  prepare:
+    docs: 19
+    parsed: 15
+    skipped: 4
+    encoded: 508
+  fidelity:
+    pilot_chunks: 585
+    db_chunks: 585
+    same_ids: 585
+    same_text: 572
+  bm25_chunks: 585
+  n_documents: 19
+meta:
+  git:
+    commit: 23bc2ab56d6aa428f9421a22d97efb1bf9979c6c
+    branch: master
+    dirty: true
+    dirty_files:
+    - reports/system/s1_prepare_timing.md
+    - runs/2026-10-10_e2_answers_log.txt
+    - runs/2026-10-10_e2_log.txt
+    - runs/2026-10-10_e3_log.txt
+    - runs/2026-10-10_s1_grouping_all_log.txt
+    - runs/2026-10-10_s1_grouping_log.txt
+    - runs/2026-10-10_s2_regression_retrieval_log.txt
+    - runs/p10_120b_err2.txt
+    - runs/p10_120b_judge_err.txt
+    - runs/p10_120b_judge_log.txt
+    - runs/p10_120b_log2.txt
+    - runs/p10_120b_resume_err.txt
+    - runs/p10_120b_resume_log.txt
+    - runs/p10_120b_ua2_log.txt
+    - runs/p10_120b_ua_err.txt
+    - runs/p10_120b_ua_log.txt
+    - runs/p10_common_gemini_log.txt
+    - runs/p10_common_gptoss120b_log.txt
+    - runs/p10_final2_err.txt
+  packages:
+    pymupdf: 1.28.2
+    pymupdf4llm: 1.28.2
+    pymupdf_layout: 1.28.2
+    docling: 2.135.0
+    torch: 2.11.0+cu128
+    torchvision: 0.26.0+cu128
+    transformers: 5.19.0
+    sentence-transformers: 6.1.0
+    qdrant-client: 1.19.1
+    litellm: 1.104.0
+    bm25s: 0.3.13
+    pydantic: 2.13.5
+    numpy: 2.5.3
+    mineru: 2.7.6
+  hardware:
+    cpu: AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD
+    cores_logical: 12
+    ram_gb: 31.6
+    gpu:
+    - name: NVIDIA GeForce RTX 4070
+      vram_gb: 12.0
+      driver: '591.86'
+    cuda_available: true
+  python: 3.12.15
+  platform: Windows-11-10.0.26200-SP0
+  seed: 20261010
+  created_at: '2026-10-10T15:08:55.234861+00:00'

@@ -1,0 +1,65 @@
+# Free-tier limits per model. null = unknown.
+# source tags: docs = from documentation/the research plan, not measured; user_aistudio = read by the user in AI Studio -> Rate limits
+# (2026-10-08); measured = measured by us (date given); local = no quota.
+max_request_tokens: 6000   # prompt estimate + max_completion_tokens, hard cap for every request
+max_retries: 3             # retries on 429/503 before fallback
+max_wait_s: 120            # if retry-after is longer than this, go to fallback at once
+
+providers:
+  groq:
+    api_key_env: GROQ_API_KEY
+    models:
+      # Groq limits from docs: 30 RPM, 1000 RPD, 8k TPM, 200k TPD (per model). T4.6 headers (2026-10-08): limit-requests 1000,
+      # limit-tokens 8000 measured for BOTH models; counters of 120b and 20b are separate (RPD and TPM). TPD: not in headers.
+      openai/gpt-oss-120b: {rpm: 30, rpd: 1000, tpm: 8000, tpd: 200000, source: docs}   # tpm/rpd confirmed by headers 2026-10-08
+      openai/gpt-oss-20b:  {rpm: 30, rpd: 1000, tpm: 8000, tpd: 200000, source: docs}   # tpm/rpd confirmed by headers 2026-10-08; separate counters from 120b
+      qwen/qwen3.8-27b:    {rpm: 30, rpd: 1000, tpm: 8000, tpd: 200000, source: docs}
+  gemini:
+    api_key_env: GEMINI_API_KEY
+    models:
+      # Separate quota per model. Values from the user (AI Studio -> Rate limits, 2026-10-08).
+      # Our 429 bodies (2026-10-08) agree: 3.8-flash RPM 5 / RPD 20 (quotaValue), 3.5-flash-lite RPM 15 (quotaValue).
+      gemini-3.5-flash-lite: {rpm: 15, rpd: 500, tpm: 250000, tpd: null, source: user_aistudio}  # RPM=15 also measured (429 quotaValue); RPD 500 was 1500 in the old guess
+      gemini-3.1-flash-lite: {rpm: 15, rpd: 500, tpm: 250000, tpd: null, source: user_aistudio}  # id checked 2026-10-08: HTTP 200
+      gemini-3.8-flash:      {rpm: 5,  rpd: 20,  tpm: 250000, tpd: null, source: user_aistudio}  # RPM 5 and RPD 20 also measured (429 quotaValue). SMALL TASKS ONLY (<= 20/day)
+      # gemini-2.5-flash: user lists 5 RPM / 20 RPD, but the API answers 404 "no longer available to new users" (2026-10-08) -> not usable
+      # gemini-2.5-flash-lite: 404 as well; Gemini 2 Flash / Flash Lite: unavailable (user)
+      gemini-3.5-flash:      {rpm: null, rpd: null, tpm: null, tpd: null, source: unknown}
+      gemma-4-31b-it:        {rpm: null, rpd: null, tpm: null, tpd: null, source: unknown}
+  cerebras:
+    # Free trial ($5 for 30 days from 2026-10-09, card attached, NO paid credits bought). Limits from docs (not measured):
+    # 5 RPM, 30k TPM (uncached), 1M TPD. Model id has no "openai/" prefix (differs from Groq's openai/gpt-oss-120b).
+    # No fallbacks for it, in any mode. budget_usd_stop: the router raises BudgetExceeded before a call when the
+    # cumulative estimate (cache/spend_cerebras.json) exceeds it; the $5 trial is not a real charge, but is the cap.
+    api_key_env: CEREBRAS_API_KEY
+    budget_usd_stop: 4.0
+    models:
+      gpt-oss-120b: {rpm: 5, rpd: null, tpm: 30000, tpd: 1000000, usd_per_m_input: 0.35, usd_per_m_output: 0.75, source: docs}
+      # qwen-3.8-27b: id confirmed via GET /v1/models 2026-10-09. Limits = same free-tier numbers as gpt-oss-120b (ASSUMPTION; check x-ratelimit-* in the ledger).
+      # Price NOT found in docs by us -> conservative ASSUMPTION 0.60/1.20 USD per 1M. Common judge only; no fallbacks entry.
+      qwen-3.8-27b: {rpm: 5, rpd: null, tpm: 30000, tpd: 1000000, usd_per_m_input: 0.60, usd_per_m_output: 1.20, source: assumed_same_as_gpt_oss}
+  ollama:
+    # local; no key, no quota. Still <= max_request_tokens per request. Think mode is off in ollama_client.
+    models:
+      qwen3:8b: {rpm: null, rpd: null, tpm: null, tpd: null, source: local}
+
+# Role -> model. Do not mix models inside one experiment (T4.6, decision of the user).
+roles:
+  service: gemini-3.5-flash-lite            # block typing, doc_type, edges, contextualization
+  service_local: qwen3:8b                   # scenario B, only if quality is acceptable (see limits.md, T4.6)
+  generator: openai/gpt-oss-120b            # main answer generator
+  judge_for_gpt_oss: gemini-3.1-flash-lite  # judge of gpt-oss answers (other family)
+  judge_for_gemini: gpt-oss-120b            # judge of Gemini answers: Cerebras (free trial, decision 2026-10-09); before: Groq openai/gpt-oss-20b
+  candidate_generator: gemini-3.5-flash-lite  # fast track P10: second generator (3.1-flash-lite is the judge of gpt-oss answers, not mixed)
+  small_tasks: gemini-3.8-flash             # <= 20 requests/day
+
+# Tried in order when the model is exhausted or keeps failing with 429/503.
+fallbacks:
+  openai/gpt-oss-120b: [gemini-3.1-flash-lite]
+  openai/gpt-oss-20b: [gemini-3.5-flash-lite]
+  qwen/qwen3.8-27b: [gemini-3.1-flash-lite]
+  gemini-3.8-flash: [gemini-3.1-flash-lite]
+  gemini-3.5-flash-lite: [openai/gpt-oss-20b]
+  gemini-3.1-flash-lite: [openai/gpt-oss-20b]
+  gemini-3.5-flash: [gemini-3.1-flash-lite]
+  gemma-4-31b-it: [gemini-3.1-flash-lite]

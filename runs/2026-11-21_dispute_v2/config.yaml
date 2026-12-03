@@ -1,0 +1,58 @@
+experiment: dispute
+config_file: experiments\dispute.yaml
+prompt_version: app-answer-v14-dispute2
+mode: system
+meta:
+  git:
+    commit: ca029856073dfcf0119c80f1af876ad360b1f71d
+    branch: master
+    dirty: true
+    dirty_files:
+    - pp/backend/rulesapp/content/checklist.py
+    - app/backend/rulesapp/content/overview.py
+    - app/backend/rulesapp/content/quiz.py
+    - app/backend/rulesapp/content/service.py
+    - app/backend/rulesapp/conversations/api.py
+    - app/backend/rulesapp/fake_llm.py
+    - app/backend/rulesapp/qa/generation.py
+    - app/backend/rulesapp/qa/service.py
+    - app/backend/rulesapp/schemas_api.py
+    - app/backend/tests/test_ask_api.py
+    - app/backend/tests/test_content_quotes.py
+    - app/backend/tests/test_quiz.py
+    - app/backend/tests/test_quote_translation.py
+    - app/web/e2e/quiz.spec.ts
+    - app/web/src/api/openapi.json
+    - app/web/src/api/schema.d.ts
+    - app/web/src/components/AskPanel.tsx
+    - app/web/src/components/QuizPanel.tsx
+    - app/web/src/i18n/en.ts
+    - app/web/src/i18n/uk.ts
+  packages:
+    pymupdf: 1.28.2
+    pymupdf4llm: 1.28.2
+    pymupdf_layout: 1.28.2
+    docling: 2.135.0
+    torch: 2.11.0+cu128
+    torchvision: 0.26.0+cu128
+    transformers: 5.19.0
+    sentence-transformers: 6.1.0
+    qdrant-client: 1.19.1
+    litellm: 1.104.0
+    bm25s: 0.3.13
+    pydantic: 2.13.5
+    numpy: 2.5.3
+    mineru: 2.7.6
+  hardware:
+    cpu: AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD
+    cores_logical: 12
+    ram_gb: 31.6
+    gpu:
+    - name: NVIDIA GeForce RTX 4070
+      vram_gb: 12.0
+      driver: '621.24'
+    cuda_available: true
+  python: 3.12.15
+  platform: Windows-11-10.0.26300-SP0
+  seed: null
+  created_at: '2026-11-21T13:58:34.637661+00:00'

@@ -1,0 +1,44 @@
+[pymupdf_layout] 667 chunks, embedding...
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights: 100%|##########| 391/391 [00:00<00:00, 45900.33it/s]
+  embedded 128/667
+  embedded 256/667
+  embedded 384/667
+  embedded 512/667
+  embedded 640/667
+  embedded 667/667
+[layout_residual] 670 chunks, embedding...
+  embedded 128/499
+  embedded 256/499
+  embedded 384/499
+  embedded 499/499
+[mineru] 633 chunks, embedding...
+  embedded 128/633
+  embedded 256/633
+  embedded 384/633
+  embedded 512/633
+  embedded 633/633
+[textlayer] 716 chunks, embedding...
+  embedded 128/715
+  embedded 256/715
+  embedded 384/715
+  embedded 512/715
+  embedded 640/715
+  embedded 715/715
+[pymupdf_layout2] 703 chunks, embedding...
+  embedded 128/702
+  embedded 256/702
+  embedded 384/702
+  embedded 512/702
+  embedded 640/702
+  embedded 702/702
+[layout_residual2] 704 chunks, embedding...
+  embedded 128/129
+  embedded 129/129
+[mineru_fallback] 701 chunks, embedding...
+  embedded 128/534
+  embedded 256/534
+  embedded 384/534
+  embedded 512/534
+  embedded 534/534
+done 100s

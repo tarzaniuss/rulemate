@@ -1,0 +1,4 @@
+document_id,kind,dry_run,chunks,edges_parent,edges_explicit_ref,edges_term_def,edges_exception_of,edges_expansion_modifies,edges_total,refs_found,refs_unresolved,unresolved_share,exception_requests,exception_prompt_tokens_est,exception_rejected_or_null
+carcassonne,standalone,True,16,6,0,0,0,0,6,0,0,,2,2018,0
+wingspan,standalone,True,25,13,1,0,0,0,14,3,2,0.6667,1,1013,0
+catan,standalone,True,59,34,4,0,0,0,38,5,0,0.0,17,18568,0

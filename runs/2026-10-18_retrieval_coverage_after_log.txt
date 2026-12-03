@@ -1,0 +1,42 @@
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights: 100%|##########| 391/391 [00:00<00:00, 26913.04it/s]
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/393 [00:00<?, ?it/s]Loading weights:  12%|#1        | 46/393 [00:00<00:00, 436.68it/s]Loading weights:  23%|##2       | 90/393 [00:00<00:00, 309.32it/s]Loading weights:  31%|###1      | 123/393 [00:00<00:00, 291.03it/s]Loading weights:  39%|###9      | 154/393 [00:00<00:00, 268.61it/s]Loading weights:  46%|####6     | 182/393 [00:00<00:00, 257.08it/s]Loading weights:  53%|#####2    | 208/393 [00:00<00:00, 235.79it/s]Loading weights:  59%|#####9    | 233/393 [00:00<00:00, 235.19it/s]Loading weights:  66%|######5   | 259/393 [00:00<00:00, 241.80it/s]Loading weights:  74%|#######4  | 291/393 [00:01<00:00, 254.43it/s]Loading weights:  82%|########2 | 323/393 [00:01<00:00, 261.16it/s]Loading weights:  91%|######### | 357/393 [00:01<00:00, 273.17it/s]Loading weights:  99%|#########8| 389/393 [00:01<00:00, 276.25it/s]Loading weights: 100%|##########| 393/393 [00:01<00:00, 269.97it/s]
+warning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+qd_catan_01 plain 0/0
+qd_catan_02 seq 2/4
+qd_catan_03 term 2/2
+qd_catan_04 plain 3/3
+qd_catan_05 plain 3/3
+qd_catan_06 plain 2/2
+qd_dominion_01 plain 4/4
+qd_dominion_02 seq 4/4
+qd_dominion_03 plain 3/3
+qd_dominion_04 plain 2/2
+qd_dominion_05 plain 3/3
+qd_dominion_06 plain 4/4
+qd_pandemic_01 general 0/0
+qd_pandemic_02 seq 4/4
+qd_pandemic_03 plain 4/4
+qd_pandemic_04 plain 3/3
+qd_pandemic_05 plain 3/3
+qd_pandemic_06 plain 3/3
+qd_carcassonne_01 plain 3/3
+qd_carcassonne_02 seq 4/4
+qd_carcassonne_03 plain 0/0
+qd_carcassonne_04 plain 2/2
+qd_carcassonne_05 plain 2/2
+qd_carcassonne_06 plain 3/3
+qd_wingspan_01 plain 3/3
+qd_wingspan_02 seq 4/4
+qd_wingspan_03 plain 3/3
+qd_wingspan_04 plain 2/2
+qd_wingspan_05 plain 3/3
+qd_wingspan_06 plain 2/3
+qd_arknova_01 general 4/4
+qd_arknova_02 seq 2/4
+qd_arknova_03 plain 3/3
+qd_arknova_04 plain 3/3
+qd_arknova_05 plain 3/3
+qd_arknova_06 plain 0/0
+36 rows -> .\runs\2026-10-18_retrieval_coverage
+done

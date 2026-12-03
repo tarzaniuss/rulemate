@@ -1,0 +1,65 @@
+experiment: experiments/quiz_levels.yaml
+prompt_version: app-quiz-v7
+games:
+- wingspan
+- pandemic
+- ark-nova
+levels:
+- basic
+- standard
+- expert
+lang: uk
+meta:
+  git:
+    commit: ca029856073dfcf0119c80f1af876ad360b1f71d
+    branch: master
+    dirty: true
+    dirty_files:
+    - pp/backend/rulesapp/content/quiz.py
+    - app/backend/rulesapp/content/service.py
+    - app/backend/rulesapp/schemas_api.py
+    - app/backend/tests/test_content_quotes.py
+    - reports/RUNS.md
+    - reports/system/glossary_v4.md
+    - reports/system/s1_prepare_timing.md
+    - reports/system/s2_regression.md
+    - reports/ui/answer-card-1280.png
+    - reports/ui/answer-card-390.png
+    - reports/ui/answer-card-dark-390.png
+    - reports/ui/cite-markers-1280.png
+    - reports/ui/cite-markers-390.png
+    - reports/ui/quotes-active-1280.png
+    - reports/ui/quotes-collapsed-1280.png
+    - reports/ui/redesign-start-1280.png
+    - reports/ui/thinking-1280.png
+    - runs/2026-10-10_s2_regression/config.yaml
+    - runs/2026-10-10_s2_regression/results.jsonl
+    - runs/2026-10-10_s2_regression/summary.md
+  packages:
+    pymupdf: 1.28.2
+    pymupdf4llm: 1.28.2
+    pymupdf_layout: 1.28.2
+    docling: 2.135.0
+    torch: 2.11.0+cu128
+    torchvision: 0.26.0+cu128
+    transformers: 5.19.0
+    sentence-transformers: 6.1.0
+    qdrant-client: 1.19.1
+    litellm: 1.104.0
+    bm25s: 0.3.13
+    pydantic: 2.13.5
+    numpy: 2.5.3
+    mineru: 2.7.6
+  hardware:
+    cpu: AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD
+    cores_logical: 12
+    ram_gb: 31.6
+    gpu:
+    - name: NVIDIA GeForce RTX 4070
+      vram_gb: 12.0
+      driver: '621.24'
+    cuda_available: true
+  python: 3.12.15
+  platform: Windows-11-10.0.26200-SP0
+  seed: null
+  created_at: '2026-11-19T18:04:11.645523+00:00'

@@ -1,0 +1,5 @@
+operation,max_completion_tokens,n,prompt_max,completion_max,reasoning_max,truncated_frac
+block_typing,600,3,614,600,598,1.0
+block_typing,1200,3,614,856,768,0.0
+rag_answer,800,3,1976,800,791,0.67
+rag_answer,1600,3,1976,1186,718,0.0

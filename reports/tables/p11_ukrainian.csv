@@ -1,0 +1,19 @@
+kind,name,n,metric,mean_or_diff,ci_lo,ci_hi
+variant,EN,10,recall5,1.0000,1.0000,1.0000
+variant,EN,10,allrec_ctx,0.7000,0.4000,1.0000
+variant,EN,10,mrr,0.7700,0.5900,0.9500
+variant,UA-direct,10,recall5,1.0000,1.0000,1.0000
+variant,UA-direct,10,allrec_ctx,0.8000,0.5000,1.0000
+variant,UA-direct,10,mrr,0.8200,0.6398,1.0000
+variant,UA-translated,10,recall5,1.0000,1.0000,1.0000
+variant,UA-translated,10,allrec_ctx,0.8000,0.5000,1.0000
+variant,UA-translated,10,mrr,0.8250,0.6500,1.0000
+paired_diff,UA-direct - EN,10,recall5,0.0000,0.0000,0.0000
+paired_diff,UA-direct - EN,10,allrec_ctx,0.1000,0.0000,0.3000
+paired_diff,UA-direct - EN,10,mrr,0.0500,0.0000,0.1500
+paired_diff,UA-translated - EN,10,recall5,0.0000,0.0000,0.0000
+paired_diff,UA-translated - EN,10,allrec_ctx,0.1000,0.0000,0.3000
+paired_diff,UA-translated - EN,10,mrr,0.0550,0.0000,0.1600
+paired_diff,UA-translated - UA-direct,10,recall5,0.0000,0.0000,0.0000
+paired_diff,UA-translated - UA-direct,10,allrec_ctx,0.0000,0.0000,0.0000
+paired_diff,UA-translated - UA-direct,10,mrr,0.0050,0.0000,0.0150

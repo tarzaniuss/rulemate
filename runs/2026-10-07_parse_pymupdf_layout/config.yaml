@@ -1,0 +1,67 @@
+args:
+  ids: null
+  limit_pages: null
+  out: runs/2026-10-07_parse_pymupdf_layout/
+  parser: pymupdf_layout
+  registry: data/registry.jsonl
+date: '2026-10-07'
+parser: pymupdf_layout
+pymupdf: 1.28.2
+pymupdf4llm: 1.28.2
+retries:
+- date: '2026-10-07'
+  docs:
+  - a-game-of-thrones-the-board-game
+  - camel-up-cards
+  - carcassonne-south-seas
+  - cardcassonne
+  - catan
+  - catan-seafarers
+  - coraquest-questbook
+  - meadow-card-index
+  - pandemic-iberia
+  - pandemic-the-cure--experimental-meds
+  - pans-island
+  - spacecorp
+  - star-wars-x-wing-v2
+  - tokyo-train
+  - wingspan-appendix
+  - wingspan-automa
+  - wingspan-european-expansion
+  reason: 'T2.2b fix: None textlines, empty textlines'
+meta:
+  backfilled: true
+  run_started_at: '2026-10-07T18:07:54.206188+00:00'
+  git:
+    commit: ae023a9421a737bec98af99ea242eef49d2e9b3a
+    branch: null
+    dirty: null
+    dirty_files: null
+  packages:
+    pymupdf: 1.28.2
+    pymupdf4llm: 1.28.2
+    pymupdf_layout: 1.28.2
+    docling: 2.135.0
+    torch: 2.11.0+cu128
+    torchvision: 0.26.0+cu128
+    transformers: 5.19.0
+    sentence-transformers: 6.1.0
+    qdrant-client: 1.19.1
+    litellm: 1.104.0
+    bm25s: 0.3.13
+    pydantic: 2.13.5
+    numpy: 2.5.3
+    mineru: 2.7.6
+  packages_as_of_backfill: true
+  hardware:
+    cpu: AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD
+    cores_logical: 12
+    ram_gb: 31.6
+    gpu:
+    - name: NVIDIA GeForce RTX 4070
+      vram_gb: 12.0
+      driver: '591.86'
+    cuda_available: true
+  python: 3.12.15
+  seed: null
+  created_at: '2026-10-07T21:24:48.615852+00:00'

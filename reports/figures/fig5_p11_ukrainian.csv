@@ -1,0 +1,10 @@
+name,n,metric,mean_or_diff,ci_lo,ci_hi
+EN,10,recall5,1.0,1.0,1.0
+EN,10,allrec_ctx,0.7,0.4,1.0
+EN,10,mrr,0.77,0.59,0.95
+UA-direct,10,recall5,1.0,1.0,1.0
+UA-direct,10,allrec_ctx,0.8,0.5,1.0
+UA-direct,10,mrr,0.82,0.6398,1.0
+UA-translated,10,recall5,1.0,1.0,1.0
+UA-translated,10,allrec_ctx,0.8,0.5,1.0
+UA-translated,10,mrr,0.825,0.65,1.0

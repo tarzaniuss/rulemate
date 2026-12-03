@@ -1,0 +1,27 @@
+experiment: followups
+date: 2026-11-21
+question: >
+  After an answer the assistant shows 3 follow-up questions (chips) built from the question, the answer and the
+  cited rule passages. Are they relevant to the conversation, new (not already answered), answerable from the rules
+  and written in clean Ukrainian?
+system:
+  module: app/backend/rulesapp/qa/followups.py
+  role: service (system router, mode=system), one call per answer, JSON {"questions": [...]}, temperature 0
+  context: game title, question, answer (clipped), texts of the cited chunks (clipped, <= 6 chunks)
+sample:
+  games: [carcassonne, wingspan, ark-nova]
+  answers: >
+    the 12 newest non-refusal assistant messages (4 per game; id order), taken from the dev database before the run;
+    no hand picking
+measures:
+  - valid: the call returns 3 questions that pass validation (counted per answer)
+  - answerable: ONE suggestion per answer (the first) is asked through the real ask pipeline in a new conversation; a
+    non-refusal answer counts as answerable
+  - blind review by the evaluator (other family than the generator), per suggestion, without seeing which
+    were asked: relevant (follows from this exchange), new (not already answered in the shown answer), language
+    (clean Ukrainian, no foreign words except game names)
+adoption:
+  - valid >= 11/12
+  - answerable >= 10/12
+  - relevant >= 30/36, new >= 30/36, language >= 33/36
+  - if a measure fails: one prompt iteration recorded as amendment_1 here before rerunning

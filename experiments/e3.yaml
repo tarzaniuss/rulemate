@@ -1,0 +1,30 @@
+# E3: structural vs structural_v2 in the full pilot pipeline. FIXED BEFORE THE RUN (written 2026-10-10, no E3 results seen).
+# Pipeline stack (embedding, hybrid, reranker, strategy, candidates, blocks_dir) = experiments/p8_selected.yaml; only `chunking` varies.
+pipeline:
+  selected: experiments/p8_selected.yaml     # bge-m3 + hybrid + bge-reranker-v2-m3, strategy rerank, ctx none
+  candidates: [structural, structural_v2]
+  strategy: rerank                           # ranked by reranker, whole chunks taken while they fit the token budget
+  scope: A                                   # Question.scope (main scope); scope B not used for the rule
+question_sets:                               # evaluated separately and pooled
+  dev: [annotations/questions/bgg.jsonl, annotations/questions/agent.jsonl]
+  control: [annotations/questions/control.jsonl]
+  control2: [annotations/questions/control2.jsonl]
+  # dev_uk/dev_pl (translations of dev) are NOT used: they would duplicate dev questions.
+equal_budget:                                # equal context budget for both chunkings, whole chunks (est_tokens = words/0.75)
+  token_budgets: [2500, 1500]
+metric: allrec                               # all-evidence recall in the context (all evidence items hit by the selected chunks)
+groups: [en, uk, simple, complex]            # en/uk = Question.language; simple = qtype fact; complex = rule_exception, cross_ref, expansion
+rule:
+  decision_set: pooled                       # dev + control + control2 together (per-set tables are reported but do not decide)
+  # structural_v2 is chosen iff, for BOTH budgets and in EACH of the groups en, uk, simple, complex AND in `all`:
+  #   mean(v2 - structural) >= 0   (point estimate; "not worse"), and
+  #   strictly > 0 in at least one cell (otherwise it is a tie everywhere and the simpler structural is kept).
+  # Otherwise `structural`. Bootstrap CIs (paired, 2000 resamples, seed 0) are reported, not used by the rule.
+  # Questions of other qtypes (unanswerable has no evidence, skipped) are in `all` only.
+  tie_goes_to: structural
+cost_report:                                 # separate report, not part of the rule
+  - number of chunks per method (all indexed documents)
+  - tokens per chunk (mean/median/p95, est_tokens), share of chunks < 40 tokens, total tokens
+  - chunking time of chunk_document, seconds per method (fresh run, no cache)
+  - embedding cost proxy = number of chunks to embed
+bootstrap: {n: 2000, seed: 0}

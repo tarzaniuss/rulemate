@@ -1,0 +1,22 @@
+# Limits for scripts/system_quiz_robustness.py (experiment mode, offline quiz build with the product code).
+# The two Gemini models of the content chain (limits_system.yaml: content = 3.1-flash-lite, fallback 3.5-flash-lite) with the
+# product's 16000-token Gemini request cap (DECISIONS 34); no Groq / local fallbacks. The hard cap of real calls (20) is enforced
+# in the script. 503 on one model -> the other is tried at once (exp_max_attempts 1); the script backs off when both are busy.
+max_request_tokens: 16000
+max_retries: 0
+max_wait_s: 60
+exp_max_attempts: 1
+
+providers:
+  gemini:
+    api_key_env: GEMINI_API_KEY
+    models:
+      gemini-3.5-flash-lite: {rpm: 15, rpd: 500, tpm: 250000, tpd: null, source: user_aistudio, max_request_tokens: 16000}
+      gemini-3.1-flash-lite: {rpm: 15, rpd: 500, tpm: 250000, tpd: null, source: user_aistudio, max_request_tokens: 16000}
+
+roles:
+  content: gemini-3.1-flash-lite
+
+fallbacks:
+  gemini-3.1-flash-lite: [gemini-3.5-flash-lite]
+  gemini-3.5-flash-lite: [gemini-3.1-flash-lite]

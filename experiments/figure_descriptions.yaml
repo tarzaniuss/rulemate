@@ -1,0 +1,54 @@
+# Figure descriptions (index-time, once per game). Fixed BEFORE any run. Games: ark-nova, pandemic only.
+# Problem: rules shown in pictures (action cards with side I / side II, setup diagrams) reach the index only as
+# icon-less label text glued to an unrelated chunk. Idea: describe each rule-bearing figure once with a vision model and
+# add the description as an extra chunk (method tag ":figdesc:"), labelled as a description (never a verbatim quote).
+detection:                      # general rules, no per-game logic
+  sources: [layout_picture_boxes, raster_images, vector_drawing_clusters, label_text_clusters]
+  layout_picture_boxes: pymupdf_layout parser raw boxes with boxclass == picture
+  raster_images: page.get_image_info() bboxes, images covering >= 60% of the page ignored (backgrounds)
+  vector_drawing_clusters: page.get_drawings() item bboxes merged within 6 pt; kept if >= 12 items and area >= 6000 pt^2
+  label_text_clusters: layout text boxes that satisfy parsing.pymupdf_layout.is_label_cluster
+  merge: overlapping boxes (after padding 6 pt) are merged repeatedly; boxes closer than 10 pt are merged too
+  min_size: width >= 24 pt and height >= 24 pt and area >= 900 pt^2 (smaller = inline icons)
+  decorative_skip: a region is skipped if it has no text and no digit inside or within 40 pt around it
+  crop: region padded 14 pt (small regions < 150 pt wide/high: 40 pt), clipped to the page, rendered at 170 dpi, longest side <= 1100 px
+  context: nearest title above (text of the closest title block) + text lines inside/within 40 pt of the region (<= 300 words)
+prompt: scripts/figdesc_run.py PROMPT (English; JSON {relevant, description, uncertain}); describe the rule or procedure
+  the figure shows; name sides / states / variants explicitly (e.g. side I vs side II); icons explained only if the label or
+  nearby text makes them clear; "unclear" instead of guessing; no invention.
+model: role content (gemini-3.1-flash-lite) through the router, mode=system, no fallback to text-only models; one request
+  per region; image about 300-1100 tokens + context text, max_completion_tokens 700 (limit of the model 16 000).
+checks:
+  number_check: every number (digits, spelled numbers one..twelve, roman I/II/III) in the description must occur in the
+    page text layer (or the context); a number that does not is flagged "unverified_number" (a visible count the model
+    could see in the picture but the text layer does not carry); descriptions with relevant=false are dropped.
+  language: description must be English (the rules are English), length 10..120 words.
+chunk:
+  id: <document>:figdesc:<n>; pages = [page]; section_path = nearest title; text starts with
+    "[Description of the figure on page N - not a verbatim quote of the rulebook]". Embedded with bge-m3 and reranked
+    exactly like other chunks.
+ab:
+  games: [ark-nova, pandemic]
+  questions: ~10 (relevant ones from quality_demo / hrag_questions + 3-4 new figure-dependent, gold from the rulebook)
+  A: current pipeline (rulesapp.qa.service.ask, hrag off) on a scratch in-memory DB + in-memory Qdrant built from the PDFs
+  B: the same + figdesc chunks in the candidate pool. Same embedder, reranker, generator (product chat model).
+  note: the live app DB / Qdrant are never read or written.
+metrics:
+  - regions and descriptions per game; share relevant; share passing the number check
+  - per pair: did B's context contain a figdesc chunk; did the answer cite/use it
+  - blind pairs annotations/figdesc_pairs.md (+ key annotations/figdesc_key.json)
+adoption (evaluator's blind judgement):
+  - B preferred on > 60% of non-tied pairs
+  - no new wrong statements in B
+  - descriptions pass the number check in >= 90% of cases
+prompt_note: v1b tightened rule 5 (relevant only if rule information; component showcases = false) after a 3-region smoke test, before the full run.
+prompt_note: v1b tightened rule 5 (relevant only if rule information; component showcases = false) after a 3-region smoke test, before the full run.
+amendment_2 (2026-11-17, after the blind judgement of A vs B: B won 4, A won 4, 5 ties; not adopted as is; B flooded the context with 13-26 figdesc chunks):
+  variant: B2, rerun on the same 13 questions, A answers reused.
+  context_cap: at most 3 figdesc chunks in the candidate pool of an answer; a figdesc chunk is eligible only if its rerank score >=
+    the lowest score of the text chunks that the normal selection keeps; the best 3 eligible go into the pool and compete for the same
+    budget by rank (they never add on top of it).
+  description_filter: drop descriptions with unverified numbers (the roman side numerals RI..RV are excepted) and descriptions whose
+    text hedges (words unclear, uncertain, unknown, appears, likely, possibly, seems, "not clear"); the uncertain list about icons alone does not drop.
+  outputs: annotations/figdesc_pairs2.md, figdesc_key2.json (A vs B2), runs/2026-11-17_figdesc_ab (arm B2 rows).
+  filter_note: checked before the run: the four numbers? flags are all roman numerals (kept), so only hedged descriptions (3) are dropped; 57 kept descriptions have a non-empty uncertain list about icons (kept).

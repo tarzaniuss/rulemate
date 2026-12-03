@@ -1,0 +1,13 @@
+{
+ "1": "correct but padded with the whole setup list",
+ "3": "repeats itself, English quote inside the text",
+ "9": "typo 'спіржі'",
+ "10": "hand-limit sentence carries the matching-rule quote (marker misplaced)",
+ "12": "Researcher quote on the deciding sentence (wrong quote), the right one also attached",
+ "17": "X1 unscored: says the rules do not mention trading, no citation",
+ "16": "X1 unscored: 'rules do not provide' + weak citations",
+ "18": "English quote inside the text",
+ "22": "'Діма правильний' awkward",
+ "24": "says both partly right: wrong, Direct Flight rule is unambiguous",
+ "25": "answer is an English quote, not Ukrainian"
+}

@@ -1,0 +1,21 @@
+document_id,truth_kind,step1_kind,final_kind,kind_ok_step1,kind_ok_final,evidence_ok,truth_base,base_game,pred_base,base_ok,prompt_tokens,completion_tokens,reasoning_tokens,calls,latency_s
+catan-seafarers,expansion,expansion,expansion,True,True,True,catan,The Settlers of Catan,catan,True,1944,224,121,2,6.452
+catan-5-6-player-extension,expansion,expansion,expansion,True,True,True,catan,Catan,catan,True,1931,182,103,2,1.188
+catan-starfarers,standalone,standalone,standalone,True,True,True,,,,True,2957,220,149,2,0.578
+ticket-to-ride-nordic-countries,standalone,standalone,standalone,True,True,True,,,,True,2477,243,136,2,0.609
+ticket-to-ride-germany,standalone,standalone,standalone,True,True,False,,,,True,2762,275,206,2,1.079
+dominion-seaside,expansion,expansion,expansion,True,True,True,dominion,Dominion,dominion,True,2989,158,47,2,0.517
+dominion-alchemy,expansion,expansion,expansion,True,True,True,dominion,Dominion,dominion,True,2488,249,145,2,0.891
+dominion-intrigue,standalone_compatible,standalone_compatible,standalone_compatible,True,True,True,dominion,Dominion,dominion,True,3569,229,134,2,0.766
+7-wonders-leaders,expansion,expansion,expansion,True,True,True,7-wonders,7 Wonders,7-wonders,True,1192,147,61,2,1.094
+7-wonders-duel,standalone,standalone,standalone,True,True,True,,,,True,1094,180,92,2,0.86
+7-wonders-duel-pantheon,expansion,expansion,expansion,True,True,True,7-wonders-duel,7 Wonders Duel,7-wonders-duel,True,987,172,102,2,0.953
+7-wonders-babel-mimrod-goodie,appendix,expansion,expansion,False,False,True,7-wonders-babel,7 Wonders,7-wonders,False,791,193,100,2,1.188
+pandemic-on-the-brink,expansion,expansion,expansion,True,True,True,pandemic,Pandemic,pandemic,True,4148,147,71,2,0.657
+pandemic-iberia,standalone,standalone,standalone,True,True,True,,,,True,3412,141,59,2,1.078
+pandemic-the-cure--experimental-meds,expansion,expansion,expansion,True,True,True,pandemic-the-cure,Pandemic: The Cure,pandemic-the-cure,True,3053,171,77,2,1.0
+carcassonne-over-hill-and-dale,standalone,expansion,expansion,False,False,True,,Carcassonne,carcassonne,False,2103,228,138,2,0.719
+carcassonne-south-seas,standalone,expansion,expansion,False,False,True,,Carcassonne,carcassonne,False,2067,204,121,2,0.734
+wingspan-european-expansion,expansion,expansion,expansion,True,True,True,wingspan,Wingspan,wingspan,True,2725,223,135,2,0.874
+wingspan-automa,appendix,expansion,expansion,False,False,True,wingspan,Wingspan,wingspan,True,2579,321,239,2,0.937
+wingspan-appendix,appendix,appendix,appendix,True,True,True,wingspan,Wingspan,wingspan,True,2116,143,84,2,0.906

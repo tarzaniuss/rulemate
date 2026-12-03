@@ -1,0 +1,53 @@
+run_id: 2026-10-09_p10_gptoss120b
+stage: P10
+generator: openai/gpt-oss-120b
+judge: gemini-3.1-flash-lite
+reasoning_effort: medium
+max_completion_tokens: 1600
+judge_max_completion_tokens: 900
+judge_reasoning_effort: null
+prompt_version: p10-answer-v1
+contexts_file: runs\2026-10-09_p9\contexts_A0.jsonl
+contexts_sha256: 28e4f243867eededa7b9751989010657b76e5d76b3acadc677c6fd7194fdb9a8
+n_questions: 76
+router_mode: experiment
+dry_run: false
+config_hash: feed64ac23f4
+meta:
+  git:
+    commit: 840a404b0e0f5d3e24e12f868b9d0aae0802c77b
+    branch: master
+    dirty: true
+    dirty_files:
+    - reports/tables/p9_by_qtype.csv
+    - reports/tables/p9_graph_vs_nograph.csv
+    - runs/2026-10-09_p9/
+    - runs/p9_log.txt
+  packages:
+    pymupdf: 1.28.2
+    pymupdf4llm: 1.28.2
+    pymupdf_layout: 1.28.2
+    docling: 2.135.0
+    torch: 2.11.0+cu128
+    torchvision: 0.26.0+cu128
+    transformers: 5.19.0
+    sentence-transformers: 6.1.0
+    qdrant-client: 1.19.1
+    litellm: 1.104.0
+    bm25s: 0.3.13
+    pydantic: 2.13.5
+    numpy: 2.5.3
+    mineru: 2.7.6
+  hardware:
+    cpu: AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD
+    cores_logical: 12
+    ram_gb: 31.6
+    gpu:
+    - name: NVIDIA GeForce RTX 4070
+      vram_gb: 12.0
+      driver: '591.86'
+    cuda_available: true
+  python: 3.12.15
+  platform: Windows-11-10.0.26200-SP0
+  seed: null
+  created_at: '2026-10-08T20:54:14.369380+00:00'

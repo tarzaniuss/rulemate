@@ -1,0 +1,20 @@
+# Trial limits for scripts/gemini_probe.py (experiment mode only; NOT for limits_system.yaml).
+# Candidates have tiny free quotas (user: ~5 rpm, ~20 rpd), so limits are deliberately conservative.
+# exp_max_attempts: 2 -> at most 2 HTTP attempts per prompt (first runs used 2; remaining runs 1 per model max).
+max_request_tokens: 6000
+max_retries: 1
+max_wait_s: 120
+exp_max_attempts: 1
+
+providers:
+  gemini:
+    api_key_env: GEMINI_API_KEY
+    models:
+      gemini-3.6-flash: {rpm: 4, rpd: 4, tpm: 250000, tpd: null, source: trial_unverified}
+      gemini-3.7-flash: {rpm: 4, rpd: 4, tpm: 250000, tpd: null, source: trial_unverified}
+      gemini-3.8-flash: {rpm: 4, rpd: 4, tpm: 250000, tpd: null, source: user_aistudio}
+      gemini-3.5-flash-lite: {rpm: 10, rpd: 500, tpm: 250000, tpd: null, source: user_aistudio}
+      gemini-3.1-flash-lite: {rpm: 10, rpd: 500, tpm: 250000, tpd: null, source: user_aistudio}
+
+roles: {}
+fallbacks: {}

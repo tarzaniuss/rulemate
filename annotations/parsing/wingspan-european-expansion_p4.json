@@ -1,0 +1,777 @@
+{
+ "document_id": "wingspan-european-expansion",
+ "page": 4,
+ "pdf_sha256": "a2fa371a37c4f124a07fa2ffd7a5c3d371fc0cc44ba7ee77a66918bb34b7a86d",
+ "source_parser": "textlayer",
+ "annotator": "llm (annotator)",
+ "checked_by": "checker",
+ "created_at": "2026-10-07",
+ "notes": "EXPANSION page. A 3-column table (bird names | power text | clarification notes) with row separators; no body prose. All table cells = region table. Reading order is row-major: bird-name cell(s), power cell fragments, clarification cell. Hawfinch (row 2 name) lies inside block 7 and Hawfinch/Bullfinch/Bee-eater share power cells; clarification note 7 spans rows 2-3 (no horizontal rule in the 3rd column), 16 spans text from the power cell and the clarification of row 4. Footer 36 (page number) and 37 (print-file slug) are header_footer. The page is a half-width print layout (narrow trim).",
+ "blocks": [
+  {
+   "block_id": "wingspan-european-expansion:textlayer:p4:b0",
+   "bbox": [
+    52.9,
+    77.4,
+    134.3,
+    120.6
+   ],
+   "text_preview": "Bird Powers\nFood-Related",
+   "region": "title",
+   "header_level": 1,
+   "order": 0,
+   "section": "Bird Powers",
+   "merge_with": null,
+   "split_note": "Contains two heading lines: \"Bird Powers\" (level 1) and \"Food-Related\" (level 2 subtitle) in one block.",
+   "heading_text": [
+    "Bird Powers",
+    "Food-Related"
+   ],
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "wingspan-european-expansion:textlayer:p4:b1",
+   "bbox": [
+    141.8,
+    131.2,
+    221.5,
+    158.1
+   ],
+   "text_preview": "WHEN ACTIVATED:\nRemove any 1",
+   "region": "table",
+   "header_level": null,
+   "order": 2,
+   "section": "Bird Powers",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "wingspan-european-expansion:textlayer:p4:b2",
+   "bbox": [
+    57.1,
+    152.2,
+    126.3,
+    164.2
+   ],
+   "text_preview": "Parrot Crossbill",
+   "region": "table",
+   "header_level": null,
+   "order": 1,
+   "section": "Bird Powers",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "wingspan-european-expansion:textlayer:p4:b3",
+   "bbox": [
+    141.8,
+    147.1,
+    246.2,
+    186.1
+   ],
+   "text_preview": "from\nthe birdfeeder, then gain\n1\nfrom the supply.",
+   "region": "table",
+   "header_level": null,
+   "order": 3,
+   "section": "Bird Powers",
+   "merge_with": "wingspan-european-expansion:textlayer:p4:b1",
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "wingspan-european-expansion:textlayer:p4:b4",
+   "bbox": [
+    260.8,
+    134.2,
+    353.6,
+    187.3
+   ],
+   "text_preview": "You gain a\nno\nmatter what food die\nyou removed from the\nbird",
+   "region": "table",
+   "header_level": null,
+   "order": 4,
+   "section": "Bird Powers",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "wingspan-european-expansion:textlayer:p4:b5",
+   "bbox": [
+    57.1,
+    204.8,
+    124.8,
+    232.8
+   ],
+   "text_preview": "European Honey\nBuzzard",
+   "region": "table",
+   "header_level": null,
+   "order": 5,
+   "section": "Bird Powers",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "wingspan-european-expansion:textlayer:p4:b6",
+   "bbox": [
+    141.8,
+    191.8,
+    245.2,
+    246.8
+   ],
+   "text_preview": "ROUND END: Reset the\nbirdfeeder. If you do,\ngain all\nin the\n",
+   "region": "table",
+   "header_level": null,
+   "order": 6,
+   "section": "Bird Powers",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "wingspan-european-expansion:textlayer:p4:b7",
+   "bbox": [
+    57.1,
+    227.3,
+    366.2,
+    280.4
+   ],
+   "text_preview": "If the specified food type\nis not in the birdfeeder\nafter th",
+   "region": "table",
+   "header_level": null,
+   "order": 7,
+   "section": "Bird Powers",
+   "merge_with": null,
+   "split_note": "Contains the clarification note of rows 2-3 AND the bird name \"Hawfinch\" (a name-cell of the next row).",
+   "heading_text": null,
+   "ambiguous": true,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "wingspan-european-expansion:textlayer:p4:b8",
+   "bbox": [
+    57.1,
+    276.8,
+    95.9,
+    288.8
+   ],
+   "text_preview": "Bullfinch",
+   "region": "table",
+   "header_level": null,
+   "order": 8,
+   "section": "Bird Powers",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "wingspan-european-expansion:textlayer:p4:b9",
+   "bbox": [
+    141.8,
+    255.8,
+    245.5,
+    296.8
+   ],
+   "text_preview": "WHEN ACTIVATED: Reset\nthe birdfeeder. If you\ndo, gain 1",
+   "region": "table",
+   "header_level": null,
+   "order": 10,
+   "section": "Bird Powers",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "wingspan-european-expansion:textlayer:p4:b10",
+   "bbox": [
+    57.1,
+    298.5,
+    130.4,
+    310.5
+   ],
+   "text_preview": "European Bee-eater",
+   "region": "table",
+   "header_level": null,
+   "order": 9,
+   "section": "Bird Powers",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "wingspan-european-expansion:textlayer:p4:b11",
+   "bbox": [
+    141.8,
+    285.7,
+    239.4,
+    310.8
+   ],
+   "text_preview": "from the\nbirdfeeder.",
+   "region": "table",
+   "header_level": null,
+   "order": 11,
+   "section": "Bird Powers",
+   "merge_with": "wingspan-european-expansion:textlayer:p4:b9",
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "wingspan-european-expansion:textlayer:p4:b12",
+   "bbox": [
+    141.8,
+    318.7,
+    221.5,
+    345.7
+   ],
+   "text_preview": "WHEN ACTIVATED:\nSteal 1",
+   "region": "table",
+   "header_level": null,
+   "order": 13,
+   "section": "Bird Powers",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "wingspan-european-expansion:textlayer:p4:b13",
+   "bbox": [
+    57.1,
+    345.7,
+    116.0,
+    373.7
+   ],
+   "text_preview": "Black-headed\nGull",
+   "region": "table",
+   "header_level": null,
+   "order": 12,
+   "section": "Bird Powers",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "wingspan-european-expansion:textlayer:p4:b14",
+   "bbox": [
+    141.8,
+    334.6,
+    244.3,
+    387.7
+   ],
+   "text_preview": "from another\nplayer’s supply and add\nit to your own supply.\n",
+   "region": "table",
+   "header_level": null,
+   "order": 14,
+   "section": "Bird Powers",
+   "merge_with": "wingspan-european-expansion:textlayer:p4:b12",
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "wingspan-european-expansion:textlayer:p4:b15",
+   "bbox": [
+    57.1,
+    405.5,
+    99.8,
+    433.5
+   ],
+   "text_preview": "Common\nKingfisher",
+   "region": "table",
+   "header_level": null,
+   "order": 16,
+   "section": "Bird Powers",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "wingspan-european-expansion:textlayer:p4:b16",
+   "bbox": [
+    141.8,
+    376.6,
+    368.8,
+    436.7
+   ],
+   "text_preview": "from the\nbirdfeeder.\nThe food that the other\nplayer gains do",
+   "region": "table",
+   "header_level": null,
+   "order": 15,
+   "section": "Bird Powers",
+   "merge_with": "wingspan-european-expansion:textlayer:p4:b14",
+   "split_note": "Mixes the tail of the power cell of row 4 (\"from the birdfeeder.\") with the clarification note \"The food that the other player gains ...\".",
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "wingspan-european-expansion:textlayer:p4:b17",
+   "bbox": [
+    141.8,
+    411.0,
+    221.5,
+    438.0
+   ],
+   "text_preview": "WHEN ACTIVATED:\nSteal 1",
+   "region": "table",
+   "header_level": null,
+   "order": 20,
+   "section": "Bird Powers",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "wingspan-european-expansion:textlayer:p4:b18",
+   "bbox": [
+    57.1,
+    443.1,
+    111.0,
+    455.1
+   ],
+   "text_preview": "Eurasian Jay",
+   "region": "table",
+   "header_level": null,
+   "order": 17,
+   "section": "Bird Powers",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "wingspan-european-expansion:textlayer:p4:b19",
+   "bbox": [
+    57.1,
+    464.8,
+    132.6,
+    476.8
+   ],
+   "text_preview": "Red-backed Shrike",
+   "region": "table",
+   "header_level": null,
+   "order": 18,
+   "section": "Bird Powers",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "wingspan-european-expansion:textlayer:p4:b20",
+   "bbox": [
+    141.8,
+    426.9,
+    242.6,
+    480.0
+   ],
+   "text_preview": "from another\nplayer’s supply and\ncache it on this bird.\nThey",
+   "region": "table",
+   "header_level": null,
+   "order": 21,
+   "section": "Bird Powers",
+   "merge_with": "wingspan-european-expansion:textlayer:p4:b17",
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "wingspan-european-expansion:textlayer:p4:b21",
+   "bbox": [
+    141.8,
+    468.9,
+    244.3,
+    494.0
+   ],
+   "text_preview": "from the\nbirdfeeder.",
+   "region": "table",
+   "header_level": null,
+   "order": 22,
+   "section": "Bird Powers",
+   "merge_with": "wingspan-european-expansion:textlayer:p4:b20",
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "wingspan-european-expansion:textlayer:p4:b22",
+   "bbox": [
+    57.1,
+    486.5,
+    102.7,
+    498.5
+   ],
+   "text_preview": "Little Owl",
+   "region": "table",
+   "header_level": null,
+   "order": 19,
+   "section": "Bird Powers",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "wingspan-european-expansion:textlayer:p4:b23",
+   "bbox": [
+    57.1,
+    545.2,
+    119.1,
+    557.2
+   ],
+   "text_preview": "European Robin",
+   "region": "table",
+   "header_level": null,
+   "order": 23,
+   "section": "Bird Powers",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "wingspan-european-expansion:textlayer:p4:b24",
+   "bbox": [
+    141.8,
+    524.2,
+    244.6,
+    579.2
+   ],
+   "text_preview": "WHEN ACTIVATED: From\nthe supply, gain 1 food\nof a type you a",
+   "region": "table",
+   "header_level": null,
+   "order": 24,
+   "section": "Bird Powers",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "wingspan-european-expansion:textlayer:p4:b25",
+   "bbox": [
+    260.8,
+    505.0,
+    369.2,
+    600.1
+   ],
+   "text_preview": "This may be a food that\nwas gained from the\nbirdfeeder as a ",
+   "region": "table",
+   "header_level": null,
+   "order": 25,
+   "section": "Bird Powers",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "wingspan-european-expansion:textlayer:p4:b26",
+   "bbox": [
+    57.1,
+    625.6,
+    117.1,
+    653.6
+   ],
+   "text_preview": "Eurasian Tree\nSparrow",
+   "region": "table",
+   "header_level": null,
+   "order": 26,
+   "section": "Bird Powers",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "wingspan-european-expansion:textlayer:p4:b27",
+   "bbox": [
+    141.8,
+    617.4,
+    231.7,
+    672.4
+   ],
+   "text_preview": "ONCE BETWEEN TURNS:\nWhen another player\ntakes the \"gain food",
+   "region": "table",
+   "header_level": null,
+   "order": 28,
+   "section": "Bird Powers",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "wingspan-european-expansion:textlayer:p4:b28",
+   "bbox": [
+    57.1,
+    663.3,
+    128.0,
+    691.3
+   ],
+   "text_preview": "Eurasian Golden\nOriole",
+   "region": "table",
+   "header_level": null,
+   "order": 27,
+   "section": "Bird Powers",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "wingspan-european-expansion:textlayer:p4:b29",
+   "bbox": [
+    141.8,
+    661.3,
+    244.7,
+    700.4
+   ],
+   "text_preview": "from\nthe birdfeeder at the end\nof their turn.",
+   "region": "table",
+   "header_level": null,
+   "order": 29,
+   "section": "Bird Powers",
+   "merge_with": "wingspan-european-expansion:textlayer:p4:b27",
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "wingspan-european-expansion:textlayer:p4:b30",
+   "bbox": [
+    260.8,
+    605.3,
+    368.5,
+    714.4
+   ],
+   "text_preview": "If all dice in the\nbirdfeeder show the\nsame face, you may\nre",
+   "region": "table",
+   "header_level": null,
+   "order": 30,
+   "section": "Bird Powers",
+   "merge_with": null,
+   "split_note": "Clarification cell for Eurasian Tree Sparrow / Golden Oriole row.",
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "wingspan-european-expansion:textlayer:p4:b31",
+   "bbox": [
+    161.2,
+    747.6,
+    245.0,
+    758.7
+   ],
+   "text_preview": "from the birdfeeder.",
+   "region": "table",
+   "header_level": null,
+   "order": 33,
+   "section": "Bird Powers",
+   "merge_with": "wingspan-european-expansion:textlayer:p4:b32",
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "wingspan-european-expansion:textlayer:p4:b32",
+   "bbox": [
+    141.8,
+    731.7,
+    245.8,
+    758.7
+   ],
+   "text_preview": "WHEN ACTIVATED: Gain\n1",
+   "region": "table",
+   "header_level": null,
+   "order": 32,
+   "section": "Bird Powers",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "wingspan-european-expansion:textlayer:p4:b33",
+   "bbox": [
+    57.1,
+    730.7,
+    115.2,
+    758.7
+   ],
+   "text_preview": "White-backed\nWoodpecker",
+   "region": "table",
+   "header_level": null,
+   "order": 31,
+   "section": "Bird Powers",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "wingspan-european-expansion:textlayer:p4:b34",
+   "bbox": [
+    357.7,
+    761.5,
+    365.7,
+    772.6
+   ],
+   "text_preview": ".",
+   "region": "table",
+   "header_level": null,
+   "order": 35,
+   "section": "Bird Powers",
+   "merge_with": "wingspan-european-expansion:textlayer:p4:b35",
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "wingspan-european-expansion:textlayer:p4:b35",
+   "bbox": [
+    260.8,
+    719.5,
+    368.8,
+    772.6
+   ],
+   "text_preview": "If there is only one\nface showing in the\nbirdfeeder, you may",
+   "region": "table",
+   "header_level": null,
+   "order": 34,
+   "section": "Bird Powers",
+   "merge_with": null,
+   "split_note": "Clarification cell for White-backed Woodpecker; its final glyph \".\" is split off as block 34.",
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "wingspan-european-expansion:textlayer:p4:b36",
+   "bbox": [
+    55.9,
+    805.7,
+    61.2,
+    817.7
+   ],
+   "text_preview": "4",
+   "region": "header_footer",
+   "header_level": null,
+   "order": null,
+   "section": null,
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": false
+  },
+  {
+   "block_id": "wingspan-european-expansion:textlayer:p4:b37",
+   "bbox": [
+    39.5,
+    835.9,
+    391.2,
+    841.9
+   ],
+   "text_preview": "WS_EE_Rulebook_r4.indd   4\n5/9/19   2:40 PM",
+   "region": "header_footer",
+   "header_level": null,
+   "order": null,
+   "section": null,
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": false
+  }
+ ],
+ "review_applied": "annotations/parsing/review.md",
+ "corrections_applied": 0
+}

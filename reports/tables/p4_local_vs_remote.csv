@@ -1,0 +1,9 @@
+task,metric,qwen_local,gpt_oss_120b_low,note
+doc_type,kind correct /20 (truth: corpus.yaml),17,16,qwen3:8b
+doc_type,base matched /20,18,17,aliases applied
+doc_type,kind and base both correct /20,17,15,
+block_typing,agreement local vs 120b (NOT accuracy),0.7,,"20 blocks, no ground truth"
+speed,"latency per request, s (doc_type)",3.37,0.91,includes network for Groq
+speed,generation tokens/s (ollama counters),57.5,,
+speed,mean completion tokens (doc_type),40.5,112.5,120b includes reasoning
+vram,model VRAM MiB (peak 9854 minus 3614 measured with the model unloaded),6240,,ollama ps says 6.6 GB; the first 451 was wrong (model was already loaded at the baseline)

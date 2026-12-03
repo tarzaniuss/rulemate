@@ -1,0 +1,73 @@
+stage: P5 document type
+model: openai/gpt-oss-20b
+model_arg: openai/gpt-oss-20b
+reasoning_effort: low
+truth: .\experiments\doctype_truth.yaml
+n_pages: 3
+text_tokens: 3500
+max_completion:
+- 1500
+- 800
+- 600
+fallbacks: disabled
+documents:
+- catan-seafarers
+- catan-5-6-player-extension
+- catan-starfarers
+- ticket-to-ride-nordic-countries
+- ticket-to-ride-germany
+- dominion-seaside
+- dominion-alchemy
+- dominion-intrigue
+- 7-wonders-leaders
+- 7-wonders-duel
+- 7-wonders-duel-pantheon
+- 7-wonders-babel-mimrod-goodie
+- pandemic-on-the-brink
+- pandemic-iberia
+- pandemic-the-cure--experimental-meds
+- carcassonne-over-hill-and-dale
+- carcassonne-south-seas
+- wingspan-european-expansion
+- wingspan-automa
+- wingspan-appendix
+meta:
+  git:
+    commit: b2730983265ab02df21dd4105a772bf6b4548e7d
+    branch: master
+    dirty: true
+    dirty_files:
+    - eports/RUNS.md
+    - reports/tables/p5_doctype_openai_gpt_oss_120b.csv
+    - runs/2026-10-08_doctype_120b/
+    - runs/2026-10-08_doctype_chain.bat
+    - runs/2026-10-08_p6_enrich/
+  packages:
+    pymupdf: 1.28.2
+    pymupdf4llm: 1.28.2
+    pymupdf_layout: 1.28.2
+    docling: 2.135.0
+    torch: 2.11.0+cu128
+    torchvision: 0.26.0+cu128
+    transformers: 5.19.0
+    sentence-transformers: 6.1.0
+    qdrant-client: 1.19.1
+    litellm: 1.104.0
+    bm25s: 0.3.13
+    pydantic: 2.13.5
+    numpy: 2.5.3
+    tiktoken: 0.14.0
+    mineru: 2.7.6
+  hardware:
+    cpu: AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD
+    cores_logical: 12
+    ram_gb: 31.6
+    gpu:
+    - name: NVIDIA GeForce RTX 4070
+      vram_gb: 12.0
+      driver: '591.86'
+    cuda_available: true
+  python: 3.12.15
+  platform: Windows-11-10.0.26200-SP0
+  seed: null
+  created_at: '2026-10-08T18:46:27.265312+00:00'

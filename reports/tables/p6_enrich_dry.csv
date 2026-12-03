@@ -1,0 +1,4 @@
+document_id,dry_run,typable_blocks,closed_by_rules,rule_share,needs_llm,typing_requests_plan,typing_prompt_tokens_est,chunks,ctx_llm_requests_plan,ctx_llm_prompt_tokens_est,typing_tokens_real,ctx_llm_tokens_real,elapsed_s
+carcassonne,True,83,51,0.6145,32,13,3304,24,22,5530,,,0.41
+wingspan,True,165,42,0.2545,123,33,8954,39,37,8919,,,3.51
+catan,True,290,50,0.1724,240,63,18757,96,85,21187,,,9.07

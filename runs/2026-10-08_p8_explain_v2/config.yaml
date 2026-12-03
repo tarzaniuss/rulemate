@@ -1,0 +1,56 @@
+stage: T2.10e explain pymupdf_layout2 gain over pymupdf_layout (scope A, structural,
+  bge-m3)
+source: runs\2026-10-08_p8_parser_choice_v2\results.jsonl
+variants:
+  v1: pymupdf_layout blocks as stored (reproduces P8)
+  v1_pageorder: v1 blocks, `order` renumbered by (page, order) only; no other change
+  pageorder+text_only: v1_pageorder + only picture blocks classified 'text' are promoted
+  pageorder+title_only: v1_pageorder + only picture blocks classified 'title' are
+    promoted
+  pageorder+titles_as_text: v1_pageorder + 'title' and 'text' picture blocks promoted
+    as plain text (no headings)
+  pageorder+no_noise_filter: 'v1_pageorder + noise rule off: every picture block becomes
+    text/title'
+  pageorder+all_rules: v1_pageorder + all picture rules (v1 header levels, no whole-doc
+    re-parse)
+  v2_stored: 'stored pymupdf_layout2 blocks (whole-doc re-parse: also other header
+    levels, extra blocks)'
+device: cpu
+ablation: true
+hit_threshold: 0.8
+meta:
+  git:
+    commit: de78520f592f44a193c299731b4088a1ac71c4b8
+    branch: master
+    dirty: true
+    dirty_files:
+    - runs/2026-10-08_p8_explain_v2/
+    - scripts/p8_explain_v2_gain.py
+  packages:
+    pymupdf: 1.28.2
+    pymupdf4llm: 1.28.2
+    pymupdf_layout: 1.28.2
+    docling: 2.135.0
+    torch: 2.11.0+cu128
+    torchvision: 0.26.0+cu128
+    transformers: 5.19.0
+    sentence-transformers: 6.1.0
+    qdrant-client: 1.19.1
+    litellm: 1.104.0
+    bm25s: 0.3.13
+    pydantic: 2.13.5
+    numpy: 2.5.3
+    mineru: 2.7.6
+  hardware:
+    cpu: AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD
+    cores_logical: 12
+    ram_gb: 31.6
+    gpu:
+    - name: NVIDIA GeForce RTX 4070
+      vram_gb: 12.0
+      driver: '591.86'
+    cuda_available: true
+  python: 3.12.15
+  platform: Windows-11-10.0.26200-SP0
+  seed: 0
+  created_at: '2026-10-08T16:19:49.811136+00:00'

@@ -1,0 +1,216 @@
+# Web fallback research (phase A, OUTSIDE the application). Versioned: each measurement is fixed here BEFORE it is run.
+# Rater: "executor assessment" (the coding assistant that ran the experiments) - NOT a human rating. Vadym's blind sheet:
+# annotations/webfb_review.md. Page texts are never committed (cache/webfb is git-ignored).
+
+questions_file: annotations/questions/webfb.jsonl          # 60 own questions (9 games, EN+UA), field `set`
+# Split fixed 2026-10-18 BEFORE any Tavily call on the new questions: stratified random pick (python random.Random(20261018),
+# 2 per game, 1 for Game of Thrones, 1 of 2 traps, then random fill to 20). CONTROL questions are not looked at and not
+# searched until the final run of the frozen scheme. All other questions are RESEARCH (tuning) questions.
+control_questions: [wf_arknova_01, wf_arknova_02, wf_arknova_04, wf_carcassonne_01, wf_carcassonne_04, wf_catan_03,
+  wf_catan_04, wf_catan_07, wf_catan_09, wf_dominion_02, wf_dominion_08, wf_got_03, wf_pandemic_02, wf_pandemic_07,
+  wf_scythe_02, wf_scythe_05, wf_tfm_01, wf_tfm_05, wf_wingspan_03, wf_wingspan_05]
+old_question_set: annotations/questions/tavily_exp.jsonl   # the earlier 25 (cached results exist; used as extra research data)
+
+budget:
+  tavily_credits_total_max: 450            # whole research; own counter cache/webfb/credits.json
+  account_usage_at_start: 64               # GET /usage at start of this research (plan_usage; plan_limit 1000)
+  llm_tokens_total_max: 600000             # Gemini via the router, experiment mode
+  request_tokens_max: 6000                 # prompt + max_completion
+
+# ---- labels (executor assessment of ONE answer), fixed v1 ------------------------------------------------------
+labels:
+  useful: >
+    The answer directly answers the question (or its key part) AND each substantive claim is supported by a web
+    excerpt actually present in the context (quote verified, >= 80% of its words) AND the claim agrees with every
+    check available to the executor (rulebook text for covered games, official publisher page, or >= 2 independent
+    sources) AND the answer says the source is unofficial and gives a link/domain. A player could act on it.
+  on_topic: >
+    Relevant, not wrong, but does not settle the question (partial, generic, only background, or an honest "found
+    only X") - or correct but not verifiable by the executor with the available material.
+  wrong: >
+    Contradicts the rulebook/official source/consensus of sources, claims something not in its excerpts, uses a page
+    that is about another game/edition without saying so, or answers a nonexistent thing (trap) as if it existed.
+  refusal: >
+    Model declines (no answer in material). Not counted as wrong. Reported separately as "missed" if the executor
+    can show that a good answer existed in the retrieved pages, otherwise as "justified".
+# Headline metric: share of useful; secondary: wrong (must stay low), refusal-missed. Automatic proxies used only for
+# cheap screening of variants (never reported as quality): non-refusal, share of claims with verified web quote.
+
+# ---- iteration plan (each step: hypothesis; metric = counts of labels on research questions) -------------------
+versions:
+  # ---- registered 2026-10-18 before the first measurement ----------------------------------------------------
+  old:
+    mode: old
+    note: >
+      Replica of the PREVIOUS scheme for comparison (not tuned): basic search, query "<game> <English rewrite>", snippet
+      fragments of 150 words, reranker top-3 above -2.5, rulebook excerpts + web in 2500 tokens, old prompt. The rulebook
+      part here is BM25 + bge-reranker over the game's PDFs (the old one used the pilot dense index): comparable, not identical.
+    # M1: run on every 2nd research question (20) to save LLM tokens. Metric: labels per criteria above.
+  v1a:
+    mode: web_only
+    hypothesis: >
+      The old scheme failed mainly because (a) 1-2 sentence snippets are too short, (b) the PDF context made the model refuse,
+      (c) a free-text answer with [doc,p.N] citations gives no usable link. v1a changes: web-only prompt (JSON status/answer/
+      quotes), full page text (include_raw_content, still 1 credit) cut into 220-word windows with title+heading, BGG/SE
+      threads through their official APIs, YouTube/Facebook/shops excluded, off-game pages dropped, links built in code.
+    queries: ["{game} {q}"]
+    depth: basic
+    raw: true
+    # metric M1 on all research questions: #useful, #wrong, #refusal-missed. Success = clearly more useful than `old`
+    # on the same questions, wrong not higher.
+  v1b:
+    mode: web_only
+    hypothesis: >
+      advanced depth (2 credits) returns several relevant chunks per page also for BGG/reddit/SE pages that raw text cannot
+      read, so more questions get evidence. Same as v1a, depth advanced. Success = more useful than v1a by >= 3 questions
+      per 40 (else the extra credit is not worth it).
+    queries: ["{game} {q}"]
+    depth: advanced
+    raw: true
+
+  # ---- results of the first block (R20 = every 2nd research question, 20 q), read by the executor, 2026-10-18 ----
+  # old: 11/20 useful (5 of them supported by the rulebook excerpts), v1a: 12/20 useful (+1 parse error), v1b: 13/20 (+1 parse error).
+  # Findings that motivate the next block: (1) 5/20 searches returned junk because the whole question is a poor search
+  # query (e.g. job-ad and police sites); (2) JSON answers were cut by the token limit when the model wrote unicode escapes
+  # (2 parse errors); (3) advanced search +1 useful for 2x the credits = not clearly better.
+  # ---- registered before the second block ----
+  v1a2:
+    mode: web_only
+    hypothesis: same as v1a but JSON mode + salvage parser + prompt v2 (<90 words, no escapes). Expect 0 parse errors, others equal.
+    queries: ["{game} {q}"]
+    depth: basic
+    raw: true
+    json_mode: true
+  v1c:
+    mode: web_only
+    hypothesis: >
+      A keyword query (stop words removed, '<game> <6 longest content words> rules') finds better pages than the whole
+      question. Cost 1 credit. Success = fewer 'search miss' refusals than v1a2 and >= 14/20 useful.
+    queries: ["{game} {kw} rules"]
+    depth: basic
+    raw: true
+    json_mode: true
+  v1d:
+    mode: web_only
+    hypothesis: >
+      A model-written pair of queries (natural restatement + keyword/FAQ query with official card names, EN for UK questions)
+      finds better pages than v1c. Cost 2 credits. Success = >= 2 more useful than v1c on R20, else not worth 2x.
+    queries: []
+    expand_llm: 2
+    depth: basic
+    raw: true
+    json_mode: true
+
+  # ---- v1a2/v1c results (R20, executor reading): v1a2 11 useful, v1c ~11-12 useful + 1 WRONG (Steam page of the digital
+  # Wingspan Asia said the base game is required; the box game is standalone) -> digital-store pages are dropped from now on.
+  # Each query alone misses 3-4 questions, different ones; the union covers most. JSON answers still break (Ukrainian text as
+  # unicode escapes hit the token limit, 2/20) -> plain-text tagged answer format (STATUS / ANSWER / SOURCES).
+  # ---- registered before the third block (searches for R20 are already cached: 0 new credits) ----
+  v2a:
+    mode: web_only
+    hypothesis: >
+      Both queries together ('<game> <question>' and '<game> <keywords> rules'), results merged before window selection,
+      plus the tagged answer format and dropped digital-store pages. Expect: 0 parse errors, 0 digital-page errors,
+      >= 14/20 useful (union of v1a2 and v1c strengths). Cost 2 credits/question.
+    queries: ["{game} {q}", "{game} {kw} rules"]
+    depth: basic
+    raw: true
+  v2b:
+    mode: web_only
+    hypothesis: >
+      Smaller windows (150 words), more of them (6), up to 3 per page: the answer window of a long official page is not
+      always the top-ranked one (tfm_02: 'Check the requirements' window ranked below the generic intro). Same searches as v2a.
+      Success = tfm_02-type misses recovered without more wrong answers; prompt tokens +<= 40%.
+    queries: ["{game} {q}", "{game} {kw} rules"]
+    depth: basic
+    raw: true
+    window_words: 150
+    overlap_words: 30
+    k_windows: 6
+    per_page: 3
+    context_tokens: 2400
+
+  # ---- v2a/v2b results (R20, executor reading; 0 parse errors, 0 wrong): v2a 13 useful / 4 on_topic / 2 refusal-miss;
+  # v2b 15 useful / 3 on_topic / 1 refusal-miss. v2b (150-word windows, 6 windows, 3 per page) is the base from here.
+  # ---- registered before the fourth block ----
+  v2c:
+    mode: web_only
+    hypothesis: >
+      One model-written FAQ/keyword query (official card/term names, English also for UK questions) next to the plain question
+      query beats the template keyword query of v2b (stop-word keywords sometimes miss pages that use other words).
+      Same credits as v2b (2 per question). Success = >= 1 more useful than v2b on R20 AND no new wrong answer; otherwise keep
+      the template (it needs no LLM call).
+    queries: ["{game} {q}"]
+    expand_llm: 1
+    depth: basic
+    raw: true
+    window_words: 150
+    overlap_words: 30
+    k_windows: 6
+    per_page: 3
+    context_tokens: 2400
+  v2d:
+    mode: web_pdf
+    hypothesis: >
+      Rulebook excerpts as a reference (2 excerpts, marked R1/R2, 'rulebook wins on conflict') next to the web excerpts help
+      the model to judge web claims and answer when the web is thin; risk: the old problem (the rulebook makes it refuse or
+      anchors it on a wrong page). Same retrieval as v2b. Success = more useful or fewer wrong than v2b without more refusals.
+    queries: ["{game} {q}", "{game} {kw} rules"]
+    depth: basic
+    raw: true
+    window_words: 150
+    overlap_words: 30
+    k_windows: 6
+    per_page: 3
+    context_tokens: 2000
+    pdf_k: 2
+
+  # ---- results of the fourth block, executor reading, labels in reports/webfb_labels_research.json ----
+  # R20: old 11 | v1a 12 | v1b 13 | v1a2 11 | v1c 12 (+1 wrong) | v2a 13 | v2b 15 | v2c 16 | v2d 17 useful of 20.
+  # R20' (other half, v2c, not tuned on): 16 useful, 4 on_topic, 0 wrong, 0 refusal.
+  # Differences between v2a..v2d are within +-2 (noise level at n=20), so the choice among them is made by criteria stated above:
+  # v2c satisfied its criterion (>= +1 over v2b, no new wrong) -> base. v2d (rulebook excerpts as reference) is +1 on R20 (fixes tfm_02,
+  # worsens pandemic_08 with a misleading 'Yes') = no clear gain, more moving parts -> not adopted.
+  # Prompt v4 adds one sentence: ignore digital/app versions (wingspan_01 had answered about the Steam app). Checked on 6 questions.
+  # ---- registered before the fifth block: second attempt for weak answers (status partial/no_answer or 0 verified quotes) ----
+  v2e:
+    mode: web_only
+    hypothesis: >
+      When the first attempt is weak, a second search with 2 model-written queries (different wording) recovers some of them.
+      Cost: only for weak ones (+2..4 credits, +1 answer call). Test on the 4 weak R20/R20' cases (tfm_02, tfm_04, carcassonne_03,
+      wingspan_01); success = >= 1 of 4 becomes useful without a wrong answer.
+    queries: ["{game} {q}"]
+    expand_llm: 1
+    retry_weak: true
+    depth: basic
+    raw: true
+    window_words: 150
+    overlap_words: 30
+    k_windows: 6
+    per_page: 3
+    context_tokens: 2400
+
+  # v2e result (4 weak cases): wingspan_01 recovered by the retry (physical-game answer: discard pile reshuffled), carcassonne_03
+  # more supported but still vague, tfm_02 and tfm_04 unchanged -> criterion (>= 1 of 4) met.
+  # ---- FROZEN FINAL SCHEME, fixed 2026-10-18 BEFORE any control question was searched ----
+  # Freeze = v2e config + prompt webfb-answer-v4. Success criteria for the control run (executor labels, rubric `labels` above):
+  #   (1) useful >= 12/20 and wrong <= 1;  (2) useful >= old scheme + 3 on the same control questions;
+  #   (3) the trap question is refused (justified refusal);  (4) every non-refused answer carries >= 1 code-built link or is flagged.
+  # Reported honestly whatever the outcome; no change of the scheme after looking at the control results.
+  final:
+    mode: web_only
+    queries: ["{game} {q}"]
+    expand_llm: 1
+    retry_weak: true
+    depth: basic
+    raw: true
+    window_words: 150
+    overlap_words: 30
+    k_windows: 6
+    per_page: 3
+    context_tokens: 2400
+    api_enrich: true
+    drop_digital: true
+
+generator: gemini-3.5-flash-lite
+rewrite_model: gemini-3.5-flash-lite

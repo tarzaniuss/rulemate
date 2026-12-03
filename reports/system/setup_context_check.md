@@ -1,0 +1,1845 @@
+# Setup / turn context check (no LLM)
+
+Per game: base document, 3 phrasings, planner-like plan (type + generic queries) and no plan (routing path). Truth = pages read by hand from the chunk text of the base document (MANUAL in the script; UNO has a garbled text layer, no truth). '+' = context holds a chunk on a truth page; '-' = not; 'n/a' = no heading found.
+
+## Catan (base `catan`)
+
+### setup: truth pages [3, 4]
+
+- **+** `plan` "як почати гру / перші кроки: покроково розпиши, як почати гру" -> route `setup`, general=False, seeds=4, setup_missing=False
+  - catan p.2 `Game Rules > ConsTruCTinG The island > Starting Se` First, assemble the frame as shown. Second, create Catan by placing the 19 terra
+  - catan p.2 `Game Rules > Game ComponenTs` Game ComponenTs You can then construct the island of Catan using the 19 terrain 
+  - catan p.2 `Game Rules` Game Rules These 4-page rules (pages 2-5) contain all the important information 
+  - catan p.3,4 `Game Rules > seTTinG up The Game` seTTinG up The Game You receive resources Y for each terrain hex around your sta
+  - catan p.3 `Game Rules > Illustration A` Illustration A Starting Map Begin the game with the resource cards for Beginners
+  - catan p.3 `Game Rules > Resource Production` Resource Production Hills Forest Produce Brick Produces Lumber Fields Produce Gr
+  - catan p.4 `Game Rules > seTTinG up The Game > 2. Trade Y` 2. Trade Y Afterwards, you may trade freely (using either or both types of trade
+  - catan p.4 `Game Rules > seTTinG up The Game > 2. Trade Y > b)` b) Maritime Trade Y You can also trade without the other players! During your tu
+  - catan p.4 `Game Rules > Turn overview > The Turn in Detail` The Turn in Detail 1. Resource Production You begin your turn by rolling both di
+  - catan p.4 `Game Rules > Turn overview` Turn overview Unless you’re using the Starting Set-Up for Experienced Players, t
+  - catan p.4 `Game Rules > seTTinG up The Game > 3. Build Y` 3. Build Y Now you can build. Through building, you can increase your victory po
+  - catan p.4 `Game Rules > seTTinG up The Game > 3. Build Y > a)` a) Road Y Requires: Brick & Lumber A new road must always connect to 1 of your e
+  - catan p.5 `Game Rules > Turn overview > 3. Build Y > b) Settl` b) Settlement Y Requires: Brick, Lumber, Wool, & Grain Take special note of the 
+  - catan p.5 `Game Rules > Turn overview > 3. Build Y > c) City ` c) City Y Requires: 3 Ore & 2 Grain You may only establish a city by upgrading o
+  - catan p.5 `Game Rules > Turn overview > 3. Build Y > d) Buyin` d) Buying a Development Card Y Requires: Ore, Wool, & Grain When you buy a devel
+- **+** `routing` "як почати гру / перші кроки: покроково розпиши, як почати гру" -> route `setup`, general=False, seeds=4, setup_missing=False
+  - catan p.2 `Game Rules > ConsTruCTinG The island > Starting Se` First, assemble the frame as shown. Second, create Catan by placing the 19 terra
+  - catan p.2 `Game Rules > Game ComponenTs` Game ComponenTs You can then construct the island of Catan using the 19 terrain 
+  - catan p.2 `Game Rules` Game Rules These 4-page rules (pages 2-5) contain all the important information 
+  - catan p.3,4 `Game Rules > seTTinG up The Game` seTTinG up The Game You receive resources Y for each terrain hex around your sta
+  - catan p.3 `Game Rules > Illustration A` Illustration A Starting Map Begin the game with the resource cards for Beginners
+  - catan p.3 `Game Rules > Resource Production` Resource Production Hills Forest Produce Brick Produces Lumber Fields Produce Gr
+  - catan p.4 `Game Rules > seTTinG up The Game > 2. Trade Y` 2. Trade Y Afterwards, you may trade freely (using either or both types of trade
+  - catan p.4 `Game Rules > seTTinG up The Game > 2. Trade Y > b)` b) Maritime Trade Y You can also trade without the other players! During your tu
+  - catan p.4 `Game Rules > Turn overview > The Turn in Detail` The Turn in Detail 1. Resource Production You begin your turn by rolling both di
+  - catan p.4 `Game Rules > Turn overview` Turn overview Unless you’re using the Starting Set-Up for Experienced Players, t
+  - catan p.4 `Game Rules > seTTinG up The Game > 3. Build Y` 3. Build Y Now you can build. Through building, you can increase your victory po
+  - catan p.4 `Game Rules > seTTinG up The Game > 3. Build Y > a)` a) Road Y Requires: Brick & Lumber A new road must always connect to 1 of your e
+  - catan p.5 `Game Rules > Turn overview > 3. Build Y > b) Settl` b) Settlement Y Requires: Brick, Lumber, Wool, & Grain Take special note of the 
+  - catan p.5 `Game Rules > Turn overview > 3. Build Y > c) City ` c) City Y Requires: 3 Ore & 2 Grain You may only establish a city by upgrading o
+  - catan p.5 `Game Rules > Turn overview > 3. Build Y > d) Buyin` d) Buying a Development Card Y Requires: Ore, Wool, & Grain When you buy a devel
+- **+** `plan` "how do I set up the game" -> route `setup`, general=False, seeds=4, setup_missing=False
+  - catan p.2 `Game Rules > ConsTruCTinG The island > Starting Se` First, assemble the frame as shown. Second, create Catan by placing the 19 terra
+  - catan p.2 `Game Rules > Game ComponenTs` Game ComponenTs You can then construct the island of Catan using the 19 terrain 
+  - catan p.2 `Game Rules` Game Rules These 4-page rules (pages 2-5) contain all the important information 
+  - catan p.3,4 `Game Rules > seTTinG up The Game` seTTinG up The Game You receive resources Y for each terrain hex around your sta
+  - catan p.3 `Game Rules > Resource Production` Resource Production Hills Forest Produce Brick Produces Lumber Fields Produce Gr
+  - catan p.3 `Game Rules > Illustration A` Illustration A Starting Map Begin the game with the resource cards for Beginners
+  - catan p.4 `Game Rules > seTTinG up The Game > 2. Trade Y` 2. Trade Y Afterwards, you may trade freely (using either or both types of trade
+  - catan p.4 `Game Rules > seTTinG up The Game > 2. Trade Y > b)` b) Maritime Trade Y You can also trade without the other players! During your tu
+  - catan p.4 `Game Rules > Turn overview` Turn overview Unless you’re using the Starting Set-Up for Experienced Players, t
+  - catan p.4 `Game Rules > Turn overview > The Turn in Detail` The Turn in Detail 1. Resource Production You begin your turn by rolling both di
+  - catan p.4 `Game Rules > seTTinG up The Game > 3. Build Y` 3. Build Y Now you can build. Through building, you can increase your victory po
+  - catan p.4 `Game Rules > seTTinG up The Game > 3. Build Y > a)` a) Road Y Requires: Brick & Lumber A new road must always connect to 1 of your e
+  - catan p.5 `Game Rules > Turn overview > 3. Build Y > b) Settl` b) Settlement Y Requires: Brick, Lumber, Wool, & Grain Take special note of the 
+  - catan p.5 `Game Rules > Turn overview > 3. Build Y > c) City ` c) City Y Requires: 3 Ore & 2 Grain You may only establish a city by upgrading o
+  - catan p.5 `Game Rules > Turn overview > 3. Build Y > d) Buyin` d) Buying a Development Card Y Requires: Ore, Wool, & Grain When you buy a devel
+  - catan p.12 `almanac > S > seTTlemenTs > Round One` Round One Each player rolls both dice. The player who rolls highest is the start
+- **+** `routing` "how do I set up the game" -> route `setup`, general=False, seeds=4, setup_missing=False
+  - catan p.2 `Game Rules > ConsTruCTinG The island > Starting Se` First, assemble the frame as shown. Second, create Catan by placing the 19 terra
+  - catan p.2 `Game Rules > Game ComponenTs` Game ComponenTs You can then construct the island of Catan using the 19 terrain 
+  - catan p.2 `Game Rules` Game Rules These 4-page rules (pages 2-5) contain all the important information 
+  - catan p.3,4 `Game Rules > seTTinG up The Game` seTTinG up The Game You receive resources Y for each terrain hex around your sta
+  - catan p.3 `Game Rules > Resource Production` Resource Production Hills Forest Produce Brick Produces Lumber Fields Produce Gr
+  - catan p.3 `Game Rules > Illustration A` Illustration A Starting Map Begin the game with the resource cards for Beginners
+  - catan p.4 `Game Rules > seTTinG up The Game > 2. Trade Y` 2. Trade Y Afterwards, you may trade freely (using either or both types of trade
+  - catan p.4 `Game Rules > seTTinG up The Game > 2. Trade Y > b)` b) Maritime Trade Y You can also trade without the other players! During your tu
+  - catan p.4 `Game Rules > Turn overview` Turn overview Unless you’re using the Starting Set-Up for Experienced Players, t
+  - catan p.4 `Game Rules > Turn overview > The Turn in Detail` The Turn in Detail 1. Resource Production You begin your turn by rolling both di
+  - catan p.4 `Game Rules > seTTinG up The Game > 3. Build Y` 3. Build Y Now you can build. Through building, you can increase your victory po
+  - catan p.4 `Game Rules > seTTinG up The Game > 3. Build Y > a)` a) Road Y Requires: Brick & Lumber A new road must always connect to 1 of your e
+  - catan p.5 `Game Rules > Turn overview > 3. Build Y > b) Settl` b) Settlement Y Requires: Brick, Lumber, Wool, & Grain Take special note of the 
+  - catan p.5 `Game Rules > Turn overview > 3. Build Y > c) City ` c) City Y Requires: 3 Ore & 2 Grain You may only establish a city by upgrading o
+  - catan p.5 `Game Rules > Turn overview > 3. Build Y > d) Buyin` d) Buying a Development Card Y Requires: Ore, Wool, & Grain When you buy a devel
+  - catan p.12 `almanac > S > seTTlemenTs > Round One` Round One Each player rolls both dice. The player who rolls highest is the start
+- **+** `plan` "розпиши підготовку покроково" -> route `setup`, general=False, seeds=4, setup_missing=False
+  - catan p.2 `Game Rules > ConsTruCTinG The island > Starting Se` First, assemble the frame as shown. Second, create Catan by placing the 19 terra
+  - catan p.2 `Game Rules` Game Rules These 4-page rules (pages 2-5) contain all the important information 
+  - catan p.2 `Game Rules > Game ComponenTs` Game ComponenTs You can then construct the island of Catan using the 19 terrain 
+  - catan p.3,4 `Game Rules > seTTinG up The Game` seTTinG up The Game You receive resources Y for each terrain hex around your sta
+  - catan p.3 `Game Rules > Illustration A` Illustration A Starting Map Begin the game with the resource cards for Beginners
+  - catan p.3 `Game Rules > Resource Production` Resource Production Hills Forest Produce Brick Produces Lumber Fields Produce Gr
+  - catan p.4 `Game Rules > seTTinG up The Game > 2. Trade Y` 2. Trade Y Afterwards, you may trade freely (using either or both types of trade
+  - catan p.4 `Game Rules > seTTinG up The Game > 2. Trade Y > b)` b) Maritime Trade Y You can also trade without the other players! During your tu
+  - catan p.4 `Game Rules > Turn overview > The Turn in Detail` The Turn in Detail 1. Resource Production You begin your turn by rolling both di
+  - catan p.4 `Game Rules > Turn overview` Turn overview Unless you’re using the Starting Set-Up for Experienced Players, t
+  - catan p.4 `Game Rules > seTTinG up The Game > 3. Build Y` 3. Build Y Now you can build. Through building, you can increase your victory po
+  - catan p.5 `Game Rules > Turn overview > 3. Build Y > b) Settl` b) Settlement Y Requires: Brick, Lumber, Wool, & Grain Take special note of the 
+  - catan p.5 `Game Rules > Turn overview > 3. Build Y > c) City ` c) City Y Requires: 3 Ore & 2 Grain You may only establish a city by upgrading o
+  - catan p.5 `Game Rules > Turn overview > 3. Build Y > b) Playi` b) Playing Development Cards Y At any time during your turn, you may play 1 deve
+- **+** `routing` "розпиши підготовку покроково" -> route `setup`, general=False, seeds=4, setup_missing=False
+  - catan p.2 `Game Rules > ConsTruCTinG The island > Starting Se` First, assemble the frame as shown. Second, create Catan by placing the 19 terra
+  - catan p.2 `Game Rules` Game Rules These 4-page rules (pages 2-5) contain all the important information 
+  - catan p.2 `Game Rules > Game ComponenTs` Game ComponenTs You can then construct the island of Catan using the 19 terrain 
+  - catan p.3,4 `Game Rules > seTTinG up The Game` seTTinG up The Game You receive resources Y for each terrain hex around your sta
+  - catan p.3 `Game Rules > Illustration A` Illustration A Starting Map Begin the game with the resource cards for Beginners
+  - catan p.3 `Game Rules > Resource Production` Resource Production Hills Forest Produce Brick Produces Lumber Fields Produce Gr
+  - catan p.4 `Game Rules > seTTinG up The Game > 2. Trade Y` 2. Trade Y Afterwards, you may trade freely (using either or both types of trade
+  - catan p.4 `Game Rules > seTTinG up The Game > 2. Trade Y > b)` b) Maritime Trade Y You can also trade without the other players! During your tu
+  - catan p.4 `Game Rules > Turn overview > The Turn in Detail` The Turn in Detail 1. Resource Production You begin your turn by rolling both di
+  - catan p.4 `Game Rules > Turn overview` Turn overview Unless you’re using the Starting Set-Up for Experienced Players, t
+  - catan p.4 `Game Rules > seTTinG up The Game > 3. Build Y` 3. Build Y Now you can build. Through building, you can increase your victory po
+  - catan p.5 `Game Rules > Turn overview > 3. Build Y > b) Settl` b) Settlement Y Requires: Brick, Lumber, Wool, & Grain Take special note of the 
+  - catan p.5 `Game Rules > Turn overview > 3. Build Y > c) City ` c) City Y Requires: 3 Ore & 2 Grain You may only establish a city by upgrading o
+  - catan p.5 `Game Rules > Turn overview > 3. Build Y > b) Playi` b) Playing Development Cards Y At any time during your turn, you may play 1 deve
+
+### turn: truth pages [4, 5]
+
+- **+** `plan` "що робити у свій хід" -> route `turn`, general=False, seeds=0, setup_missing=False
+  - catan p.2 `Game Rules` Game Rules These 4-page rules (pages 2-5) contain all the important information 
+  - catan p.2 `Game Rules > Game ComponenTs` Game ComponenTs You can then construct the island of Catan using the 19 terrain 
+  - catan p.2 `Game Rules > ConsTruCTinG The island > Starting Se` First, assemble the frame as shown. Second, create Catan by placing the 19 terra
+  - catan p.3 `Game Rules > Illustration A` Illustration A Starting Map Begin the game with the resource cards for Beginners
+  - catan p.3 `Game Rules > Resource Production` Resource Production Hills Forest Produce Brick Produces Lumber Fields Produce Gr
+  - catan p.3,4 `Game Rules > seTTinG up The Game` seTTinG up The Game You receive resources Y for each terrain hex around your sta
+  - catan p.4 `Game Rules > Turn overview` Turn overview Unless you’re using the Starting Set-Up for Experienced Players, t
+  - catan p.4 `Game Rules > Turn overview > The Turn in Detail` The Turn in Detail 1. Resource Production You begin your turn by rolling both di
+  - catan p.4 `Game Rules > seTTinG up The Game > 2. Trade Y` 2. Trade Y Afterwards, you may trade freely (using either or both types of trade
+  - catan p.4 `Game Rules > seTTinG up The Game > 2. Trade Y > b)` b) Maritime Trade Y You can also trade without the other players! During your tu
+  - catan p.4 `Game Rules > seTTinG up The Game > 3. Build Y` 3. Build Y Now you can build. Through building, you can increase your victory po
+  - catan p.5 `Game Rules > Turn overview > 3. Build Y > b) Playi` b) Playing Development Cards Y At any time during your turn, you may play 1 deve
+  - catan p.5 `Game Rules > Turn overview > 4. Special Cases` 4. Special Cases a) Rolling a “7” and Activating the Robber Y If you roll a “7,”
+- **+** `routing` "що робити у свій хід" -> route `turn`, general=False, seeds=0, setup_missing=False
+  - catan p.2 `Game Rules` Game Rules These 4-page rules (pages 2-5) contain all the important information 
+  - catan p.2 `Game Rules > Game ComponenTs` Game ComponenTs You can then construct the island of Catan using the 19 terrain 
+  - catan p.2 `Game Rules > ConsTruCTinG The island > Starting Se` First, assemble the frame as shown. Second, create Catan by placing the 19 terra
+  - catan p.3 `Game Rules > Illustration A` Illustration A Starting Map Begin the game with the resource cards for Beginners
+  - catan p.3 `Game Rules > Resource Production` Resource Production Hills Forest Produce Brick Produces Lumber Fields Produce Gr
+  - catan p.3,4 `Game Rules > seTTinG up The Game` seTTinG up The Game You receive resources Y for each terrain hex around your sta
+  - catan p.4 `Game Rules > Turn overview` Turn overview Unless you’re using the Starting Set-Up for Experienced Players, t
+  - catan p.4 `Game Rules > Turn overview > The Turn in Detail` The Turn in Detail 1. Resource Production You begin your turn by rolling both di
+  - catan p.4 `Game Rules > seTTinG up The Game > 2. Trade Y` 2. Trade Y Afterwards, you may trade freely (using either or both types of trade
+  - catan p.4 `Game Rules > seTTinG up The Game > 2. Trade Y > b)` b) Maritime Trade Y You can also trade without the other players! During your tu
+  - catan p.4 `Game Rules > seTTinG up The Game > 3. Build Y` 3. Build Y Now you can build. Through building, you can increase your victory po
+  - catan p.5 `Game Rules > Turn overview > 3. Build Y > b) Playi` b) Playing Development Cards Y At any time during your turn, you may play 1 deve
+  - catan p.5 `Game Rules > Turn overview > 4. Special Cases` 4. Special Cases a) Rolling a “7” and Activating the Robber Y If you roll a “7,”
+- **+** `plan` "what do I do on my turn" -> route `turn`, general=False, seeds=0, setup_missing=False
+  - catan p.2 `Game Rules` Game Rules These 4-page rules (pages 2-5) contain all the important information 
+  - catan p.2 `Game Rules > Game ComponenTs` Game ComponenTs You can then construct the island of Catan using the 19 terrain 
+  - catan p.2 `Game Rules > ConsTruCTinG The island > Starting Se` First, assemble the frame as shown. Second, create Catan by placing the 19 terra
+  - catan p.3 `Game Rules > Illustration A` Illustration A Starting Map Begin the game with the resource cards for Beginners
+  - catan p.3 `Game Rules > Resource Production` Resource Production Hills Forest Produce Brick Produces Lumber Fields Produce Gr
+  - catan p.3,4 `Game Rules > seTTinG up The Game` seTTinG up The Game You receive resources Y for each terrain hex around your sta
+  - catan p.4 `Game Rules > Turn overview` Turn overview Unless you’re using the Starting Set-Up for Experienced Players, t
+  - catan p.4 `Game Rules > Turn overview > The Turn in Detail` The Turn in Detail 1. Resource Production You begin your turn by rolling both di
+  - catan p.4 `Game Rules > seTTinG up The Game > 2. Trade Y` 2. Trade Y Afterwards, you may trade freely (using either or both types of trade
+  - catan p.4 `Game Rules > seTTinG up The Game > 2. Trade Y > b)` b) Maritime Trade Y You can also trade without the other players! During your tu
+  - catan p.4 `Game Rules > seTTinG up The Game > 3. Build Y` 3. Build Y Now you can build. Through building, you can increase your victory po
+  - catan p.5 `Game Rules > Turn overview > 3. Build Y > b) Playi` b) Playing Development Cards Y At any time during your turn, you may play 1 deve
+  - catan p.5,6 `Game Rules > endinG The Game` endinG The Game If you have 10 or more victory points during your turn , the gam
+  - catan p.5 `Game Rules > Turn overview > 3. Build Y > d) Buyin` d) Buying a Development Card Y Requires: Ore, Wool, & Grain When you buy a devel
+- **+** `routing` "what do I do on my turn" -> route `turn`, general=False, seeds=0, setup_missing=False
+  - catan p.2 `Game Rules` Game Rules These 4-page rules (pages 2-5) contain all the important information 
+  - catan p.2 `Game Rules > Game ComponenTs` Game ComponenTs You can then construct the island of Catan using the 19 terrain 
+  - catan p.2 `Game Rules > ConsTruCTinG The island > Starting Se` First, assemble the frame as shown. Second, create Catan by placing the 19 terra
+  - catan p.3 `Game Rules > Illustration A` Illustration A Starting Map Begin the game with the resource cards for Beginners
+  - catan p.3 `Game Rules > Resource Production` Resource Production Hills Forest Produce Brick Produces Lumber Fields Produce Gr
+  - catan p.3,4 `Game Rules > seTTinG up The Game` seTTinG up The Game You receive resources Y for each terrain hex around your sta
+  - catan p.4 `Game Rules > Turn overview` Turn overview Unless you’re using the Starting Set-Up for Experienced Players, t
+  - catan p.4 `Game Rules > Turn overview > The Turn in Detail` The Turn in Detail 1. Resource Production You begin your turn by rolling both di
+  - catan p.4 `Game Rules > seTTinG up The Game > 2. Trade Y` 2. Trade Y Afterwards, you may trade freely (using either or both types of trade
+  - catan p.4 `Game Rules > seTTinG up The Game > 2. Trade Y > b)` b) Maritime Trade Y You can also trade without the other players! During your tu
+  - catan p.5 `Game Rules > Turn overview > 3. Build Y > b) Playi` b) Playing Development Cards Y At any time during your turn, you may play 1 deve
+  - catan p.5,6 `Game Rules > endinG The Game` endinG The Game If you have 10 or more victory points during your turn , the gam
+  - catan p.5 `Game Rules > Turn overview > 3. Build Y > Progress` Progress Cards (Green Frame) Y If you play a progress card, follow its instructi
+  - catan p.12 `almanac > S > seTTlemenTs > Round One` Round One Each player rolls both dice. The player who rolls highest is the start
+- **+** `plan` "розпиши, з чого складається хід гравця" -> route `turn`, general=False, seeds=0, setup_missing=False
+  - catan p.2 `Game Rules` Game Rules These 4-page rules (pages 2-5) contain all the important information 
+  - catan p.2 `Game Rules > Game ComponenTs` Game ComponenTs You can then construct the island of Catan using the 19 terrain 
+  - catan p.2 `Game Rules > ConsTruCTinG The island > Starting Se` First, assemble the frame as shown. Second, create Catan by placing the 19 terra
+  - catan p.3 `Game Rules > Illustration A` Illustration A Starting Map Begin the game with the resource cards for Beginners
+  - catan p.3 `Game Rules > Resource Production` Resource Production Hills Forest Produce Brick Produces Lumber Fields Produce Gr
+  - catan p.3,4 `Game Rules > seTTinG up The Game` seTTinG up The Game You receive resources Y for each terrain hex around your sta
+  - catan p.4 `Game Rules > Turn overview` Turn overview Unless you’re using the Starting Set-Up for Experienced Players, t
+  - catan p.4 `Game Rules > Turn overview > The Turn in Detail` The Turn in Detail 1. Resource Production You begin your turn by rolling both di
+  - catan p.4 `Game Rules > seTTinG up The Game > 2. Trade Y` 2. Trade Y Afterwards, you may trade freely (using either or both types of trade
+  - catan p.4 `Game Rules > seTTinG up The Game > 2. Trade Y > b)` b) Maritime Trade Y You can also trade without the other players! During your tu
+  - catan p.5,6 `Game Rules > endinG The Game` endinG The Game If you have 10 or more victory points during your turn , the gam
+  - catan p.5 `Game Rules > Turn overview > 3. Build Y > Progress` Progress Cards (Green Frame) Y If you play a progress card, follow its instructi
+  - catan p.5 `Game Rules > Turn overview > 3. Build Y > b) Playi` b) Playing Development Cards Y At any time during your turn, you may play 1 deve
+- **+** `routing` "розпиши, з чого складається хід гравця" -> route `turn`, general=False, seeds=0, setup_missing=False
+  - catan p.2 `Game Rules` Game Rules These 4-page rules (pages 2-5) contain all the important information 
+  - catan p.2 `Game Rules > Game ComponenTs` Game ComponenTs You can then construct the island of Catan using the 19 terrain 
+  - catan p.2 `Game Rules > ConsTruCTinG The island > Starting Se` First, assemble the frame as shown. Second, create Catan by placing the 19 terra
+  - catan p.3 `Game Rules > Illustration A` Illustration A Starting Map Begin the game with the resource cards for Beginners
+  - catan p.3 `Game Rules > Resource Production` Resource Production Hills Forest Produce Brick Produces Lumber Fields Produce Gr
+  - catan p.3,4 `Game Rules > seTTinG up The Game` seTTinG up The Game You receive resources Y for each terrain hex around your sta
+  - catan p.4 `Game Rules > Turn overview` Turn overview Unless you’re using the Starting Set-Up for Experienced Players, t
+  - catan p.4 `Game Rules > Turn overview > The Turn in Detail` The Turn in Detail 1. Resource Production You begin your turn by rolling both di
+  - catan p.4 `Game Rules > seTTinG up The Game > 3. Build Y > a)` a) Road Y Requires: Brick & Lumber A new road must always connect to 1 of your e
+  - catan p.4 `Game Rules > seTTinG up The Game > 2. Trade Y` 2. Trade Y Afterwards, you may trade freely (using either or both types of trade
+  - catan p.4 `Game Rules > seTTinG up The Game > 3. Build Y` 3. Build Y Now you can build. Through building, you can increase your victory po
+  - catan p.4 `Game Rules > seTTinG up The Game > 2. Trade Y > b)` b) Maritime Trade Y You can also trade without the other players! During your tu
+  - catan p.5,6 `Game Rules > endinG The Game` endinG The Game If you have 10 or more victory points during your turn , the gam
+  - catan p.5 `Game Rules > Turn overview > 3. Build Y > b) Settl` b) Settlement Y Requires: Brick, Lumber, Wool, & Grain Take special note of the 
+
+## Dominion (base `dominion`)
+
+### setup: truth pages [4, 5]
+
+- **+** `plan` "як почати гру / перші кроки: покроково розпиши, як почати гру" -> route `setup`, general=False, seeds=3, setup_missing=False
+  - dominion p.4,5 `the Supply` the Supply Trash pile each player starts with 10 cards: Each player starts the g
+  - dominion p.5 `the Supply > KINGDOM CARDS` KINGDOM CARDS In addition to the Trash, Treasure, Victory, and Curse cards that 
+  - dominion p.6 `the Supply > STARTING PLAYER` STARTING PLAYER Randomly determine the starting player. When playing multiple ga
+  - dominion p.6 `the Supply > TURN OVERVIEW` TURN OVERVIEW Each turn has three phases (A, B, and C) in the order shown: A) Ac
+  - dominion p.6 `the Supply > ACTION PHASE` ACTION PHASE In the Action phase, the player may play one Action card. Action ca
+  - dominion p.7 `the Supply > ACTION PHASE > Common terms used on t` “Set Aside” – when a player sets aside a card, he places it face-up on the table
+  - dominion p.7 `the Supply > ACTION PHASE > Common terms used on t` "Discard" – unless otherwise specified, discarded cards are from the player’s ha
+  - dominion p.7 `the Supply > BUY PHASE` BUY PHASE In the Buy phase, the player can gain one card from the Supply by payi
+  - dominion p.8 `the Supply > CLEAN-UP PHASE` The player with the most victory points wins. If the highest scores are tied at 
+  - dominion p.8 `the Supply > CLEAN-UP PHASE` CLEAN-UP PHASE All cards gained this turn should already be in the player’s Disc
+  - dominion p.8 `the Supply > BUY PHASE` If the player has multiple Buys, he combines Treasure cards and any coins availa
+- **+** `routing` "як почати гру / перші кроки: покроково розпиши, як почати гру" -> route `setup`, general=False, seeds=3, setup_missing=False
+  - dominion p.4,5 `the Supply` the Supply Trash pile each player starts with 10 cards: Each player starts the g
+  - dominion p.5 `the Supply > KINGDOM CARDS` KINGDOM CARDS In addition to the Trash, Treasure, Victory, and Curse cards that 
+  - dominion p.6 `the Supply > STARTING PLAYER` STARTING PLAYER Randomly determine the starting player. When playing multiple ga
+  - dominion p.6 `the Supply > TURN OVERVIEW` TURN OVERVIEW Each turn has three phases (A, B, and C) in the order shown: A) Ac
+  - dominion p.6 `the Supply > ACTION PHASE` ACTION PHASE In the Action phase, the player may play one Action card. Action ca
+  - dominion p.7 `the Supply > ACTION PHASE > Common terms used on t` “Set Aside” – when a player sets aside a card, he places it face-up on the table
+  - dominion p.7 `the Supply > ACTION PHASE > Common terms used on t` "Discard" – unless otherwise specified, discarded cards are from the player’s ha
+  - dominion p.7 `the Supply > BUY PHASE` BUY PHASE In the Buy phase, the player can gain one card from the Supply by payi
+  - dominion p.8 `the Supply > CLEAN-UP PHASE` The player with the most victory points wins. If the highest scores are tied at 
+  - dominion p.8 `the Supply > CLEAN-UP PHASE` CLEAN-UP PHASE All cards gained this turn should already be in the player’s Disc
+  - dominion p.8 `the Supply > BUY PHASE` If the player has multiple Buys, he combines Treasure cards and any coins availa
+- **+** `plan` "how do I set up the game" -> route `setup`, general=False, seeds=3, setup_missing=False
+  - dominion p.4,5 `the Supply` the Supply Trash pile each player starts with 10 cards: Each player starts the g
+  - dominion p.5 `the Supply > KINGDOM CARDS` KINGDOM CARDS In addition to the Trash, Treasure, Victory, and Curse cards that 
+  - dominion p.6 `the Supply > STARTING PLAYER` STARTING PLAYER Randomly determine the starting player. When playing multiple ga
+  - dominion p.6,7 `the Supply > ACTION PHASE > Common terms used on t` Common terms used on the Action cards: "+X Card(s)" – the player immediately dra
+  - dominion p.6 `the Supply > TURN OVERVIEW` TURN OVERVIEW Each turn has three phases (A, B, and C) in the order shown: A) Ac
+  - dominion p.7 `the Supply > ACTION PHASE > Common terms used on t` “Set Aside” – when a player sets aside a card, he places it face-up on the table
+  - dominion p.7 `the Supply > ACTION PHASE > Common terms used on t` "Discard" – unless otherwise specified, discarded cards are from the player’s ha
+  - dominion p.7 `the Supply > BUY PHASE` BUY PHASE In the Buy phase, the player can gain one card from the Supply by payi
+  - dominion p.8 `the Supply > CLEAN-UP PHASE` The player with the most victory points wins. If the highest scores are tied at 
+  - dominion p.8 `the Supply > BUY PHASE` If the player has multiple Buys, he combines Treasure cards and any coins availa
+  - dominion p.8 `the Supply > CLEAN-UP PHASE` CLEAN-UP PHASE All cards gained this turn should already be in the player’s Disc
+  - dominion p.9 `The first few turns - how your first game might go` The first few turns - how your first game might go Shuffle your starting 10 card
+- **+** `routing` "how do I set up the game" -> route `setup`, general=False, seeds=3, setup_missing=False
+  - dominion p.4,5 `the Supply` the Supply Trash pile each player starts with 10 cards: Each player starts the g
+  - dominion p.5 `the Supply > KINGDOM CARDS` KINGDOM CARDS In addition to the Trash, Treasure, Victory, and Curse cards that 
+  - dominion p.6 `the Supply > STARTING PLAYER` STARTING PLAYER Randomly determine the starting player. When playing multiple ga
+  - dominion p.6,7 `the Supply > ACTION PHASE > Common terms used on t` Common terms used on the Action cards: "+X Card(s)" – the player immediately dra
+  - dominion p.6 `the Supply > TURN OVERVIEW` TURN OVERVIEW Each turn has three phases (A, B, and C) in the order shown: A) Ac
+  - dominion p.7 `the Supply > ACTION PHASE > Common terms used on t` “Set Aside” – when a player sets aside a card, he places it face-up on the table
+  - dominion p.7 `the Supply > ACTION PHASE > Common terms used on t` "Discard" – unless otherwise specified, discarded cards are from the player’s ha
+  - dominion p.7 `the Supply > BUY PHASE` BUY PHASE In the Buy phase, the player can gain one card from the Supply by payi
+  - dominion p.8 `the Supply > CLEAN-UP PHASE` The player with the most victory points wins. If the highest scores are tied at 
+  - dominion p.8 `the Supply > BUY PHASE` If the player has multiple Buys, he combines Treasure cards and any coins availa
+  - dominion p.8 `the Supply > CLEAN-UP PHASE` CLEAN-UP PHASE All cards gained this turn should already be in the player’s Disc
+  - dominion p.9 `The first few turns - how your first game might go` The first few turns - how your first game might go Shuffle your starting 10 card
+- **+** `plan` "розпиши підготовку покроково" -> route `setup`, general=False, seeds=3, setup_missing=False
+  - dominion p.4,5 `the Supply` the Supply Trash pile each player starts with 10 cards: Each player starts the g
+  - dominion p.5 `the Supply > KINGDOM CARDS` KINGDOM CARDS In addition to the Trash, Treasure, Victory, and Curse cards that 
+  - dominion p.6 `the Supply > TURN OVERVIEW` TURN OVERVIEW Each turn has three phases (A, B, and C) in the order shown: A) Ac
+  - dominion p.6 `the Supply > STARTING PLAYER` STARTING PLAYER Randomly determine the starting player. When playing multiple ga
+  - dominion p.6 `the Supply > ACTION PHASE` ACTION PHASE In the Action phase, the player may play one Action card. Action ca
+  - dominion p.7 `the Supply > ACTION PHASE > Common terms used on t` “Set Aside” – when a player sets aside a card, he places it face-up on the table
+  - dominion p.7 `the Supply > ACTION PHASE > Common terms used on t` "Discard" – unless otherwise specified, discarded cards are from the player’s ha
+  - dominion p.7 `the Supply > BUY PHASE` BUY PHASE In the Buy phase, the player can gain one card from the Supply by payi
+  - dominion p.8 `the Supply > CLEAN-UP PHASE` The player with the most victory points wins. If the highest scores are tied at 
+  - dominion p.8 `the Supply > CLEAN-UP PHASE` CLEAN-UP PHASE All cards gained this turn should already be in the player’s Disc
+  - dominion p.8 `the Supply > BUY PHASE` If the player has multiple Buys, he combines Treasure cards and any coins availa
+- **+** `routing` "розпиши підготовку покроково" -> route `setup`, general=False, seeds=3, setup_missing=False
+  - dominion p.4,5 `the Supply` the Supply Trash pile each player starts with 10 cards: Each player starts the g
+  - dominion p.5 `the Supply > KINGDOM CARDS` KINGDOM CARDS In addition to the Trash, Treasure, Victory, and Curse cards that 
+  - dominion p.6 `the Supply > TURN OVERVIEW` TURN OVERVIEW Each turn has three phases (A, B, and C) in the order shown: A) Ac
+  - dominion p.6 `the Supply > STARTING PLAYER` STARTING PLAYER Randomly determine the starting player. When playing multiple ga
+  - dominion p.6 `the Supply > ACTION PHASE` ACTION PHASE In the Action phase, the player may play one Action card. Action ca
+  - dominion p.7 `the Supply > ACTION PHASE > Common terms used on t` “Set Aside” – when a player sets aside a card, he places it face-up on the table
+  - dominion p.7 `the Supply > ACTION PHASE > Common terms used on t` "Discard" – unless otherwise specified, discarded cards are from the player’s ha
+  - dominion p.7 `the Supply > BUY PHASE` BUY PHASE In the Buy phase, the player can gain one card from the Supply by payi
+  - dominion p.8 `the Supply > CLEAN-UP PHASE` The player with the most victory points wins. If the highest scores are tied at 
+  - dominion p.8 `the Supply > CLEAN-UP PHASE` CLEAN-UP PHASE All cards gained this turn should already be in the player’s Disc
+  - dominion p.8 `the Supply > BUY PHASE` If the player has multiple Buys, he combines Treasure cards and any coins availa
+
+### turn: truth pages [6, 7, 8]
+
+- **+** `plan` "що робити у свій хід" -> route `turn`, general=False, seeds=0, setup_missing=False
+  - dominion p.4,5 `the Supply` the Supply Trash pile each player starts with 10 cards: Each player starts the g
+  - dominion p.5 `the Supply > KINGDOM CARDS` KINGDOM CARDS In addition to the Trash, Treasure, Victory, and Curse cards that 
+  - dominion p.6 `the Supply > TURN OVERVIEW` TURN OVERVIEW Each turn has three phases (A, B, and C) in the order shown: A) Ac
+  - dominion p.6 `the Supply > ACTION PHASE` ACTION PHASE In the Action phase, the player may play one Action card. Action ca
+  - dominion p.6 `the Supply > ACTION PHASE` The Action phase ends when the player cannot or chooses not to play any more Act
+  - dominion p.6 `the Supply > STARTING PLAYER` STARTING PLAYER Randomly determine the starting player. When playing multiple ga
+  - dominion p.7 `the Supply > BUY PHASE` BUY PHASE In the Buy phase, the player can gain one card from the Supply by payi
+  - dominion p.9 `The first few turns - how your first game might go` The first few turns - how your first game might go Shuffle your starting 10 card
+  - dominion p.9 `The first few turns - how your first game might go` 1st turn As you have no action cards to start the game, you skip the action phas
+  - dominion p.10 `The first few turns - how your first game might go` After your opponents complete their turns, it is your 2nd turn. Again, you have 
+  - dominion p.12 `The first few turns - how your first game might go` At the end of a player’s turn, he places all the cards he played and those still
+  - dominion p.14,15 `The first few turns - how your first game might go` Mine – Generally, you can trash a Copper card and gain a Silver, or trash a Silv
+- **+** `routing` "що робити у свій хід" -> route `turn`, general=False, seeds=0, setup_missing=False
+  - dominion p.4,5 `the Supply` the Supply Trash pile each player starts with 10 cards: Each player starts the g
+  - dominion p.5 `the Supply > KINGDOM CARDS` KINGDOM CARDS In addition to the Trash, Treasure, Victory, and Curse cards that 
+  - dominion p.6 `the Supply > TURN OVERVIEW` TURN OVERVIEW Each turn has three phases (A, B, and C) in the order shown: A) Ac
+  - dominion p.6 `the Supply > ACTION PHASE` ACTION PHASE In the Action phase, the player may play one Action card. Action ca
+  - dominion p.6 `the Supply > ACTION PHASE` The Action phase ends when the player cannot or chooses not to play any more Act
+  - dominion p.6 `the Supply > STARTING PLAYER` STARTING PLAYER Randomly determine the starting player. When playing multiple ga
+  - dominion p.7 `the Supply > BUY PHASE` BUY PHASE In the Buy phase, the player can gain one card from the Supply by payi
+  - dominion p.9 `The first few turns - how your first game might go` The first few turns - how your first game might go Shuffle your starting 10 card
+  - dominion p.9 `The first few turns - how your first game might go` 1st turn As you have no action cards to start the game, you skip the action phas
+  - dominion p.10 `The first few turns - how your first game might go` After your opponents complete their turns, it is your 2nd turn. Again, you have 
+  - dominion p.12 `The first few turns - how your first game might go` At the end of a player’s turn, he places all the cards he played and those still
+  - dominion p.14,15 `The first few turns - how your first game might go` Mine – Generally, you can trash a Copper card and gain a Silver, or trash a Silv
+- **+** `plan` "what do I do on my turn" -> route `turn`, general=False, seeds=0, setup_missing=False
+  - dominion p.6 `the Supply > TURN OVERVIEW` TURN OVERVIEW Each turn has three phases (A, B, and C) in the order shown: A) Ac
+  - dominion p.6 `the Supply > ACTION PHASE` ACTION PHASE In the Action phase, the player may play one Action card. Action ca
+  - dominion p.6 `the Supply > ACTION PHASE` The Action phase ends when the player cannot or chooses not to play any more Act
+  - dominion p.6,7 `the Supply > ACTION PHASE > Common terms used on t` Common terms used on the Action cards: "+X Card(s)" – the player immediately dra
+  - dominion p.7 `the Supply > BUY PHASE` BUY PHASE In the Buy phase, the player can gain one card from the Supply by payi
+  - dominion p.9 `The first few turns - how your first game might go` The first few turns - how your first game might go Shuffle your starting 10 card
+  - dominion p.9 `The first few turns - how your first game might go` 1st turn As you have no action cards to start the game, you skip the action phas
+  - dominion p.10,11 `The first few turns - how your first game might go` 3rd turn After your opponents complete their turns, you begin your 3rd turn with
+  - dominion p.10 `The first few turns - how your first game might go` After your opponents complete their turns, it is your 2nd turn. Again, you have 
+  - dominion p.13 `The first few turns - how your first game might go` Chancellor – You must resolve the Chancellor (decide whether or not to discard y
+  - dominion p.14,15 `The first few turns - how your first game might go` Mine – Generally, you can trash a Copper card and gain a Silver, or trash a Silv
+- **+** `routing` "what do I do on my turn" -> route `turn`, general=False, seeds=0, setup_missing=False
+  - dominion p.6 `the Supply > TURN OVERVIEW` TURN OVERVIEW Each turn has three phases (A, B, and C) in the order shown: A) Ac
+  - dominion p.6 `the Supply > ACTION PHASE` ACTION PHASE In the Action phase, the player may play one Action card. Action ca
+  - dominion p.6 `the Supply > ACTION PHASE` The Action phase ends when the player cannot or chooses not to play any more Act
+  - dominion p.6,7 `the Supply > ACTION PHASE > Common terms used on t` Common terms used on the Action cards: "+X Card(s)" – the player immediately dra
+  - dominion p.7 `the Supply > BUY PHASE` BUY PHASE In the Buy phase, the player can gain one card from the Supply by payi
+  - dominion p.9 `The first few turns - how your first game might go` The first few turns - how your first game might go Shuffle your starting 10 card
+  - dominion p.9 `The first few turns - how your first game might go` 1st turn As you have no action cards to start the game, you skip the action phas
+  - dominion p.10,11 `The first few turns - how your first game might go` 3rd turn After your opponents complete their turns, you begin your 3rd turn with
+  - dominion p.10 `The first few turns - how your first game might go` After your opponents complete their turns, it is your 2nd turn. Again, you have 
+  - dominion p.13 `The first few turns - how your first game might go` Chancellor – You must resolve the Chancellor (decide whether or not to discard y
+  - dominion p.14,15 `The first few turns - how your first game might go` Mine – Generally, you can trash a Copper card and gain a Silver, or trash a Silv
+- **+** `plan` "розпиши, з чого складається хід гравця" -> route `turn`, general=False, seeds=0, setup_missing=False
+  - dominion p.6 `the Supply > TURN OVERVIEW` TURN OVERVIEW Each turn has three phases (A, B, and C) in the order shown: A) Ac
+  - dominion p.6 `the Supply > ACTION PHASE` ACTION PHASE In the Action phase, the player may play one Action card. Action ca
+  - dominion p.6 `the Supply > STARTING PLAYER` STARTING PLAYER Randomly determine the starting player. When playing multiple ga
+  - dominion p.6,7 `the Supply > ACTION PHASE > Common terms used on t` Common terms used on the Action cards: "+X Card(s)" – the player immediately dra
+  - dominion p.7 `the Supply > BUY PHASE` BUY PHASE In the Buy phase, the player can gain one card from the Supply by payi
+  - dominion p.8 `the Supply > CLEAN-UP PHASE` CLEAN-UP PHASE All cards gained this turn should already be in the player’s Disc
+  - dominion p.8 `the Supply > CLEAN-UP PHASE` The player with the most victory points wins. If the highest scores are tied at 
+  - dominion p.9 `The first few turns - how your first game might go` The first few turns - how your first game might go Shuffle your starting 10 card
+  - dominion p.11,12 `The first few turns - how your first game might go` SAMPLE ACTION CARD Name of card Draw another card immediately Lets you play anot
+  - dominion p.12 `The first few turns - how your first game might go` At the end of a player’s turn, he places all the cards he played and those still
+  - dominion p.15 `The first few turns - how your first game might go` Thief – A player with just one card left reveals that last card and then shuffle
+- **+** `routing` "розпиши, з чого складається хід гравця" -> route `turn`, general=False, seeds=0, setup_missing=False
+  - dominion p.6 `the Supply > TURN OVERVIEW` TURN OVERVIEW Each turn has three phases (A, B, and C) in the order shown: A) Ac
+  - dominion p.6 `the Supply > ACTION PHASE` ACTION PHASE In the Action phase, the player may play one Action card. Action ca
+  - dominion p.6 `the Supply > STARTING PLAYER` STARTING PLAYER Randomly determine the starting player. When playing multiple ga
+  - dominion p.6,7 `the Supply > ACTION PHASE > Common terms used on t` Common terms used on the Action cards: "+X Card(s)" – the player immediately dra
+  - dominion p.7 `the Supply > BUY PHASE` BUY PHASE In the Buy phase, the player can gain one card from the Supply by payi
+  - dominion p.8 `the Supply > CLEAN-UP PHASE` CLEAN-UP PHASE All cards gained this turn should already be in the player’s Disc
+  - dominion p.8 `the Supply > CLEAN-UP PHASE` The player with the most victory points wins. If the highest scores are tied at 
+  - dominion p.9 `The first few turns - how your first game might go` The first few turns - how your first game might go Shuffle your starting 10 card
+  - dominion p.11,12 `The first few turns - how your first game might go` SAMPLE ACTION CARD Name of card Draw another card immediately Lets you play anot
+  - dominion p.12 `The first few turns - how your first game might go` At the end of a player’s turn, he places all the cards he played and those still
+  - dominion p.15 `The first few turns - how your first game might go` Thief – A player with just one card left reveals that last card and then shuffle
+
+## Pandemic (base `pandemic`)
+
+### setup: truth pages [2, 3]
+
+- **+** `plan` "як почати гру / перші кроки: покроково розпиши, як почати гру" -> route `setup`, general=False, seeds=2, setup_missing=False
+  - pandemic p.2 `SETUP` SETUP Research stations Set out the board and pieces 1 Place the board within ea
+  - pandemic p.3 `SETUP > Infection Rate Marker` Infection Rate Marker 3 6 Stack Shuffle Use 4 Epidemic cards the Standard game. 
+  - pandemic p.3 `Place infection rate marker 3 and infect 9 cities ` Begin play The players look at the City cards they have in their hand. The playe
+  - pandemic p.4,5 `Place infection rate marker 3 and infect 9 cities ` Discover a Cure At any research station, discard 5 City cards of the same color 
+  - pandemic p.4 `Place infection rate marker 3 and infect 9 cities ` OTHER ACTIONS Build a Research Station Discard the City card that matches the ci
+  - pandemic p.4 `Place infection rate marker 3 and infect 9 cities ` ACTIONS You may do up to 4 actions each turn. Select any combination of the acti
+  - pandemic p.5 `Place infection rate marker 3 and infect 9 cities ` George tells Anna that he has the Chennai City card in his hand and offers to le
+  - pandemic p.6 `Place infection rate marker 3 and infect 9 cities ` If you cannot place the number of cubes actually needed on the board , because t
+  - pandemic p.6 `Place infection rate marker 3 and infect 9 cities ` DRA W CARDS After doing 4 actions, draw the top 2 cards together from the Player
+  - pandemic p.7 `Place infection rate marker 3 and infect 9 cities ` PLAY ER C ARDS When p laying the Introductory game (4 Epidemic cards), p lace yo
+  - pandemic p.7 `Place infection rate marker 3 and infect 9 cities ` TURN END OUTBREAKS When a disease outbreak occurs, move the outbreaks marker for
+  - pandemic p.7 `Place infection rate marker 3 and infect 9 cities ` Anna moves the outbreaks marker forward 1 more spa ce. S he places 1 black cube 
+- **+** `routing` "як почати гру / перші кроки: покроково розпиши, як почати гру" -> route `setup`, general=False, seeds=2, setup_missing=False
+  - pandemic p.2 `SETUP` SETUP Research stations Set out the board and pieces 1 Place the board within ea
+  - pandemic p.3 `SETUP > Infection Rate Marker` Infection Rate Marker 3 6 Stack Shuffle Use 4 Epidemic cards the Standard game. 
+  - pandemic p.3 `Place infection rate marker 3 and infect 9 cities ` Begin play The players look at the City cards they have in their hand. The playe
+  - pandemic p.4,5 `Place infection rate marker 3 and infect 9 cities ` Discover a Cure At any research station, discard 5 City cards of the same color 
+  - pandemic p.4 `Place infection rate marker 3 and infect 9 cities ` OTHER ACTIONS Build a Research Station Discard the City card that matches the ci
+  - pandemic p.4 `Place infection rate marker 3 and infect 9 cities ` ACTIONS You may do up to 4 actions each turn. Select any combination of the acti
+  - pandemic p.5 `Place infection rate marker 3 and infect 9 cities ` George tells Anna that he has the Chennai City card in his hand and offers to le
+  - pandemic p.6 `Place infection rate marker 3 and infect 9 cities ` If you cannot place the number of cubes actually needed on the board , because t
+  - pandemic p.6 `Place infection rate marker 3 and infect 9 cities ` DRA W CARDS After doing 4 actions, draw the top 2 cards together from the Player
+  - pandemic p.7 `Place infection rate marker 3 and infect 9 cities ` PLAY ER C ARDS When p laying the Introductory game (4 Epidemic cards), p lace yo
+  - pandemic p.7 `Place infection rate marker 3 and infect 9 cities ` TURN END OUTBREAKS When a disease outbreak occurs, move the outbreaks marker for
+  - pandemic p.7 `Place infection rate marker 3 and infect 9 cities ` Anna moves the outbreaks marker forward 1 more spa ce. S he places 1 black cube 
+- **+** `plan` "how do I set up the game" -> route `setup`, general=False, seeds=2, setup_missing=False
+  - pandemic p.2 `SETUP` SETUP Research stations Set out the board and pieces 1 Place the board within ea
+  - pandemic p.3 `SETUP > Infection Rate Marker` Infection Rate Marker 3 6 Stack Shuffle Use 4 Epidemic cards the Standard game. 
+  - pandemic p.3 `Place infection rate marker 3 and infect 9 cities ` Begin play The players look at the City cards they have in their hand. The playe
+  - pandemic p.4 `Place infection rate marker 3 and infect 9 cities ` OTHER ACTIONS Build a Research Station Discard the City card that matches the ci
+  - pandemic p.4,5 `Place infection rate marker 3 and infect 9 cities ` Discover a Cure At any research station, discard 5 City cards of the same color 
+  - pandemic p.4 `Place infection rate marker 3 and infect 9 cities ` ACTIONS You may do up to 4 actions each turn. Select any combination of the acti
+  - pandemic p.4 `Place infection rate marker 3 and infect 9 cities ` MOVEMENT ACTIONS Drive / Ferry Move to a city connected by a white line to the o
+  - pandemic p.4 `Place infection rate marker 3 and infect 9 cities ` Share Knowledge If more than 6 research stations were supplied, set any extra as
+  - pandemic p.6 `Place infection rate marker 3 and infect 9 cities ` If you cannot place the number of cubes actually needed on the board , because t
+  - pandemic p.6 `Place infection rate marker 3 and infect 9 cities ` INFECTIONS Flip over as many Infection cards from the top of the Infection Deck 
+  - pandemic p.7 `Place infection rate marker 3 and infect 9 cities ` TURN END OUTBREAKS When a disease outbreak occurs, move the outbreaks marker for
+  - pandemic p.7 `Place infection rate marker 3 and infect 9 cities ` PLAY ER C ARDS When p laying the Introductory game (4 Epidemic cards), p lace yo
+- **+** `routing` "how do I set up the game" -> route `setup`, general=False, seeds=2, setup_missing=False
+  - pandemic p.2 `SETUP` SETUP Research stations Set out the board and pieces 1 Place the board within ea
+  - pandemic p.3 `SETUP > Infection Rate Marker` Infection Rate Marker 3 6 Stack Shuffle Use 4 Epidemic cards the Standard game. 
+  - pandemic p.3 `Place infection rate marker 3 and infect 9 cities ` Begin play The players look at the City cards they have in their hand. The playe
+  - pandemic p.4 `Place infection rate marker 3 and infect 9 cities ` OTHER ACTIONS Build a Research Station Discard the City card that matches the ci
+  - pandemic p.4,5 `Place infection rate marker 3 and infect 9 cities ` Discover a Cure At any research station, discard 5 City cards of the same color 
+  - pandemic p.4 `Place infection rate marker 3 and infect 9 cities ` ACTIONS You may do up to 4 actions each turn. Select any combination of the acti
+  - pandemic p.4 `Place infection rate marker 3 and infect 9 cities ` MOVEMENT ACTIONS Drive / Ferry Move to a city connected by a white line to the o
+  - pandemic p.4 `Place infection rate marker 3 and infect 9 cities ` Share Knowledge If more than 6 research stations were supplied, set any extra as
+  - pandemic p.6 `Place infection rate marker 3 and infect 9 cities ` If you cannot place the number of cubes actually needed on the board , because t
+  - pandemic p.6 `Place infection rate marker 3 and infect 9 cities ` INFECTIONS Flip over as many Infection cards from the top of the Infection Deck 
+  - pandemic p.7 `Place infection rate marker 3 and infect 9 cities ` TURN END OUTBREAKS When a disease outbreak occurs, move the outbreaks marker for
+  - pandemic p.7 `Place infection rate marker 3 and infect 9 cities ` PLAY ER C ARDS When p laying the Introductory game (4 Epidemic cards), p lace yo
+- **+** `plan` "розпиши підготовку покроково" -> route `setup`, general=False, seeds=2, setup_missing=False
+  - pandemic p.1 `` by Matt Leacock Do you have what it takes to save humanity? As skilled members o
+  - pandemic p.2 `SETUP` SETUP Research stations Set out the board and pieces 1 Place the board within ea
+  - pandemic p.3 `SETUP > Infection Rate Marker` Infection Rate Marker 3 6 Stack Shuffle Use 4 Epidemic cards the Standard game. 
+  - pandemic p.3 `Place infection rate marker 3 and infect 9 cities ` Begin play The players look at the City cards they have in their hand. The playe
+  - pandemic p.4 `Place infection rate marker 3 and infect 9 cities ` OTHER ACTIONS Build a Research Station Discard the City card that matches the ci
+  - pandemic p.5 `Place infection rate marker 3 and infect 9 cities ` George tells Anna that he has the Chennai City card in his hand and offers to le
+  - pandemic p.6 `Place infection rate marker 3 and infect 9 cities ` DRA W CARDS After doing 4 actions, draw the top 2 cards together from the Player
+  - pandemic p.6 `Place infection rate marker 3 and infect 9 cities ` If you cannot place the number of cubes actually needed on the board , because t
+  - pandemic p.7 `Place infection rate marker 3 and infect 9 cities ` TURN END OUTBREAKS When a disease outbreak occurs, move the outbreaks marker for
+  - pandemic p.7 `Place infection rate marker 3 and infect 9 cities ` PLAY ER C ARDS When p laying the Introductory game (4 Epidemic cards), p lace yo
+  - pandemic p.8 `Place infection rate marker 3 and infect 9 cities ` ROLES Each player has a role with special abilities to improve your team’s chanc
+  - pandemic p.8 `Place infection rate marker 3 and infect 9 cities ` D ISPATCHER DISPATCHER O PERATIONS EXPERT OPERATIONS EXPERT The Operations Exper
+- **+** `routing` "розпиши підготовку покроково" -> route `setup`, general=False, seeds=2, setup_missing=False
+  - pandemic p.1 `` by Matt Leacock Do you have what it takes to save humanity? As skilled members o
+  - pandemic p.2 `SETUP` SETUP Research stations Set out the board and pieces 1 Place the board within ea
+  - pandemic p.3 `SETUP > Infection Rate Marker` Infection Rate Marker 3 6 Stack Shuffle Use 4 Epidemic cards the Standard game. 
+  - pandemic p.3 `Place infection rate marker 3 and infect 9 cities ` Begin play The players look at the City cards they have in their hand. The playe
+  - pandemic p.4 `Place infection rate marker 3 and infect 9 cities ` OTHER ACTIONS Build a Research Station Discard the City card that matches the ci
+  - pandemic p.5 `Place infection rate marker 3 and infect 9 cities ` George tells Anna that he has the Chennai City card in his hand and offers to le
+  - pandemic p.6 `Place infection rate marker 3 and infect 9 cities ` DRA W CARDS After doing 4 actions, draw the top 2 cards together from the Player
+  - pandemic p.6 `Place infection rate marker 3 and infect 9 cities ` If you cannot place the number of cubes actually needed on the board , because t
+  - pandemic p.7 `Place infection rate marker 3 and infect 9 cities ` TURN END OUTBREAKS When a disease outbreak occurs, move the outbreaks marker for
+  - pandemic p.7 `Place infection rate marker 3 and infect 9 cities ` PLAY ER C ARDS When p laying the Introductory game (4 Epidemic cards), p lace yo
+  - pandemic p.8 `Place infection rate marker 3 and infect 9 cities ` ROLES Each player has a role with special abilities to improve your team’s chanc
+  - pandemic p.8 `Place infection rate marker 3 and infect 9 cities ` D ISPATCHER DISPATCHER O PERATIONS EXPERT OPERATIONS EXPERT The Operations Exper
+
+### turn: truth pages [3, 4, 5]
+
+- **+** `plan` "що робити у свій хід" -> route `turn`, general=False, seeds=0, setup_missing=False
+  - pandemic p.3 `Place infection rate marker 3 and infect 9 cities ` Begin play The players look at the City cards they have in their hand. The playe
+  - pandemic p.4 `Place infection rate marker 3 and infect 9 cities ` ACTIONS You may do up to 4 actions each turn. Select any combination of the acti
+  - pandemic p.4 `Place infection rate marker 3 and infect 9 cities ` OTHER ACTIONS Build a Research Station Discard the City card that matches the ci
+  - pandemic p.4 `Place infection rate marker 3 and infect 9 cities ` CITY give the City card that matches the city you are in to another player, or t
+  - pandemic p.4 `Place infection rate marker 3 and infect 9 cities ` MOVEMENT ACTIONS Drive / Ferry Move to a city connected by a white line to the o
+  - pandemic p.5 `Place infection rate marker 3 and infect 9 cities ` George tells Anna that he has the Chennai City card in his hand and offers to le
+  - pandemic p.6 `Place infection rate marker 3 and infect 9 cities ` DRA W CARDS After doing 4 actions, draw the top 2 cards together from the Player
+  - pandemic p.6 `Place infection rate marker 3 and infect 9 cities ` HAND LIMIT If you ever have more than 7 cards in hand (after first resolving any
+  - pandemic p.7 `Place infection rate marker 3 and infect 9 cities ` TURN END OUTBREAKS When a disease outbreak occurs, move the outbreaks marker for
+  - pandemic p.7 `Place infection rate marker 3 and infect 9 cities ` Anna moves the outbreaks marker forward 1 more spa ce. S he places 1 black cube 
+  - pandemic p.7 `Place infection rate marker 3 and infect 9 cities ` EVENT CARDS During a turn, any player may play Event cards. Playing an Event car
+  - pandemic p.7 `Place infection rate marker 3 and infect 9 cities ` PLAY ER C ARDS When p laying the Introductory game (4 Epidemic cards), p lace yo
+  - pandemic p.8 `Place infection rate marker 3 and infect 9 cities ` D ISPATCHER DISPATCHER O PERATIONS EXPERT OPERATIONS EXPERT The Operations Exper
+  - pandemic p.8 `Place infection rate marker 3 and infect 9 cities ` ROLES Each player has a role with special abilities to improve your team’s chanc
+- **+** `routing` "що робити у свій хід" -> route `turn`, general=False, seeds=0, setup_missing=False
+  - pandemic p.3 `Place infection rate marker 3 and infect 9 cities ` Begin play The players look at the City cards they have in their hand. The playe
+  - pandemic p.4 `Place infection rate marker 3 and infect 9 cities ` ACTIONS You may do up to 4 actions each turn. Select any combination of the acti
+  - pandemic p.4 `Place infection rate marker 3 and infect 9 cities ` OTHER ACTIONS Build a Research Station Discard the City card that matches the ci
+  - pandemic p.4 `Place infection rate marker 3 and infect 9 cities ` CITY give the City card that matches the city you are in to another player, or t
+  - pandemic p.4 `Place infection rate marker 3 and infect 9 cities ` MOVEMENT ACTIONS Drive / Ferry Move to a city connected by a white line to the o
+  - pandemic p.5 `Place infection rate marker 3 and infect 9 cities ` George tells Anna that he has the Chennai City card in his hand and offers to le
+  - pandemic p.6 `Place infection rate marker 3 and infect 9 cities ` DRA W CARDS After doing 4 actions, draw the top 2 cards together from the Player
+  - pandemic p.6 `Place infection rate marker 3 and infect 9 cities ` HAND LIMIT If you ever have more than 7 cards in hand (after first resolving any
+  - pandemic p.7 `Place infection rate marker 3 and infect 9 cities ` TURN END OUTBREAKS When a disease outbreak occurs, move the outbreaks marker for
+  - pandemic p.7 `Place infection rate marker 3 and infect 9 cities ` Anna moves the outbreaks marker forward 1 more spa ce. S he places 1 black cube 
+  - pandemic p.7 `Place infection rate marker 3 and infect 9 cities ` EVENT CARDS During a turn, any player may play Event cards. Playing an Event car
+  - pandemic p.7 `Place infection rate marker 3 and infect 9 cities ` PLAY ER C ARDS When p laying the Introductory game (4 Epidemic cards), p lace yo
+  - pandemic p.8 `Place infection rate marker 3 and infect 9 cities ` D ISPATCHER DISPATCHER O PERATIONS EXPERT OPERATIONS EXPERT The Operations Exper
+  - pandemic p.8 `Place infection rate marker 3 and infect 9 cities ` ROLES Each player has a role with special abilities to improve your team’s chanc
+- **+** `plan` "what do I do on my turn" -> route `turn`, general=False, seeds=0, setup_missing=False
+  - pandemic p.3 `Place infection rate marker 3 and infect 9 cities ` Begin play The players look at the City cards they have in their hand. The playe
+  - pandemic p.4 `Place infection rate marker 3 and infect 9 cities ` ACTIONS You may do up to 4 actions each turn. Select any combination of the acti
+  - pandemic p.4,5 `Place infection rate marker 3 and infect 9 cities ` Discover a Cure At any research station, discard 5 City cards of the same color 
+  - pandemic p.5 `Place infection rate marker 3 and infect 9 cities ` George tells Anna that he has the Chennai City card in his hand and offers to le
+  - pandemic p.6 `Place infection rate marker 3 and infect 9 cities ` If you cannot place the number of cubes actually needed on the board , because t
+  - pandemic p.6 `Place infection rate marker 3 and infect 9 cities ` DRA W CARDS After doing 4 actions, draw the top 2 cards together from the Player
+  - pandemic p.7 `Place infection rate marker 3 and infect 9 cities ` TURN END OUTBREAKS When a disease outbreak occurs, move the outbreaks marker for
+  - pandemic p.7 `Place infection rate marker 3 and infect 9 cities ` Anna moves the outbreaks marker forward 1 more spa ce. S he places 1 black cube 
+  - pandemic p.7 `Place infection rate marker 3 and infect 9 cities ` EVENT CARDS During a turn, any player may play Event cards. Playing an Event car
+  - pandemic p.8 `Place infection rate marker 3 and infect 9 cities ` CREDITS Game design: Matt Leacock Artwork: Chris Quilliams COMMONLY OVERLOOKED R
+  - pandemic p.8 `Place infection rate marker 3 and infect 9 cities ` M EDIC MEDIC The Medic removes all cubes, not 1, of the same color when doing th
+  - pandemic p.8 `Place infection rate marker 3 and infect 9 cities ` SCIENTIST The Scientist needs only 4 (not 5) City cards of the same disease colo
+  - pandemic p.8 `Place infection rate marker 3 and infect 9 cities ` QUARANTINE SPECIALIST The Quarantine Specialist prevents both outbreaks and the 
+- **+** `routing` "what do I do on my turn" -> route `turn`, general=False, seeds=0, setup_missing=False
+  - pandemic p.3 `Place infection rate marker 3 and infect 9 cities ` Begin play The players look at the City cards they have in their hand. The playe
+  - pandemic p.4 `Place infection rate marker 3 and infect 9 cities ` ACTIONS You may do up to 4 actions each turn. Select any combination of the acti
+  - pandemic p.4,5 `Place infection rate marker 3 and infect 9 cities ` Discover a Cure At any research station, discard 5 City cards of the same color 
+  - pandemic p.5 `Place infection rate marker 3 and infect 9 cities ` George tells Anna that he has the Chennai City card in his hand and offers to le
+  - pandemic p.6 `Place infection rate marker 3 and infect 9 cities ` If you cannot place the number of cubes actually needed on the board , because t
+  - pandemic p.6 `Place infection rate marker 3 and infect 9 cities ` DRA W CARDS After doing 4 actions, draw the top 2 cards together from the Player
+  - pandemic p.7 `Place infection rate marker 3 and infect 9 cities ` TURN END OUTBREAKS When a disease outbreak occurs, move the outbreaks marker for
+  - pandemic p.7 `Place infection rate marker 3 and infect 9 cities ` Anna moves the outbreaks marker forward 1 more spa ce. S he places 1 black cube 
+  - pandemic p.7 `Place infection rate marker 3 and infect 9 cities ` EVENT CARDS During a turn, any player may play Event cards. Playing an Event car
+  - pandemic p.8 `Place infection rate marker 3 and infect 9 cities ` CREDITS Game design: Matt Leacock Artwork: Chris Quilliams COMMONLY OVERLOOKED R
+  - pandemic p.8 `Place infection rate marker 3 and infect 9 cities ` M EDIC MEDIC The Medic removes all cubes, not 1, of the same color when doing th
+  - pandemic p.8 `Place infection rate marker 3 and infect 9 cities ` SCIENTIST The Scientist needs only 4 (not 5) City cards of the same disease colo
+  - pandemic p.8 `Place infection rate marker 3 and infect 9 cities ` QUARANTINE SPECIALIST The Quarantine Specialist prevents both outbreaks and the 
+- **+** `plan` "розпиши, з чого складається хід гравця" -> route `turn`, general=False, seeds=0, setup_missing=False
+  - pandemic p.3 `Place infection rate marker 3 and infect 9 cities ` Begin play The players look at the City cards they have in their hand. The playe
+  - pandemic p.4 `Place infection rate marker 3 and infect 9 cities ` ACTIONS You may do up to 4 actions each turn. Select any combination of the acti
+  - pandemic p.4,5 `Place infection rate marker 3 and infect 9 cities ` Discover a Cure At any research station, discard 5 City cards of the same color 
+  - pandemic p.4 `Place infection rate marker 3 and infect 9 cities ` MOVEMENT ACTIONS Drive / Ferry Move to a city connected by a white line to the o
+  - pandemic p.5 `Place infection rate marker 3 and infect 9 cities ` George tells Anna that he has the Chennai City card in his hand and offers to le
+  - pandemic p.6 `Place infection rate marker 3 and infect 9 cities ` DRA W CARDS After doing 4 actions, draw the top 2 cards together from the Player
+  - pandemic p.6 `Place infection rate marker 3 and infect 9 cities ` HAND LIMIT If you ever have more than 7 cards in hand (after first resolving any
+  - pandemic p.7 `Place infection rate marker 3 and infect 9 cities ` TURN END OUTBREAKS When a disease outbreak occurs, move the outbreaks marker for
+  - pandemic p.7 `Place infection rate marker 3 and infect 9 cities ` Anna moves the outbreaks marker forward 1 more spa ce. S he places 1 black cube 
+  - pandemic p.7 `Place infection rate marker 3 and infect 9 cities ` EVENT CARDS During a turn, any player may play Event cards. Playing an Event car
+  - pandemic p.7 `Place infection rate marker 3 and infect 9 cities ` PLAY ER C ARDS When p laying the Introductory game (4 Epidemic cards), p lace yo
+  - pandemic p.7 `Place infection rate marker 3 and infect 9 cities ` G AME END The players win as soon as cures to all 4 diseas es are discovered. Th
+  - pandemic p.8 `Place infection rate marker 3 and infect 9 cities ` ROLES Each player has a role with special abilities to improve your team’s chanc
+  - pandemic p.8 `Place infection rate marker 3 and infect 9 cities ` M EDIC MEDIC The Medic removes all cubes, not 1, of the same color when doing th
+- **+** `routing` "розпиши, з чого складається хід гравця" -> route `turn`, general=False, seeds=0, setup_missing=False
+  - pandemic p.3 `Place infection rate marker 3 and infect 9 cities ` Begin play The players look at the City cards they have in their hand. The playe
+  - pandemic p.4 `Place infection rate marker 3 and infect 9 cities ` ACTIONS You may do up to 4 actions each turn. Select any combination of the acti
+  - pandemic p.4,5 `Place infection rate marker 3 and infect 9 cities ` Discover a Cure At any research station, discard 5 City cards of the same color 
+  - pandemic p.4 `Place infection rate marker 3 and infect 9 cities ` MOVEMENT ACTIONS Drive / Ferry Move to a city connected by a white line to the o
+  - pandemic p.5 `Place infection rate marker 3 and infect 9 cities ` George tells Anna that he has the Chennai City card in his hand and offers to le
+  - pandemic p.6 `Place infection rate marker 3 and infect 9 cities ` DRA W CARDS After doing 4 actions, draw the top 2 cards together from the Player
+  - pandemic p.6 `Place infection rate marker 3 and infect 9 cities ` HAND LIMIT If you ever have more than 7 cards in hand (after first resolving any
+  - pandemic p.7 `Place infection rate marker 3 and infect 9 cities ` TURN END OUTBREAKS When a disease outbreak occurs, move the outbreaks marker for
+  - pandemic p.7 `Place infection rate marker 3 and infect 9 cities ` Anna moves the outbreaks marker forward 1 more spa ce. S he places 1 black cube 
+  - pandemic p.7 `Place infection rate marker 3 and infect 9 cities ` EVENT CARDS During a turn, any player may play Event cards. Playing an Event car
+  - pandemic p.7 `Place infection rate marker 3 and infect 9 cities ` PLAY ER C ARDS When p laying the Introductory game (4 Epidemic cards), p lace yo
+  - pandemic p.7 `Place infection rate marker 3 and infect 9 cities ` G AME END The players win as soon as cures to all 4 diseas es are discovered. Th
+  - pandemic p.8 `Place infection rate marker 3 and infect 9 cities ` ROLES Each player has a role with special abilities to improve your team’s chanc
+  - pandemic p.8 `Place infection rate marker 3 and infect 9 cities ` M EDIC MEDIC The Medic removes all cubes, not 1, of the same color when doing th
+
+## Carcassonne (base `carcassonne`)
+
+### setup: truth pages [2]
+
+- **+** `plan` "як почати гру / перші кроки: покроково розпиши, як почати гру" -> route `setup`, general=False, seeds=2, setup_missing=False
+  - carcassonne p.2 `COMPONENTS AND SETUP` COMPONENTS AND SETUP Welcome to the Carcassonne universe! This rule book was con
+  - carcassonne p.2 `COMPONENTS AND SETUP` Finally, we have the meeples. You will find in the box 40 regular meeples , incl
+  - carcassonne p.3 `OVERVIEW AND GOAL OF THE GAME` OVERVIEW AND GOAL OF THE GAME Before diving into the explanation of this game, y
+  - carcassonne p.3 `The roads` The roads 1. Placing a tile You place the tile here. The road and fields continu
+  - carcassonne p.3 `GAMEPLAY` GAMEPLAY A game of Carcassonne is played in clockwise order. Starting with the f
+  - carcassonne p.3,4 `The roads > 3. Scoring a road` 3. Scoring a road When both ends of a road are closed, that road is completed an
+  - carcassonne p.4 `The cities > 3. Scoring a city` 3. Scoring a city Let’s continue our example and assume that a few turns have pa
+  - carcassonne p.4 `The cities` The cities 1. Placing a tile 2. Placing a meeple as a knight Then, you see if th
+  - carcassonne p.5 `Summary > 3. Scoring a feature` 3. Scoring a feature � A road is completed when both ends lead to a village, a c
+  - carcassonne p.5 `Summary` Summary 1. Placing a tile � You must place your drawn tile in such a way that it
+  - carcassonne p.6 `GAME END AND FINAL SCORING` Final scoring - city: Blue scores 3 points for this incomplete city (2 tiles and
+- **+** `routing` "як почати гру / перші кроки: покроково розпиши, як почати гру" -> route `setup`, general=False, seeds=2, setup_missing=False
+  - carcassonne p.2 `COMPONENTS AND SETUP` COMPONENTS AND SETUP Welcome to the Carcassonne universe! This rule book was con
+  - carcassonne p.2 `COMPONENTS AND SETUP` Finally, we have the meeples. You will find in the box 40 regular meeples , incl
+  - carcassonne p.3 `OVERVIEW AND GOAL OF THE GAME` OVERVIEW AND GOAL OF THE GAME Before diving into the explanation of this game, y
+  - carcassonne p.3 `The roads` The roads 1. Placing a tile You place the tile here. The road and fields continu
+  - carcassonne p.3 `GAMEPLAY` GAMEPLAY A game of Carcassonne is played in clockwise order. Starting with the f
+  - carcassonne p.3,4 `The roads > 3. Scoring a road` 3. Scoring a road When both ends of a road are closed, that road is completed an
+  - carcassonne p.4 `The cities > 3. Scoring a city` 3. Scoring a city Let’s continue our example and assume that a few turns have pa
+  - carcassonne p.4 `The cities` The cities 1. Placing a tile 2. Placing a meeple as a knight Then, you see if th
+  - carcassonne p.5 `Summary > 3. Scoring a feature` 3. Scoring a feature � A road is completed when both ends lead to a village, a c
+  - carcassonne p.5 `Summary` Summary 1. Placing a tile � You must place your drawn tile in such a way that it
+  - carcassonne p.6 `GAME END AND FINAL SCORING` Final scoring - city: Blue scores 3 points for this incomplete city (2 tiles and
+- **+** `plan` "how do I set up the game" -> route `setup`, general=False, seeds=2, setup_missing=False
+  - carcassonne p.2 `COMPONENTS AND SETUP` COMPONENTS AND SETUP Welcome to the Carcassonne universe! This rule book was con
+  - carcassonne p.2 `COMPONENTS AND SETUP` Finally, we have the meeples. You will find in the box 40 regular meeples , incl
+  - carcassonne p.2 `` A clever tile-laying game by Klaus-Jürgen Wrede for 2 to 5 players aged 7 and up
+  - carcassonne p.3,4 `The roads > 3. Scoring a road` 3. Scoring a road When both ends of a road are closed, that road is completed an
+  - carcassonne p.3 `OVERVIEW AND GOAL OF THE GAME` OVERVIEW AND GOAL OF THE GAME Before diving into the explanation of this game, y
+  - carcassonne p.3 `The roads` The roads 1. Placing a tile You place the tile here. The road and fields continu
+  - carcassonne p.3 `GAMEPLAY` GAMEPLAY A game of Carcassonne is played in clockwise order. Starting with the f
+  - carcassonne p.4 `The cities` The cities 1. Placing a tile 2. Placing a meeple as a knight Then, you see if th
+  - carcassonne p.4 `The cities > 3. Scoring a city` 3. Scoring a city Let’s continue our example and assume that a few turns have pa
+  - carcassonne p.5 `Summary > 3. Scoring a feature` 3. Scoring a feature � A road is completed when both ends lead to a village, a c
+  - carcassonne p.5 `Summary` Summary 1. Placing a tile � You must place your drawn tile in such a way that it
+  - carcassonne p.6 `GAME END AND FINAL SCORING` GAME END AND FINAL SCORING Sadly, all good things must come to an end, and the s
+- **+** `routing` "how do I set up the game" -> route `setup`, general=False, seeds=2, setup_missing=False
+  - carcassonne p.2 `COMPONENTS AND SETUP` COMPONENTS AND SETUP Welcome to the Carcassonne universe! This rule book was con
+  - carcassonne p.2 `COMPONENTS AND SETUP` Finally, we have the meeples. You will find in the box 40 regular meeples , incl
+  - carcassonne p.2 `` A clever tile-laying game by Klaus-Jürgen Wrede for 2 to 5 players aged 7 and up
+  - carcassonne p.3,4 `The roads > 3. Scoring a road` 3. Scoring a road When both ends of a road are closed, that road is completed an
+  - carcassonne p.3 `OVERVIEW AND GOAL OF THE GAME` OVERVIEW AND GOAL OF THE GAME Before diving into the explanation of this game, y
+  - carcassonne p.3 `The roads` The roads 1. Placing a tile You place the tile here. The road and fields continu
+  - carcassonne p.3 `GAMEPLAY` GAMEPLAY A game of Carcassonne is played in clockwise order. Starting with the f
+  - carcassonne p.4 `The cities` The cities 1. Placing a tile 2. Placing a meeple as a knight Then, you see if th
+  - carcassonne p.4 `The cities > 3. Scoring a city` 3. Scoring a city Let’s continue our example and assume that a few turns have pa
+  - carcassonne p.5 `Summary > 3. Scoring a feature` 3. Scoring a feature � A road is completed when both ends lead to a village, a c
+  - carcassonne p.5 `Summary` Summary 1. Placing a tile � You must place your drawn tile in such a way that it
+  - carcassonne p.6 `GAME END AND FINAL SCORING` GAME END AND FINAL SCORING Sadly, all good things must come to an end, and the s
+- **+** `plan` "розпиши підготовку покроково" -> route `setup`, general=False, seeds=2, setup_missing=False
+  - carcassonne p.2 `COMPONENTS AND SETUP` COMPONENTS AND SETUP Welcome to the Carcassonne universe! This rule book was con
+  - carcassonne p.2 `COMPONENTS AND SETUP` Finally, we have the meeples. You will find in the box 40 regular meeples , incl
+  - carcassonne p.3 `OVERVIEW AND GOAL OF THE GAME` OVERVIEW AND GOAL OF THE GAME Before diving into the explanation of this game, y
+  - carcassonne p.3 `The roads` The roads 1. Placing a tile You place the tile here. The road and fields continu
+  - carcassonne p.3 `GAMEPLAY` GAMEPLAY A game of Carcassonne is played in clockwise order. Starting with the f
+  - carcassonne p.3,4 `The roads > 3. Scoring a road` 3. Scoring a road When both ends of a road are closed, that road is completed an
+  - carcassonne p.4 `The cities` The cities 1. Placing a tile 2. Placing a meeple as a knight Then, you see if th
+  - carcassonne p.4 `The cities > 3. Scoring a city` 3. Scoring a city Let’s continue our example and assume that a few turns have pa
+  - carcassonne p.4 `The monasteries` The monasteries 1. Placing a tile 2. Placing a meeple as a monk Once more, you d
+  - carcassonne p.5 `Summary` Summary 1. Placing a tile � You must place your drawn tile in such a way that it
+  - carcassonne p.5 `The monasteries > 3. Scoring a monastery` 3. Scoring a monastery A monastery is completed when it is surrounded by tiles. 
+  - carcassonne p.5,6 `Many meeples in the same feature` Many meeples in the same feature During a following turn, you draw this tile and
+- **+** `routing` "розпиши підготовку покроково" -> route `setup`, general=False, seeds=2, setup_missing=False
+  - carcassonne p.2 `COMPONENTS AND SETUP` COMPONENTS AND SETUP Welcome to the Carcassonne universe! This rule book was con
+  - carcassonne p.2 `COMPONENTS AND SETUP` Finally, we have the meeples. You will find in the box 40 regular meeples , incl
+  - carcassonne p.3 `OVERVIEW AND GOAL OF THE GAME` OVERVIEW AND GOAL OF THE GAME Before diving into the explanation of this game, y
+  - carcassonne p.3 `The roads` The roads 1. Placing a tile You place the tile here. The road and fields continu
+  - carcassonne p.3 `GAMEPLAY` GAMEPLAY A game of Carcassonne is played in clockwise order. Starting with the f
+  - carcassonne p.3,4 `The roads > 3. Scoring a road` 3. Scoring a road When both ends of a road are closed, that road is completed an
+  - carcassonne p.4 `The cities` The cities 1. Placing a tile 2. Placing a meeple as a knight Then, you see if th
+  - carcassonne p.4 `The cities > 3. Scoring a city` 3. Scoring a city Let’s continue our example and assume that a few turns have pa
+  - carcassonne p.4 `The monasteries` The monasteries 1. Placing a tile 2. Placing a meeple as a monk Once more, you d
+  - carcassonne p.5 `Summary` Summary 1. Placing a tile � You must place your drawn tile in such a way that it
+  - carcassonne p.5 `The monasteries > 3. Scoring a monastery` 3. Scoring a monastery A monastery is completed when it is surrounded by tiles. 
+  - carcassonne p.5,6 `Many meeples in the same feature` Many meeples in the same feature During a following turn, you draw this tile and
+
+### turn: truth pages [3]
+
+- **+** `plan` "що робити у свій хід" -> route `turn`, general=False, seeds=0, setup_missing=False
+  - carcassonne p.2 `` A clever tile-laying game by Klaus-Jürgen Wrede for 2 to 5 players aged 7 and up
+  - carcassonne p.2 `COMPONENTS AND SETUP` Finally, we have the meeples. You will find in the box 40 regular meeples , incl
+  - carcassonne p.2 `COMPONENTS AND SETUP` COMPONENTS AND SETUP Welcome to the Carcassonne universe! This rule book was con
+  - carcassonne p.3 `GAMEPLAY` GAMEPLAY A game of Carcassonne is played in clockwise order. Starting with the f
+  - carcassonne p.3,4 `The roads > 3. Scoring a road` 3. Scoring a road When both ends of a road are closed, that road is completed an
+  - carcassonne p.3 `OVERVIEW AND GOAL OF THE GAME` OVERVIEW AND GOAL OF THE GAME Before diving into the explanation of this game, y
+  - carcassonne p.3 `The roads` The roads 1. Placing a tile You place the tile here. The road and fields continu
+  - carcassonne p.4 `The cities > 3. Scoring a city` 3. Scoring a city Let’s continue our example and assume that a few turns have pa
+  - carcassonne p.4 `The cities` The cities 1. Placing a tile 2. Placing a meeple as a knight Then, you see if th
+  - carcassonne p.5 `Summary > 3. Scoring a feature` 3. Scoring a feature � A road is completed when both ends lead to a village, a c
+  - carcassonne p.5 `Summary` Summary 1. Placing a tile � You must place your drawn tile in such a way that it
+  - carcassonne p.5,6 `Many meeples in the same feature` Many meeples in the same feature During a following turn, you draw this tile and
+- **+** `routing` "що робити у свій хід" -> route `turn`, general=False, seeds=0, setup_missing=False
+  - carcassonne p.2 `` A clever tile-laying game by Klaus-Jürgen Wrede for 2 to 5 players aged 7 and up
+  - carcassonne p.2 `COMPONENTS AND SETUP` Finally, we have the meeples. You will find in the box 40 regular meeples , incl
+  - carcassonne p.2 `COMPONENTS AND SETUP` COMPONENTS AND SETUP Welcome to the Carcassonne universe! This rule book was con
+  - carcassonne p.3 `GAMEPLAY` GAMEPLAY A game of Carcassonne is played in clockwise order. Starting with the f
+  - carcassonne p.3,4 `The roads > 3. Scoring a road` 3. Scoring a road When both ends of a road are closed, that road is completed an
+  - carcassonne p.3 `OVERVIEW AND GOAL OF THE GAME` OVERVIEW AND GOAL OF THE GAME Before diving into the explanation of this game, y
+  - carcassonne p.3 `The roads` The roads 1. Placing a tile You place the tile here. The road and fields continu
+  - carcassonne p.4 `The cities > 3. Scoring a city` 3. Scoring a city Let’s continue our example and assume that a few turns have pa
+  - carcassonne p.4 `The cities` The cities 1. Placing a tile 2. Placing a meeple as a knight Then, you see if th
+  - carcassonne p.5 `Summary > 3. Scoring a feature` 3. Scoring a feature � A road is completed when both ends lead to a village, a c
+  - carcassonne p.5 `Summary` Summary 1. Placing a tile � You must place your drawn tile in such a way that it
+  - carcassonne p.5,6 `Many meeples in the same feature` Many meeples in the same feature During a following turn, you draw this tile and
+- **+** `plan` "what do I do on my turn" -> route `turn`, general=False, seeds=0, setup_missing=False
+  - carcassonne p.2 `COMPONENTS AND SETUP` Finally, we have the meeples. You will find in the box 40 regular meeples , incl
+  - carcassonne p.2 `` A clever tile-laying game by Klaus-Jürgen Wrede for 2 to 5 players aged 7 and up
+  - carcassonne p.2 `COMPONENTS AND SETUP` COMPONENTS AND SETUP Welcome to the Carcassonne universe! This rule book was con
+  - carcassonne p.3 `GAMEPLAY` GAMEPLAY A game of Carcassonne is played in clockwise order. Starting with the f
+  - carcassonne p.3,4 `The roads > 3. Scoring a road` 3. Scoring a road When both ends of a road are closed, that road is completed an
+  - carcassonne p.3 `OVERVIEW AND GOAL OF THE GAME` OVERVIEW AND GOAL OF THE GAME Before diving into the explanation of this game, y
+  - carcassonne p.4 `The cities > 3. Scoring a city` 3. Scoring a city Let’s continue our example and assume that a few turns have pa
+  - carcassonne p.4 `The cities` The cities 1. Placing a tile 2. Placing a meeple as a knight Then, you see if th
+  - carcassonne p.5 `Summary > 3. Scoring a feature` 3. Scoring a feature � A road is completed when both ends lead to a village, a c
+  - carcassonne p.5,6 `Many meeples in the same feature` Many meeples in the same feature During a following turn, you draw this tile and
+  - carcassonne p.5 `Summary` Summary 1. Placing a tile � You must place your drawn tile in such a way that it
+  - carcassonne p.6 `GAME END AND FINAL SCORING` GAME END AND FINAL SCORING Sadly, all good things must come to an end, and the s
+- **+** `routing` "what do I do on my turn" -> route `turn`, general=False, seeds=0, setup_missing=False
+  - carcassonne p.2 `COMPONENTS AND SETUP` Finally, we have the meeples. You will find in the box 40 regular meeples , incl
+  - carcassonne p.2 `` A clever tile-laying game by Klaus-Jürgen Wrede for 2 to 5 players aged 7 and up
+  - carcassonne p.2 `COMPONENTS AND SETUP` COMPONENTS AND SETUP Welcome to the Carcassonne universe! This rule book was con
+  - carcassonne p.3 `GAMEPLAY` GAMEPLAY A game of Carcassonne is played in clockwise order. Starting with the f
+  - carcassonne p.3,4 `The roads > 3. Scoring a road` 3. Scoring a road When both ends of a road are closed, that road is completed an
+  - carcassonne p.3 `OVERVIEW AND GOAL OF THE GAME` OVERVIEW AND GOAL OF THE GAME Before diving into the explanation of this game, y
+  - carcassonne p.4 `The cities > 3. Scoring a city` 3. Scoring a city Let’s continue our example and assume that a few turns have pa
+  - carcassonne p.4 `The cities` The cities 1. Placing a tile 2. Placing a meeple as a knight Then, you see if th
+  - carcassonne p.5 `Summary > 3. Scoring a feature` 3. Scoring a feature � A road is completed when both ends lead to a village, a c
+  - carcassonne p.5,6 `Many meeples in the same feature` Many meeples in the same feature During a following turn, you draw this tile and
+  - carcassonne p.5 `Summary` Summary 1. Placing a tile � You must place your drawn tile in such a way that it
+  - carcassonne p.6 `GAME END AND FINAL SCORING` GAME END AND FINAL SCORING Sadly, all good things must come to an end, and the s
+- **+** `plan` "розпиши, з чого складається хід гравця" -> route `turn`, general=False, seeds=0, setup_missing=False
+  - carcassonne p.2 `COMPONENTS AND SETUP` Finally, we have the meeples. You will find in the box 40 regular meeples , incl
+  - carcassonne p.2 `COMPONENTS AND SETUP` COMPONENTS AND SETUP Welcome to the Carcassonne universe! This rule book was con
+  - carcassonne p.2 `` A clever tile-laying game by Klaus-Jürgen Wrede for 2 to 5 players aged 7 and up
+  - carcassonne p.3 `GAMEPLAY` GAMEPLAY A game of Carcassonne is played in clockwise order. Starting with the f
+  - carcassonne p.3 `OVERVIEW AND GOAL OF THE GAME` OVERVIEW AND GOAL OF THE GAME Before diving into the explanation of this game, y
+  - carcassonne p.3 `The roads` The roads 1. Placing a tile You place the tile here. The road and fields continu
+  - carcassonne p.3,4 `The roads > 3. Scoring a road` 3. Scoring a road When both ends of a road are closed, that road is completed an
+  - carcassonne p.4 `The cities > 3. Scoring a city` 3. Scoring a city Let’s continue our example and assume that a few turns have pa
+  - carcassonne p.5 `Summary > 3. Scoring a feature` 3. Scoring a feature � A road is completed when both ends lead to a village, a c
+  - carcassonne p.5 `The monasteries > 3. Scoring a monastery` 3. Scoring a monastery A monastery is completed when it is surrounded by tiles. 
+  - carcassonne p.6 `GAME END AND FINAL SCORING` Final scoring - city: Blue scores 3 points for this incomplete city (2 tiles and
+- **+** `routing` "розпиши, з чого складається хід гравця" -> route `turn`, general=False, seeds=0, setup_missing=False
+  - carcassonne p.2 `COMPONENTS AND SETUP` Finally, we have the meeples. You will find in the box 40 regular meeples , incl
+  - carcassonne p.2 `COMPONENTS AND SETUP` COMPONENTS AND SETUP Welcome to the Carcassonne universe! This rule book was con
+  - carcassonne p.2 `` A clever tile-laying game by Klaus-Jürgen Wrede for 2 to 5 players aged 7 and up
+  - carcassonne p.3 `GAMEPLAY` GAMEPLAY A game of Carcassonne is played in clockwise order. Starting with the f
+  - carcassonne p.3 `OVERVIEW AND GOAL OF THE GAME` OVERVIEW AND GOAL OF THE GAME Before diving into the explanation of this game, y
+  - carcassonne p.3 `The roads` The roads 1. Placing a tile You place the tile here. The road and fields continu
+  - carcassonne p.3,4 `The roads > 3. Scoring a road` 3. Scoring a road When both ends of a road are closed, that road is completed an
+  - carcassonne p.4 `The cities > 3. Scoring a city` 3. Scoring a city Let’s continue our example and assume that a few turns have pa
+  - carcassonne p.5 `Summary > 3. Scoring a feature` 3. Scoring a feature � A road is completed when both ends lead to a village, a c
+  - carcassonne p.5 `The monasteries > 3. Scoring a monastery` 3. Scoring a monastery A monastery is completed when it is surrounded by tiles. 
+  - carcassonne p.6 `GAME END AND FINAL SCORING` Final scoring - city: Blue scores 3 points for this incomplete city (2 tiles and
+
+## Wingspan (base `wingspan`)
+
+### setup: truth pages [2, 3]
+
+- **+** `plan` "як почати гру / перші кроки: покроково розпиши, як почати гру" -> route `setup`, general=False, seeds=2, setup_missing=False
+  - wingspan p.1 `W I N G S P A N` W I N G S P A N a competitive bird-collection, engine-building game for 1-5 play
+  - wingspan p.1 `W I N G S P A N > Components` Components 1 rulebook 1 Appendix 1 goa l board 1 bird tray 5 player mats 1 score
+  - wingspan p.2 `W I N G S P A N > Setup` Setup Global Components 1 . Bird cards. Shuffle the bird cards into a deck. Plac
+  - wingspan p.2,3 `W I N G S P A N > Setup > Player Setup` Player Setup A. Each player receives: • 1 player mat • 8 action cubes of one col
+  - wingspan p.4 `W I N G S P A N > OVERVIEW` OVERVIEW Wingspan is played over 4 rounds. During each round, players take turns
+  - wingspan p.5 `W I N G S P A N > OVERVIEW > Round Structure` Round Structure When all players have placed all of their action cubes, the roun
+  - wingspan p.5 `W I N G S P A N > OVERVIEW > Game End and Scoring` Game End and Scoring The game ends at the conclusion of Round 4. Use the scorepa
+  - wingspan p.6 `W I N G S P A N > THE FOUR ACTIONS > habit at` habit at food When you choose to play a bird, do the following: 1. Select a bird
+  - wingspan p.6 `W I N G S P A N > THE FOUR ACTIONS` THE FOUR ACTIONS Each turn, you will take 1 action. This section describes each 
+  - wingspan p.6 `W I N G S P A N > THE FOUR ACTIONS > OPTION 1. pla` 3. Place the bird card on the leftmost exposed slot in its corresponding habitat
+  - wingspan p.7 `W I N G S P A N > THE FOUR ACTIONS > OPTION 2. Gai` OPTION 2. Gain Food and Activate Forest Bird Powers Food is primarily used to pl
+  - wingspan p.7 `W I N G S P A N > THE FOUR ACTIONS > OPTION 2. Gai` Managing food tokens There is no limit on how many food tokens you can have by y
+- **+** `routing` "як почати гру / перші кроки: покроково розпиши, як почати гру" -> route `setup`, general=False, seeds=2, setup_missing=False
+  - wingspan p.1 `W I N G S P A N` W I N G S P A N a competitive bird-collection, engine-building game for 1-5 play
+  - wingspan p.1 `W I N G S P A N > Components` Components 1 rulebook 1 Appendix 1 goa l board 1 bird tray 5 player mats 1 score
+  - wingspan p.2 `W I N G S P A N > Setup` Setup Global Components 1 . Bird cards. Shuffle the bird cards into a deck. Plac
+  - wingspan p.2,3 `W I N G S P A N > Setup > Player Setup` Player Setup A. Each player receives: • 1 player mat • 8 action cubes of one col
+  - wingspan p.4 `W I N G S P A N > OVERVIEW` OVERVIEW Wingspan is played over 4 rounds. During each round, players take turns
+  - wingspan p.5 `W I N G S P A N > OVERVIEW > Round Structure` Round Structure When all players have placed all of their action cubes, the roun
+  - wingspan p.5 `W I N G S P A N > OVERVIEW > Game End and Scoring` Game End and Scoring The game ends at the conclusion of Round 4. Use the scorepa
+  - wingspan p.6 `W I N G S P A N > THE FOUR ACTIONS > habit at` habit at food When you choose to play a bird, do the following: 1. Select a bird
+  - wingspan p.6 `W I N G S P A N > THE FOUR ACTIONS` THE FOUR ACTIONS Each turn, you will take 1 action. This section describes each 
+  - wingspan p.6 `W I N G S P A N > THE FOUR ACTIONS > OPTION 1. pla` 3. Place the bird card on the leftmost exposed slot in its corresponding habitat
+  - wingspan p.7 `W I N G S P A N > THE FOUR ACTIONS > OPTION 2. Gai` OPTION 2. Gain Food and Activate Forest Bird Powers Food is primarily used to pl
+  - wingspan p.7 `W I N G S P A N > THE FOUR ACTIONS > OPTION 2. Gai` Managing food tokens There is no limit on how many food tokens you can have by y
+- **+** `plan` "how do I set up the game" -> route `setup`, general=False, seeds=2, setup_missing=False
+  - wingspan p.1 `W I N G S P A N` W I N G S P A N a competitive bird-collection, engine-building game for 1-5 play
+  - wingspan p.1 `W I N G S P A N > Components` Components 1 rulebook 1 Appendix 1 goa l board 1 bird tray 5 player mats 1 score
+  - wingspan p.2 `W I N G S P A N > Setup` Setup Global Components 1 . Bird cards. Shuffle the bird cards into a deck. Plac
+  - wingspan p.2,3 `W I N G S P A N > Setup > Player Setup` Player Setup A. Each player receives: • 1 player mat • 8 action cubes of one col
+  - wingspan p.4 `W I N G S P A N > OVERVIEW` OVERVIEW Wingspan is played over 4 rounds. During each round, players take turns
+  - wingspan p.5 `W I N G S P A N > OVERVIEW > Round Structure` Round Structure When all players have placed all of their action cubes, the roun
+  - wingspan p.5 `W I N G S P A N > OVERVIEW > Game End and Scoring` Game End and Scoring The game ends at the conclusion of Round 4. Use the scorepa
+  - wingspan p.6 `W I N G S P A N > THE FOUR ACTIONS > habit at` habit at food When you choose to play a bird, do the following: 1. Select a bird
+  - wingspan p.6 `W I N G S P A N > THE FOUR ACTIONS` THE FOUR ACTIONS Each turn, you will take 1 action. This section describes each 
+  - wingspan p.6 `W I N G S P A N > THE FOUR ACTIONS > OPTION 1. pla` 3. Place the bird card on the leftmost exposed slot in its corresponding habitat
+  - wingspan p.7 `W I N G S P A N > THE FOUR ACTIONS > OPTION 2. Gai` OPTION 2. Gain Food and Activate Forest Bird Powers Food is primarily used to pl
+  - wingspan p.7 `W I N G S P A N > THE FOUR ACTIONS > OPTION 2. Gai` Managing the birdfeeder The birdfeeder has a tray to hold the 5 food dice. The d
+- **+** `routing` "how do I set up the game" -> route `setup`, general=False, seeds=2, setup_missing=False
+  - wingspan p.1 `W I N G S P A N` W I N G S P A N a competitive bird-collection, engine-building game for 1-5 play
+  - wingspan p.1 `W I N G S P A N > Components` Components 1 rulebook 1 Appendix 1 goa l board 1 bird tray 5 player mats 1 score
+  - wingspan p.2 `W I N G S P A N > Setup` Setup Global Components 1 . Bird cards. Shuffle the bird cards into a deck. Plac
+  - wingspan p.2,3 `W I N G S P A N > Setup > Player Setup` Player Setup A. Each player receives: • 1 player mat • 8 action cubes of one col
+  - wingspan p.4 `W I N G S P A N > OVERVIEW` OVERVIEW Wingspan is played over 4 rounds. During each round, players take turns
+  - wingspan p.5 `W I N G S P A N > OVERVIEW > Round Structure` Round Structure When all players have placed all of their action cubes, the roun
+  - wingspan p.5 `W I N G S P A N > OVERVIEW > Game End and Scoring` Game End and Scoring The game ends at the conclusion of Round 4. Use the scorepa
+  - wingspan p.6 `W I N G S P A N > THE FOUR ACTIONS > habit at` habit at food When you choose to play a bird, do the following: 1. Select a bird
+  - wingspan p.6 `W I N G S P A N > THE FOUR ACTIONS` THE FOUR ACTIONS Each turn, you will take 1 action. This section describes each 
+  - wingspan p.6 `W I N G S P A N > THE FOUR ACTIONS > OPTION 1. pla` 3. Place the bird card on the leftmost exposed slot in its corresponding habitat
+  - wingspan p.11 `W I N G S P A N > END OF THE ROUND > Blue: One poi` Blue: One point per targeted item item. Score 1 point per item, with a maximum o
+  - wingspan p.11 `W I N G S P A N > END OF THE ROUND > Scoring End-o` Green: Majority of the targeted item This method uses the side of the goal board
+- **+** `plan` "розпиши підготовку покроково" -> route `setup`, general=False, seeds=2, setup_missing=False
+  - wingspan p.1 `W I N G S P A N` W I N G S P A N a competitive bird-collection, engine-building game for 1-5 play
+  - wingspan p.1 `W I N G S P A N > Components` Components 1 rulebook 1 Appendix 1 goa l board 1 bird tray 5 player mats 1 score
+  - wingspan p.2 `W I N G S P A N > Setup` Setup Global Components 1 . Bird cards. Shuffle the bird cards into a deck. Plac
+  - wingspan p.2,3 `W I N G S P A N > Setup > Player Setup` Player Setup A. Each player receives: • 1 player mat • 8 action cubes of one col
+  - wingspan p.4 `W I N G S P A N > OVERVIEW` OVERVIEW Wingspan is played over 4 rounds. During each round, players take turns
+  - wingspan p.5 `W I N G S P A N > OVERVIEW > Round Structure` Round Structure When all players have placed all of their action cubes, the roun
+  - wingspan p.5 `W I N G S P A N > OVERVIEW > Game End and Scoring` Game End and Scoring The game ends at the conclusion of Round 4. Use the scorepa
+  - wingspan p.6 `W I N G S P A N > THE FOUR ACTIONS` THE FOUR ACTIONS Each turn, you will take 1 action. This section describes each 
+  - wingspan p.6 `W I N G S P A N > THE FOUR ACTIONS > habit at` habit at food When you choose to play a bird, do the following: 1. Select a bird
+  - wingspan p.7 `W I N G S P A N > THE FOUR ACTIONS > OPTION 2. Gai` OPTION 2. Gain Food and Activate Forest Bird Powers Food is primarily used to pl
+  - wingspan p.7 `W I N G S P A N > THE FOUR ACTIONS > OPTION 2. Gai` Managing food tokens There is no limit on how many food tokens you can have by y
+  - wingspan p.12 `W I N G S P A N > credits > WANT TO WATCH A HOW-TO` WANT TO WATCH A HOW-TO-PLAY VIDEO? Go to stonemaiergames.com/games/wingspan/vide
+- **+** `routing` "розпиши підготовку покроково" -> route `setup`, general=False, seeds=2, setup_missing=False
+  - wingspan p.1 `W I N G S P A N` W I N G S P A N a competitive bird-collection, engine-building game for 1-5 play
+  - wingspan p.1 `W I N G S P A N > Components` Components 1 rulebook 1 Appendix 1 goa l board 1 bird tray 5 player mats 1 score
+  - wingspan p.2 `W I N G S P A N > Setup` Setup Global Components 1 . Bird cards. Shuffle the bird cards into a deck. Plac
+  - wingspan p.2,3 `W I N G S P A N > Setup > Player Setup` Player Setup A. Each player receives: • 1 player mat • 8 action cubes of one col
+  - wingspan p.4 `W I N G S P A N > OVERVIEW` OVERVIEW Wingspan is played over 4 rounds. During each round, players take turns
+  - wingspan p.5 `W I N G S P A N > OVERVIEW > Round Structure` Round Structure When all players have placed all of their action cubes, the roun
+  - wingspan p.5 `W I N G S P A N > OVERVIEW > Game End and Scoring` Game End and Scoring The game ends at the conclusion of Round 4. Use the scorepa
+  - wingspan p.6 `W I N G S P A N > THE FOUR ACTIONS` THE FOUR ACTIONS Each turn, you will take 1 action. This section describes each 
+  - wingspan p.6 `W I N G S P A N > THE FOUR ACTIONS > habit at` habit at food When you choose to play a bird, do the following: 1. Select a bird
+  - wingspan p.7 `W I N G S P A N > THE FOUR ACTIONS > OPTION 2. Gai` Managing the birdfeeder The birdfeeder has a tray to hold the 5 food dice. The d
+  - wingspan p.10 `W I N G S P A N > BIRD POWERS` WHEN PLAYED (no color): Mountain Bluebird These powers may be Sialia currucoides
+  - wingspan p.11 `W I N G S P A N > END OF THE ROUND` END OF THE ROUND When players have placed all their available action cubes (1 cu
+  - wingspan p.11 `W I N G S P A N > END OF THE ROUND > Scoring End-o` Scoring End-of-Round Goals The end-of-round goals are based on how many birds or
+  - wingspan p.12 `W I N G S P A N > credits > WANT TO WATCH A HOW-TO` WANT TO WATCH A HOW-TO-PLAY VIDEO? Go to stonemaiergames.com/games/wingspan/vide
+
+### turn: truth pages [4, 5]
+
+- **+** `plan` "що робити у свій хід" -> route `turn`, general=False, seeds=0, setup_missing=False
+  - wingspan p.1 `W I N G S P A N` W I N G S P A N a competitive bird-collection, engine-building game for 1-5 play
+  - wingspan p.1 `W I N G S P A N > Components` Components 1 rulebook 1 Appendix 1 goa l board 1 bird tray 5 player mats 1 score
+  - wingspan p.2,3 `W I N G S P A N > Setup > Player Setup` Player Setup A. Each player receives: • 1 player mat • 8 action cubes of one col
+  - wingspan p.2 `W I N G S P A N > Setup` Setup Global Components 1 . Bird cards. Shuffle the bird cards into a deck. Plac
+  - wingspan p.4 `W I N G S P A N > OVERVIEW` OVERVIEW Wingspan is played over 4 rounds. During each round, players take turns
+  - wingspan p.5 `W I N G S P A N > OVERVIEW > Round Structure` Round Structure When all players have placed all of their action cubes, the roun
+  - wingspan p.5 `W I N G S P A N > OVERVIEW > Game End and Scoring` Game End and Scoring The game ends at the conclusion of Round 4. Use the scorepa
+  - wingspan p.6 `W I N G S P A N > THE FOUR ACTIONS` THE FOUR ACTIONS Each turn, you will take 1 action. This section describes each 
+  - wingspan p.6 `W I N G S P A N > THE FOUR ACTIONS > habit at` habit at food When you choose to play a bird, do the following: 1. Select a bird
+  - wingspan p.6 `W I N G S P A N > THE FOUR ACTIONS > OPTION 1. pla` 3. Place the bird card on the leftmost exposed slot in its corresponding habitat
+  - wingspan p.7 `W I N G S P A N > THE FOUR ACTIONS > OPTION 2. Gai` Managing the birdfeeder The birdfeeder has a tray to hold the 5 food dice. The d
+  - wingspan p.10 `W I N G S P A N > BIRD POWERS` WHEN PLAYED (no color): Mountain Bluebird These powers may be Sialia currucoides
+  - wingspan p.11 `W I N G S P A N > END OF THE ROUND` END OF THE ROUND When players have placed all their available action cubes (1 cu
+  - wingspan p.11 `W I N G S P A N > END OF THE ROUND > Scoring End-o` Scoring End-of-Round Goals The end-of-round goals are based on how many birds or
+- **+** `routing` "що робити у свій хід" -> route `turn`, general=False, seeds=0, setup_missing=False
+  - wingspan p.1 `W I N G S P A N` W I N G S P A N a competitive bird-collection, engine-building game for 1-5 play
+  - wingspan p.1 `W I N G S P A N > Components` Components 1 rulebook 1 Appendix 1 goa l board 1 bird tray 5 player mats 1 score
+  - wingspan p.2,3 `W I N G S P A N > Setup > Player Setup` Player Setup A. Each player receives: • 1 player mat • 8 action cubes of one col
+  - wingspan p.2 `W I N G S P A N > Setup` Setup Global Components 1 . Bird cards. Shuffle the bird cards into a deck. Plac
+  - wingspan p.4 `W I N G S P A N > OVERVIEW` OVERVIEW Wingspan is played over 4 rounds. During each round, players take turns
+  - wingspan p.5 `W I N G S P A N > OVERVIEW > Round Structure` Round Structure When all players have placed all of their action cubes, the roun
+  - wingspan p.5 `W I N G S P A N > OVERVIEW > Game End and Scoring` Game End and Scoring The game ends at the conclusion of Round 4. Use the scorepa
+  - wingspan p.6 `W I N G S P A N > THE FOUR ACTIONS` THE FOUR ACTIONS Each turn, you will take 1 action. This section describes each 
+  - wingspan p.6 `W I N G S P A N > THE FOUR ACTIONS > habit at` habit at food When you choose to play a bird, do the following: 1. Select a bird
+  - wingspan p.6 `W I N G S P A N > THE FOUR ACTIONS > OPTION 1. pla` 3. Place the bird card on the leftmost exposed slot in its corresponding habitat
+  - wingspan p.7 `W I N G S P A N > THE FOUR ACTIONS > OPTION 2. Gai` Managing the birdfeeder The birdfeeder has a tray to hold the 5 food dice. The d
+  - wingspan p.10 `W I N G S P A N > BIRD POWERS` WHEN PLAYED (no color): Mountain Bluebird These powers may be Sialia currucoides
+  - wingspan p.11 `W I N G S P A N > END OF THE ROUND` END OF THE ROUND When players have placed all their available action cubes (1 cu
+  - wingspan p.11 `W I N G S P A N > END OF THE ROUND > Scoring End-o` Scoring End-of-Round Goals The end-of-round goals are based on how many birds or
+- **+** `plan` "what do I do on my turn" -> route `turn`, general=False, seeds=0, setup_missing=False
+  - wingspan p.1 `W I N G S P A N` W I N G S P A N a competitive bird-collection, engine-building game for 1-5 play
+  - wingspan p.1 `W I N G S P A N > Components` Components 1 rulebook 1 Appendix 1 goa l board 1 bird tray 5 player mats 1 score
+  - wingspan p.2 `W I N G S P A N > Setup` Setup Global Components 1 . Bird cards. Shuffle the bird cards into a deck. Plac
+  - wingspan p.2,3 `W I N G S P A N > Setup > Player Setup` Player Setup A. Each player receives: • 1 player mat • 8 action cubes of one col
+  - wingspan p.4 `W I N G S P A N > OVERVIEW` OVERVIEW Wingspan is played over 4 rounds. During each round, players take turns
+  - wingspan p.5 `W I N G S P A N > OVERVIEW > Round Structure` Round Structure When all players have placed all of their action cubes, the roun
+  - wingspan p.5 `W I N G S P A N > OVERVIEW > Game End and Scoring` Game End and Scoring The game ends at the conclusion of Round 4. Use the scorepa
+  - wingspan p.6 `W I N G S P A N > THE FOUR ACTIONS` THE FOUR ACTIONS Each turn, you will take 1 action. This section describes each 
+  - wingspan p.7 `W I N G S P A N > THE FOUR ACTIONS > OPTION 2. Gai` OPTION 2. Gain Food and Activate Forest Bird Powers Food is primarily used to pl
+  - wingspan p.7 `W I N G S P A N > THE FOUR ACTIONS > OPTION 2. Gai` Managing food tokens There is no limit on how many food tokens you can have by y
+  - wingspan p.9 `W I N G S P A N > THE FOUR ACTIONS > OPTION 4. Dra` OPTION 4. Draw Bird Cards and Activate Wetland Bird Powers The cards available f
+  - wingspan p.9 `W I N G S P A N > THE FOUR ACTIONS > OPTION 4. Dra` Managing the bird deck Designer’s Note: Wingspan includes 170 of the 914 species
+  - wingspan p.11 `W I N G S P A N > END OF THE ROUND` END OF THE ROUND When players have placed all their available action cubes (1 cu
+  - wingspan p.11 `W I N G S P A N > END OF THE ROUND > Scoring End-o` Scoring End-of-Round Goals The end-of-round goals are based on how many birds or
+- **+** `routing` "what do I do on my turn" -> route `turn`, general=False, seeds=0, setup_missing=False
+  - wingspan p.1 `W I N G S P A N` W I N G S P A N a competitive bird-collection, engine-building game for 1-5 play
+  - wingspan p.1 `W I N G S P A N > Components` Components 1 rulebook 1 Appendix 1 goa l board 1 bird tray 5 player mats 1 score
+  - wingspan p.2 `W I N G S P A N > Setup` Setup Global Components 1 . Bird cards. Shuffle the bird cards into a deck. Plac
+  - wingspan p.2,3 `W I N G S P A N > Setup > Player Setup` Player Setup A. Each player receives: • 1 player mat • 8 action cubes of one col
+  - wingspan p.4 `W I N G S P A N > OVERVIEW` OVERVIEW Wingspan is played over 4 rounds. During each round, players take turns
+  - wingspan p.5 `W I N G S P A N > OVERVIEW > Round Structure` Round Structure When all players have placed all of their action cubes, the roun
+  - wingspan p.5 `W I N G S P A N > OVERVIEW > Game End and Scoring` Game End and Scoring The game ends at the conclusion of Round 4. Use the scorepa
+  - wingspan p.6 `W I N G S P A N > THE FOUR ACTIONS` THE FOUR ACTIONS Each turn, you will take 1 action. This section describes each 
+  - wingspan p.6 `W I N G S P A N > THE FOUR ACTIONS > OPTION 1. pla` 3. Place the bird card on the leftmost exposed slot in its corresponding habitat
+  - wingspan p.7 `W I N G S P A N > THE FOUR ACTIONS > OPTION 2. Gai` OPTION 2. Gain Food and Activate Forest Bird Powers Food is primarily used to pl
+  - wingspan p.9 `W I N G S P A N > THE FOUR ACTIONS > OPTION 4. Dra` OPTION 4. Draw Bird Cards and Activate Wetland Bird Powers The cards available f
+  - wingspan p.11 `W I N G S P A N > END OF THE ROUND` END OF THE ROUND When players have placed all their available action cubes (1 cu
+  - wingspan p.11 `W I N G S P A N > END OF THE ROUND > Scoring End-o` Scoring End-of-Round Goals The end-of-round goals are based on how many birds or
+  - wingspan-appendix p.9 `W I N G S P A N > APPENDIX > bonus cards > Card-Dr` Card-Drawing Powers In general: Draw cards into your hand as described on the ca
+- **+** `plan` "розпиши, з чого складається хід гравця" -> route `turn`, general=False, seeds=0, setup_missing=False
+  - wingspan p.1 `W I N G S P A N > Components` Components 1 rulebook 1 Appendix 1 goa l board 1 bird tray 5 player mats 1 score
+  - wingspan p.1 `W I N G S P A N` W I N G S P A N a competitive bird-collection, engine-building game for 1-5 play
+  - wingspan p.2,3 `W I N G S P A N > Setup > Player Setup` Player Setup A. Each player receives: • 1 player mat • 8 action cubes of one col
+  - wingspan p.2 `W I N G S P A N > Setup` Setup Global Components 1 . Bird cards. Shuffle the bird cards into a deck. Plac
+  - wingspan p.4 `W I N G S P A N > OVERVIEW` OVERVIEW Wingspan is played over 4 rounds. During each round, players take turns
+  - wingspan p.5 `W I N G S P A N > OVERVIEW > Round Structure` Round Structure When all players have placed all of their action cubes, the roun
+  - wingspan p.5 `W I N G S P A N > OVERVIEW > Game End and Scoring` Game End and Scoring The game ends at the conclusion of Round 4. Use the scorepa
+  - wingspan p.6 `W I N G S P A N > THE FOUR ACTIONS` THE FOUR ACTIONS Each turn, you will take 1 action. This section describes each 
+  - wingspan p.6 `W I N G S P A N > THE FOUR ACTIONS > habit at` habit at food When you choose to play a bird, do the following: 1. Select a bird
+  - wingspan p.6 `W I N G S P A N > THE FOUR ACTIONS > OPTION 1. pla` 3. Place the bird card on the leftmost exposed slot in its corresponding habitat
+  - wingspan p.7 `W I N G S P A N > THE FOUR ACTIONS > OPTION 2. Gai` Managing food tokens There is no limit on how many food tokens you can have by y
+  - wingspan p.10 `W I N G S P A N > BIRD POWERS` WHEN PLAYED (no color): Mountain Bluebird These powers may be Sialia currucoides
+  - wingspan p.11 `W I N G S P A N > END OF THE ROUND` END OF THE ROUND When players have placed all their available action cubes (1 cu
+  - wingspan p.11 `W I N G S P A N > END OF THE ROUND > Scoring End-o` Scoring End-of-Round Goals The end-of-round goals are based on how many birds or
+- **+** `routing` "розпиши, з чого складається хід гравця" -> route `turn`, general=False, seeds=0, setup_missing=False
+  - wingspan p.1 `W I N G S P A N > Components` Components 1 rulebook 1 Appendix 1 goa l board 1 bird tray 5 player mats 1 score
+  - wingspan p.1 `W I N G S P A N` W I N G S P A N a competitive bird-collection, engine-building game for 1-5 play
+  - wingspan p.2,3 `W I N G S P A N > Setup > Player Setup` Player Setup A. Each player receives: • 1 player mat • 8 action cubes of one col
+  - wingspan p.2 `W I N G S P A N > Setup` Setup Global Components 1 . Bird cards. Shuffle the bird cards into a deck. Plac
+  - wingspan p.4 `W I N G S P A N > OVERVIEW` OVERVIEW Wingspan is played over 4 rounds. During each round, players take turns
+  - wingspan p.5 `W I N G S P A N > OVERVIEW > Round Structure` Round Structure When all players have placed all of their action cubes, the roun
+  - wingspan p.5 `W I N G S P A N > OVERVIEW > Game End and Scoring` Game End and Scoring The game ends at the conclusion of Round 4. Use the scorepa
+  - wingspan p.6 `W I N G S P A N > THE FOUR ACTIONS` THE FOUR ACTIONS Each turn, you will take 1 action. This section describes each 
+  - wingspan p.6 `W I N G S P A N > THE FOUR ACTIONS > habit at` habit at food When you choose to play a bird, do the following: 1. Select a bird
+  - wingspan p.6 `W I N G S P A N > THE FOUR ACTIONS > OPTION 1. pla` 3. Place the bird card on the leftmost exposed slot in its corresponding habitat
+  - wingspan p.7 `W I N G S P A N > THE FOUR ACTIONS > OPTION 2. Gai` Managing food tokens There is no limit on how many food tokens you can have by y
+  - wingspan p.10 `W I N G S P A N > BIRD POWERS` WHEN PLAYED (no color): Mountain Bluebird These powers may be Sialia currucoides
+  - wingspan p.11 `W I N G S P A N > END OF THE ROUND` END OF THE ROUND When players have placed all their available action cubes (1 cu
+  - wingspan p.11 `W I N G S P A N > END OF THE ROUND > Scoring End-o` Scoring End-of-Round Goals The end-of-round goals are based on how many birds or
+
+## The Witcher: Old World (base `the-witcher-old-world`)
+
+### setup: truth pages [7, 8]
+
+- **+** `plan` "як почати гру / перші кроки: покроково розпиши, як почати гру" -> route `setup`, general=False, seeds=3, setup_missing=False
+  - the-witcher-old-world p.2,3,4,5,6 `` INTRODUCTION work in progress INTRODUCTION & CREDITS work in progress Game Board
+  - the-witcher-old-world p.7,8 `GAME SETUP work in progress` GAME SETUP work in progress 9 Starting Player and Help Cards The Player who most
+  - the-witcher-old-world p.8 `4/5-Player Setup Changes` 4/5-Player Setup Changes Firstly, we recommend to play a 1-3 Player game first, 
+  - the-witcher-old-world p.8 `10 Player Components` 5. Take the number of your Witcher Trophy Cards equal to the number of your oppo
+  - the-witcher-old-world p.9 `4/5-Player Setup Changes > Golden Rule` Golden Rule Card text supersedes the Rulebook: � If any text on a Card contradic
+  - the-witcher-old-world p.9 `THE GOAL OF THE GAME` THE GOAL OF THE GAME In The Witcher: Old World, each Player takes control of a W
+  - the-witcher-old-world p.12 `PLAYER’S TURN EXPLAINED` PLAYER’S TURN EXPLAINED PHASE I: Movement and Actions The Witcher travels across
+  - the-witcher-old-world p.18 `RESULTS > crossbow` crossbow Once per Fight: � All the effects on the Event Cards, wheth- er positiv
+  - the-witcher-old-world p.22 `WITCHER’S FIGHT TURN > 1. Using Potions, Specialti` Witcher Sp ec ialty: You may use your Witcher Specialty following the de- script
+  - the-witcher-old-world p.26 `MONSTER FIGHT OUTCOMES > Defeating the Monster` Defeating the Monster 1. When you defeat a Monster, take the Monster Card and ga
+  - the-witcher-old-world p.27 `MONSTER FIGHT OUTCOMES > Complete Defeat > Add a 0` Add a 0-cost Action Card to your Deck When you Drive the Monster away, or the Mo
+- **+** `routing` "як почати гру / перші кроки: покроково розпиши, як почати гру" -> route `setup`, general=False, seeds=3, setup_missing=False
+  - the-witcher-old-world p.2,3,4,5,6 `` INTRODUCTION work in progress INTRODUCTION & CREDITS work in progress Game Board
+  - the-witcher-old-world p.7,8 `GAME SETUP work in progress` GAME SETUP work in progress 9 Starting Player and Help Cards The Player who most
+  - the-witcher-old-world p.8 `4/5-Player Setup Changes` 4/5-Player Setup Changes Firstly, we recommend to play a 1-3 Player game first, 
+  - the-witcher-old-world p.8 `10 Player Components` 5. Take the number of your Witcher Trophy Cards equal to the number of your oppo
+  - the-witcher-old-world p.9 `4/5-Player Setup Changes > Golden Rule` Golden Rule Card text supersedes the Rulebook: � If any text on a Card contradic
+  - the-witcher-old-world p.9,10 `GAME BASICS` GAME BASICS Action Cards Each Player begins with a unique Deck of 10 Action Card
+  - the-witcher-old-world p.12 `GAME BASICS > 1. Movement` 1. Movement To Move: Discard a Card from your hand to move your miniature to a C
+  - the-witcher-old-world p.13 `PLAYER’S TURN EXPLAINED > 3. Make a choice, either` 3. Make a choice, either: Go back to step 1 – Movement (above), or Proceed to Ph
+  - the-witcher-old-world p.26 `MONSTER FIGHT OUTCOMES > Defeating the Monster` Defeating the Monster 1. When you defeat a Monster, take the Monster Card and ga
+  - the-witcher-old-world p.32 `WINNING THE GAME > Gameplay changes` Gameplay changes Play the game as normal, except for the following changes: Dice
+  - the-witcher-old-world p.35,36 `WITCHERS SPECIALTIES ! > School of the Viper – Ven` Then, the Player chooses one Monster that the Player wishes to track. The Player
+- **+** `plan` "how do I set up the game" -> route `setup`, general=False, seeds=3, setup_missing=False
+  - the-witcher-old-world p.6 `6 Gold and Poker Dice` 6 Gold and Poker Dice 1 Game Board Place all Gold Tokens and the two sets of Pok
+  - the-witcher-old-world p.6 `7 Location Tokens` 7 Location Tokens Sort all Location Tokens into 3 piles (according to their Terr
+  - the-witcher-old-world p.7,8 `GAME SETUP work in progress` GAME SETUP work in progress 9 Starting Player and Help Cards The Player who most
+  - the-witcher-old-world p.8 `4/5-Player Setup Changes` 4/5-Player Setup Changes Firstly, we recommend to play a 1-3 Player game first, 
+  - the-witcher-old-world p.8 `10 Player Components` 5. Take the number of your Witcher Trophy Cards equal to the number of your oppo
+  - the-witcher-old-world p.9 `4/5-Player Setup Changes > Golden Rule` Golden Rule Card text supersedes the Rulebook: � If any text on a Card contradic
+  - the-witcher-old-world p.10 `GAME BASICS > Attributes and Witcher’s Level` Attributes and Witcher’s Level You have 4 Attributes depicted on your Player Boa
+  - the-witcher-old-world p.14 `DICE POKER RULES` DICE POKER RULES Choose a Witcher at your Location; they cannot refuse to partic
+  - the-witcher-old-world p.26 `MONSTER FIGHT OUTCOMES > Defeating the Monster` Defeating the Monster 1. When you defeat a Monster, take the Monster Card and ga
+  - the-witcher-old-world p.31,32 `WINNING THE GAME > FULL TURN EXAMPLE work in progr` FULL TURN EXAMPLE work in progress FULL TURN EXAMPLE work in progress Solo Mode 
+- **+** `routing` "how do I set up the game" -> route `setup`, general=False, seeds=3, setup_missing=False
+  - the-witcher-old-world p.6 `6 Gold and Poker Dice` 6 Gold and Poker Dice 1 Game Board Place all Gold Tokens and the two sets of Pok
+  - the-witcher-old-world p.7,8 `GAME SETUP work in progress` GAME SETUP work in progress 9 Starting Player and Help Cards The Player who most
+  - the-witcher-old-world p.8 `4/5-Player Setup Changes` 4/5-Player Setup Changes Firstly, we recommend to play a 1-3 Player game first, 
+  - the-witcher-old-world p.8 `10 Player Components` 5. Take the number of your Witcher Trophy Cards equal to the number of your oppo
+  - the-witcher-old-world p.9 `4/5-Player Setup Changes > Golden Rule` Golden Rule Card text supersedes the Rulebook: � If any text on a Card contradic
+  - the-witcher-old-world p.11 `GAME BASICS > Location Tokens` Location Tokens Location Tokens serve several purposes in the game. To avoid any
+  - the-witcher-old-world p.12 `GAME BASICS > 1. Movement` 1. Movement To Move: Discard a Card from your hand to move your miniature to a C
+  - the-witcher-old-world p.26 `MONSTER FIGHT OUTCOMES > Defeating the Monster` Defeating the Monster 1. When you defeat a Monster, take the Monster Card and ga
+  - the-witcher-old-world p.31,32 `WINNING THE GAME > FULL TURN EXAMPLE work in progr` FULL TURN EXAMPLE work in progress FULL TURN EXAMPLE work in progress Solo Mode 
+  - the-witcher-old-world p.32 `WINNING THE GAME > New Solo-Help Card: > Attribute` Attribute Trophy Setup Change: Shuffle all Attribute Trophy cards together (of a
+  - the-witcher-old-world p.32 `WINNING THE GAME > Gameplay changes` Gameplay changes Play the game as normal, except for the following changes: Dice
+  - the-witcher-old-world p.35,36 `WITCHERS SPECIALTIES ! > School of the Viper – Ven` Then, the Player chooses one Monster that the Player wishes to track. The Player
+- **+** `plan` "розпиши підготовку покроково" -> route `setup`, general=False, seeds=3, setup_missing=False
+  - the-witcher-old-world p.2,3,4,5,6 `` INTRODUCTION work in progress INTRODUCTION & CREDITS work in progress Game Board
+  - the-witcher-old-world p.7,8 `GAME SETUP work in progress` GAME SETUP work in progress 9 Starting Player and Help Cards The Player who most
+  - the-witcher-old-world p.8 `4/5-Player Setup Changes` 4/5-Player Setup Changes Firstly, we recommend to play a 1-3 Player game first, 
+  - the-witcher-old-world p.8 `10 Player Components` 5. Take the number of your Witcher Trophy Cards equal to the number of your oppo
+  - the-witcher-old-world p.9 `4/5-Player Setup Changes > Golden Rule` Golden Rule Card text supersedes the Rulebook: � If any text on a Card contradic
+  - the-witcher-old-world p.9 `THE GOAL OF THE GAME` THE GOAL OF THE GAME In The Witcher: Old World, each Player takes control of a W
+  - the-witcher-old-world p.12 `PLAYER’S TURN EXPLAINED` PLAYER’S TURN EXPLAINED PHASE I: Movement and Actions The Witcher travels across
+  - the-witcher-old-world p.18 `RESULTS > crossbow` crossbow Once per Fight: � All the effects on the Event Cards, wheth- er positiv
+  - the-witcher-old-world p.22 `WITCHER’S FIGHT TURN` WITCHER’S FIGHT TURN Potions, Specialties and Effects Clarifications Each Turn r
+  - the-witcher-old-world p.26 `MONSTER FIGHT OUTCOMES > Defeating the Monster` Defeating the Monster 1. When you defeat a Monster, take the Monster Card and ga
+  - the-witcher-old-world p.35 `WITCHERS SPECIALTIES ! > LOCATION ACTIONS` LOCATION ACTIONS Traveling and Taking Actions on the Map is done by a Player dur
+- **+** `routing` "розпиши підготовку покроково" -> route `setup`, general=False, seeds=3, setup_missing=False
+  - the-witcher-old-world p.2,3,4,5,6 `` INTRODUCTION work in progress INTRODUCTION & CREDITS work in progress Game Board
+  - the-witcher-old-world p.7,8 `GAME SETUP work in progress` GAME SETUP work in progress 9 Starting Player and Help Cards The Player who most
+  - the-witcher-old-world p.8 `4/5-Player Setup Changes` 4/5-Player Setup Changes Firstly, we recommend to play a 1-3 Player game first, 
+  - the-witcher-old-world p.8 `10 Player Components` 5. Take the number of your Witcher Trophy Cards equal to the number of your oppo
+  - the-witcher-old-world p.9 `4/5-Player Setup Changes > Golden Rule` Golden Rule Card text supersedes the Rulebook: � If any text on a Card contradic
+  - the-witcher-old-world p.12 `PLAYER’S TURN EXPLAINED` PLAYER’S TURN EXPLAINED PHASE I: Movement and Actions The Witcher travels across
+  - the-witcher-old-world p.12 `GAME BASICS > 1. Movement` 1. Movement To Move: Discard a Card from your hand to move your miniature to a C
+  - the-witcher-old-world p.13 `PLAYER’S TURN EXPLAINED > 3. Make a choice, either` 3. Make a choice, either: Go back to step 1 – Movement (above), or Proceed to Ph
+  - the-witcher-old-world p.18 `RESULTS > crossbow` crossbow Once per Fight: � All the effects on the Event Cards, wheth- er positiv
+  - the-witcher-old-world p.24 `WITCHER’S FIGHT TURN > 3. Resolving a Card Combo >` c) Performing a Special Effects After raising your Shield level, you may now per
+  - the-witcher-old-world p.35 `WITCHERS SPECIALTIES ! > LOCATION ACTIONS` LOCATION ACTIONS Traveling and Taking Actions on the Map is done by a Player dur
+
+### turn: truth pages [12, 13]
+
+- **+** `plan` "що робити у свій хід" -> route `turn`, general=False, seeds=0, setup_missing=False
+  - the-witcher-old-world p.12 `PLAYER’S TURN EXPLAINED` PLAYER’S TURN EXPLAINED PHASE I: Movement and Actions The Witcher travels across
+  - the-witcher-old-world p.12 `PLAYER’S TURN EXPLAINED` […] Otto leaned towards me over the table, his eyes a little unfocused now from 
+  - the-witcher-old-world p.13 `PLAYER’S TURN EXPLAINED > 3. Make a choice, either` Hand-Limit Location Action Clarifications � You may perform a Location Action re
+  - the-witcher-old-world p.13 `PLAYER’S TURN EXPLAINED > 1. Movement > Connected ` Witcher You can choose to play Dice Poker with another Witcher at your current L
+  - the-witcher-old-world p.13 `PLAYER’S TURN EXPLAINED > 2. Dice Poker and Locati` 2. Dice Poker and Location Action You may perform a Location Action and/or play 
+  - the-witcher-old-world p.13 `PLAYER’S TURN EXPLAINED > 3. Make a choice, either` 3. Make a choice, either: Go back to step 1 – Movement (above), or Proceed to Ph
+  - the-witcher-old-world p.15 `RESULTS > PHASE II: Fight / Meditate / Explore` PHASE II: Fight / Meditate / Explore At any point of the Phase I, you may decide
+  - the-witcher-old-world p.15 `RESULTS > Fight` Fight On your Turn, you may Fight once; either, against another Witcher or, agai
+  - the-witcher-old-world p.15 `RESULTS > Meditate` Meditate Instead of choosing to Fight or Explore, you may Med- itate. You can on
+  - the-witcher-old-world p.15 `RESULTS > Fight > b) Monster Fight` b) Monster Fight � You may choose to Fight a Monster in your Lo- cation (marked 
+  - the-witcher-old-world p.18 `RESULTS > crossbow` crossbow Once per Fight: � All the effects on the Event Cards, wheth- er positiv
+  - the-witcher-old-world p.18 `RESULTS > Explore > Event Cards Clarifications` Event Cards Clarifications � Encounter Cards are numbered on the back side; try 
+  - the-witcher-old-world p.18,19 `RESULTS > PHASE III: Drawing and Gaining Cards > A` Action Cards Cost Note: When you lower your Defense as a Result of Exploration o
+  - the-witcher-old-world p.22 `WITCHER’S FIGHT TURN` WITCHER’S FIGHT TURN Potions, Specialties and Effects Clarifications Each Turn r
+  - the-witcher-old-world p.24 `WITCHER’S FIGHT TURN > 3. Resolving a Card Combo >` c) Performing a Special Effects After raising your Shield level, you may now per
+  - the-witcher-old-world p.25 `MONSTER FIGHT TURN` MONSTER FIGHT TURN In the Monster Fight Turn, all other Players will decide on t
+- **+** `routing` "що робити у свій хід" -> route `turn`, general=False, seeds=0, setup_missing=False
+  - the-witcher-old-world p.12 `PLAYER’S TURN EXPLAINED` PLAYER’S TURN EXPLAINED PHASE I: Movement and Actions The Witcher travels across
+  - the-witcher-old-world p.12 `PLAYER’S TURN EXPLAINED` […] Otto leaned towards me over the table, his eyes a little unfocused now from 
+  - the-witcher-old-world p.13 `PLAYER’S TURN EXPLAINED > 3. Make a choice, either` Hand-Limit Location Action Clarifications � You may perform a Location Action re
+  - the-witcher-old-world p.13 `PLAYER’S TURN EXPLAINED > 3. Make a choice, either` 3. Make a choice, either: Go back to step 1 – Movement (above), or Proceed to Ph
+  - the-witcher-old-world p.13 `PLAYER’S TURN EXPLAINED > 2. Dice Poker and Locati` 2. Dice Poker and Location Action You may perform a Location Action and/or play 
+  - the-witcher-old-world p.15 `RESULTS > PHASE II: Fight / Meditate / Explore` PHASE II: Fight / Meditate / Explore At any point of the Phase I, you may decide
+  - the-witcher-old-world p.15 `RESULTS > Fight` Fight On your Turn, you may Fight once; either, against another Witcher or, agai
+  - the-witcher-old-world p.15 `RESULTS > Meditate` Meditate Instead of choosing to Fight or Explore, you may Med- itate. You can on
+  - the-witcher-old-world p.15 `RESULTS > Fight > b) Monster Fight` b) Monster Fight � You may choose to Fight a Monster in your Lo- cation (marked 
+  - the-witcher-old-world p.16 `RESULTS > Explore` Explore Instead of choosing to Fight or Meditate, you may choose to Explore. Whe
+  - the-witcher-old-world p.16 `RESULTS > Fight > Exploration Cards` Exploration Cards Exploration Cards are divided into 3 sections: 1. The Introduc
+  - the-witcher-old-world p.18 `RESULTS > crossbow` crossbow Once per Fight: � All the effects on the Event Cards, wheth- er positiv
+  - the-witcher-old-world p.18 `RESULTS > Explore > Event Cards Clarifications` Event Cards Clarifications � Encounter Cards are numbered on the back side; try 
+  - the-witcher-old-world p.22 `WITCHER’S FIGHT TURN` WITCHER’S FIGHT TURN Potions, Specialties and Effects Clarifications Each Turn r
+  - the-witcher-old-world p.24 `WITCHER’S FIGHT TURN > 3. Resolving a Card Combo >` c) Performing a Special Effects After raising your Shield level, you may now per
+  - the-witcher-old-world p.25 `MONSTER FIGHT TURN` MONSTER FIGHT TURN In the Monster Fight Turn, all other Players will decide on t
+- **+** `plan` "what do I do on my turn" -> route `turn`, general=False, seeds=0, setup_missing=False
+  - the-witcher-old-world p.12 `PLAYER’S TURN EXPLAINED` PLAYER’S TURN EXPLAINED PHASE I: Movement and Actions The Witcher travels across
+  - the-witcher-old-world p.12 `PLAYER’S TURN EXPLAINED` […] Otto leaned towards me over the table, his eyes a little unfocused now from 
+  - the-witcher-old-world p.13 `PLAYER’S TURN EXPLAINED > 3. Make a choice, either` Hand-Limit Location Action Clarifications � You may perform a Location Action re
+  - the-witcher-old-world p.13 `PLAYER’S TURN EXPLAINED > 1. Movement > Connected ` Witcher You can choose to play Dice Poker with another Witcher at your current L
+  - the-witcher-old-world p.13 `PLAYER’S TURN EXPLAINED > 2. Dice Poker and Locati` 2. Dice Poker and Location Action You may perform a Location Action and/or play 
+  - the-witcher-old-world p.13 `PLAYER’S TURN EXPLAINED > 3. Make a choice, either` 3. Make a choice, either: Go back to step 1 – Movement (above), or Proceed to Ph
+  - the-witcher-old-world p.15 `RESULTS > PHASE II: Fight / Meditate / Explore` PHASE II: Fight / Meditate / Explore At any point of the Phase I, you may decide
+  - the-witcher-old-world p.15 `RESULTS > Fight` Fight On your Turn, you may Fight once; either, against another Witcher or, agai
+  - the-witcher-old-world p.15 `RESULTS > Meditate` Meditate Instead of choosing to Fight or Explore, you may Med- itate. You can on
+  - the-witcher-old-world p.15 `RESULTS > Fight > b) Monster Fight` b) Monster Fight � You may choose to Fight a Monster in your Lo- cation (marked 
+  - the-witcher-old-world p.17 `RESULTS > Explore > Exploration Cards Clarificatio` These Cards are kept by the Active Player near their Player Board for the entire
+  - the-witcher-old-world p.18 `RESULTS > crossbow` crossbow Once per Fight: � All the effects on the Event Cards, wheth- er positiv
+  - the-witcher-old-world p.18 `RESULTS > Explore > Event Cards Clarifications` Event Cards Clarifications � Encounter Cards are numbered on the back side; try 
+  - the-witcher-old-world p.18,19 `RESULTS > PHASE III: Drawing and Gaining Cards > A` Action Cards Cost Note: When you lower your Defense as a Result of Exploration o
+  - the-witcher-old-world p.22 `WITCHER’S FIGHT TURN` WITCHER’S FIGHT TURN Potions, Specialties and Effects Clarifications Each Turn r
+  - the-witcher-old-world p.22 `WITCHER’S FIGHT TURN > 1. Using Potions, Specialti` 1. Using Potions, Specialties, and Effects Potions: You may use one or more Poti
+  - the-witcher-old-world p.25 `MONSTER FIGHT TURN` MONSTER FIGHT TURN In the Monster Fight Turn, all other Players will decide on t
+- **+** `routing` "what do I do on my turn" -> route `turn`, general=False, seeds=0, setup_missing=False
+  - the-witcher-old-world p.12 `PLAYER’S TURN EXPLAINED` PLAYER’S TURN EXPLAINED PHASE I: Movement and Actions The Witcher travels across
+  - the-witcher-old-world p.12 `PLAYER’S TURN EXPLAINED` […] Otto leaned towards me over the table, his eyes a little unfocused now from 
+  - the-witcher-old-world p.13 `PLAYER’S TURN EXPLAINED > 3. Make a choice, either` 3. Make a choice, either: Go back to step 1 – Movement (above), or Proceed to Ph
+  - the-witcher-old-world p.13 `PLAYER’S TURN EXPLAINED > 1. Movement > Connected ` Witcher You can choose to play Dice Poker with another Witcher at your current L
+  - the-witcher-old-world p.13 `PLAYER’S TURN EXPLAINED > 2. Dice Poker and Locati` 2. Dice Poker and Location Action You may perform a Location Action and/or play 
+  - the-witcher-old-world p.13 `PLAYER’S TURN EXPLAINED > 3. Make a choice, either` Hand-Limit Location Action Clarifications � You may perform a Location Action re
+  - the-witcher-old-world p.15 `RESULTS > PHASE II: Fight / Meditate / Explore` PHASE II: Fight / Meditate / Explore At any point of the Phase I, you may decide
+  - the-witcher-old-world p.15 `RESULTS > Fight` Fight On your Turn, you may Fight once; either, against another Witcher or, agai
+  - the-witcher-old-world p.15 `RESULTS > Meditate` Meditate Instead of choosing to Fight or Explore, you may Med- itate. You can on
+  - the-witcher-old-world p.15 `RESULTS > Fight > b) Monster Fight` b) Monster Fight � You may choose to Fight a Monster in your Lo- cation (marked 
+  - the-witcher-old-world p.17 `RESULTS > Explore > Exploration Cards Clarificatio` These Cards are kept by the Active Player near their Player Board for the entire
+  - the-witcher-old-world p.18 `RESULTS > crossbow` crossbow Once per Fight: � All the effects on the Event Cards, wheth- er positiv
+  - the-witcher-old-world p.18 `RESULTS > Explore > Event Cards Clarifications` Event Cards Clarifications � Encounter Cards are numbered on the back side; try 
+  - the-witcher-old-world p.18,19 `RESULTS > PHASE III: Drawing and Gaining Cards > A` Action Cards Cost Note: When you lower your Defense as a Result of Exploration o
+  - the-witcher-old-world p.22 `WITCHER’S FIGHT TURN` WITCHER’S FIGHT TURN Potions, Specialties and Effects Clarifications Each Turn r
+  - the-witcher-old-world p.22 `WITCHER’S FIGHT TURN > 1. Using Potions, Specialti` 1. Using Potions, Specialties, and Effects Potions: You may use one or more Poti
+  - the-witcher-old-world p.25 `MONSTER FIGHT TURN` MONSTER FIGHT TURN In the Monster Fight Turn, all other Players will decide on t
+- **+** `plan` "розпиши, з чого складається хід гравця" -> route `turn`, general=False, seeds=0, setup_missing=False
+  - the-witcher-old-world p.12 `PLAYER’S TURN EXPLAINED` PLAYER’S TURN EXPLAINED PHASE I: Movement and Actions The Witcher travels across
+  - the-witcher-old-world p.12 `PLAYER’S TURN EXPLAINED` […] Otto leaned towards me over the table, his eyes a little unfocused now from 
+  - the-witcher-old-world p.13 `PLAYER’S TURN EXPLAINED > 1. Movement > Connected ` Witcher You can choose to play Dice Poker with another Witcher at your current L
+  - the-witcher-old-world p.13 `PLAYER’S TURN EXPLAINED > 2. Dice Poker and Locati` 2. Dice Poker and Location Action You may perform a Location Action and/or play 
+  - the-witcher-old-world p.13 `PLAYER’S TURN EXPLAINED > 3. Make a choice, either` 3. Make a choice, either: Go back to step 1 – Movement (above), or Proceed to Ph
+  - the-witcher-old-world p.15 `RESULTS > PHASE II: Fight / Meditate / Explore` PHASE II: Fight / Meditate / Explore At any point of the Phase I, you may decide
+  - the-witcher-old-world p.15 `RESULTS > Meditate` Meditate Instead of choosing to Fight or Explore, you may Med- itate. You can on
+  - the-witcher-old-world p.15 `RESULTS > Fight` Fight On your Turn, you may Fight once; either, against another Witcher or, agai
+  - the-witcher-old-world p.15 `RESULTS > Fight > b) Monster Fight` b) Monster Fight � You may choose to Fight a Monster in your Lo- cation (marked 
+  - the-witcher-old-world p.22 `WITCHER’S FIGHT TURN` WITCHER’S FIGHT TURN Potions, Specialties and Effects Clarifications Each Turn r
+  - the-witcher-old-world p.22 `WITCHER’S FIGHT TURN > 1. Using Potions, Specialti` 1. Using Potions, Specialties, and Effects Potions: You may use one or more Poti
+  - the-witcher-old-world p.22 `WITCHER’S FIGHT TURN > 1. Using Potions, Specialti` Witcher Sp ec ialty: You may use your Witcher Specialty following the de- script
+  - the-witcher-old-world p.23 `WITCHER’S FIGHT TURN > 3. Resolving a Card Combo` 3. Resolving a Card Combo Note: The color must only match the Combo Extension Co
+  - the-witcher-old-world p.23 `WITCHER’S FIGHT TURN > 2. Playing a Card Combo > C` Card Details: Each Card has a color, and most have Combo Extensions allowing to 
+  - the-witcher-old-world p.25 `MONSTER FIGHT TURN` MONSTER FIGHT TURN In the Monster Fight Turn, all other Players will decide on t
+  - the-witcher-old-world p.25 `MONSTER FIGHT TURN > - Charge` - Charge - Bite In the future Monster Fight Turns, Players will choose the Attac
+- **+** `routing` "розпиши, з чого складається хід гравця" -> route `turn`, general=False, seeds=0, setup_missing=False
+  - the-witcher-old-world p.12 `PLAYER’S TURN EXPLAINED` PLAYER’S TURN EXPLAINED PHASE I: Movement and Actions The Witcher travels across
+  - the-witcher-old-world p.12 `PLAYER’S TURN EXPLAINED` […] Otto leaned towards me over the table, his eyes a little unfocused now from 
+  - the-witcher-old-world p.13 `PLAYER’S TURN EXPLAINED > 1. Movement > Connected ` Witcher You can choose to play Dice Poker with another Witcher at your current L
+  - the-witcher-old-world p.15 `RESULTS > PHASE II: Fight / Meditate / Explore` PHASE II: Fight / Meditate / Explore At any point of the Phase I, you may decide
+  - the-witcher-old-world p.15 `RESULTS > Meditate` Meditate Instead of choosing to Fight or Explore, you may Med- itate. You can on
+  - the-witcher-old-world p.15 `RESULTS > Fight` Fight On your Turn, you may Fight once; either, against another Witcher or, agai
+  - the-witcher-old-world p.17 `RESULTS > Explore > Exploration Cards Clarificatio` Resolving a Quest Players resolve the Quests they have during Phase I of any of 
+  - the-witcher-old-world p.17 `RESULTS > Explore > Exploration Cards Clarificatio` b) Quest Result Some results depict a Quest keyword . � This Card is now your Qu
+  - the-witcher-old-world p.17 `RESULTS > Explore > Exploration Cards Clarificatio` These Cards are kept by the Active Player near their Player Board for the entire
+  - the-witcher-old-world p.17 `RESULTS > Explore > Exploration Cards Clarificatio` Results Exploration Cards can provide 2 different types of Re- sult: Instant and
+  - the-witcher-old-world p.18 `RESULTS > Explore > Event Cards Clarifications` Event Cards Clarifications � Encounter Cards are numbered on the back side; try 
+  - the-witcher-old-world p.22 `WITCHER’S FIGHT TURN` WITCHER’S FIGHT TURN Potions, Specialties and Effects Clarifications Each Turn r
+  - the-witcher-old-world p.22 `WITCHER’S FIGHT TURN > 1. Using Potions, Specialti` 1. Using Potions, Specialties, and Effects Potions: You may use one or more Poti
+  - the-witcher-old-world p.22 `WITCHER’S FIGHT TURN > 1. Using Potions, Specialti` Witcher Sp ec ialty: You may use your Witcher Specialty following the de- script
+  - the-witcher-old-world p.25 `MONSTER FIGHT TURN` MONSTER FIGHT TURN In the Monster Fight Turn, all other Players will decide on t
+  - the-witcher-old-world p.25 `MONSTER FIGHT TURN > - Charge` - Charge - Bite In the future Monster Fight Turns, Players will choose the Attac
+
+## Game of Thrones HBO (base `game-of-thrones-hbo`)
+
+### setup: truth pages [6]
+
+- **+** `plan` "як почати гру / перші кроки: покроково розпиши, як почати гру" -> route `setup`, general=False, seeds=4, setup_missing=False
+  - game-of-thrones-hbo p.6 `Game Setup` Game Setup Before each game begins, sort all of the cards into three facedown de
+  - game-of-thrones-hbo p.6 `Game Setup > 2. Determine Houses` 2. Determine Houses Determine which player controls House Lannister and which pl
+  - game-of-thrones-hbo p.6 `Game Setup > 3. Create Plot Decks` 3. Create Plot Decks Look through all of the plots and create two plot decks , o
+  - game-of-thrones-hbo p.6 `Game Setup > 4. Shuffle Draw Decks` 4. Shuffle Draw Decks Each player shuffles his draw deck until the cards are suf
+  - game-of-thrones-hbo p.6 `Game Setup > 7. Draw Starting Hand` 7. Draw Starting Hand Each player draws cards from his draw deck until he has se
+  - game-of-thrones-hbo p.6 `Game Setup > 6. Place Setup Cards` 6. Place Setup Cards Each player now has a chance to secretly place setup cards 
+  - game-of-thrones-hbo p.7 `Game Setup > Example Play Area` Example Play Area 1. Treasury 6. Lannister cards in play 11. Stark draw deck 16.
+  - game-of-thrones-hbo p.8 `Game Setup > Round Sequence > Phase 1: Plot` Phase 1: Plot At the beginning of the plot phase, each player de- cides which pl
+  - game-of-thrones-hbo p.8 `Game Setup > Example Play Area > Phase 2: Draw` Phase 2: Draw Each player draws two cards from his draw deck and adds them to hi
+  - game-of-thrones-hbo p.8 `Game Setup > Example Play Area` When the active player begins his turn in the mar- shalling phase, he first dete
+  - game-of-thrones-hbo p.8 `Game Setup > Round Sequence` Round Sequence Game of Thrones takes place over multiple rounds , with each roun
+  - game-of-thrones-hbo p.8 `Game Setup > Example Play Area` Finally, all revealed plots with an ability that be- gins with the phrase “when 
+  - game-of-thrones-hbo p.9 `Game Setup > Round Sequence > Income Bonuses` 1. Declare attackers. 2. Declare defenders. 3. Resolve. Before and between each 
+  - game-of-thrones-hbo p.9,10 `Game Setup > Round Sequence > Income Bonuses > Ste` Step 3: Resolve standing position kneeling position Add the strengths of all the
+  - game-of-thrones-hbo p.9 `Game Setup > Round Sequence > Income Bonuses > Ste` Step 2: Declare Defenders Standing and Kneeling When a player plays a character,
+- **+** `routing` "як почати гру / перші кроки: покроково розпиши, як почати гру" -> route `setup`, general=False, seeds=4, setup_missing=False
+  - game-of-thrones-hbo p.6 `Game Setup` Game Setup Before each game begins, sort all of the cards into three facedown de
+  - game-of-thrones-hbo p.6 `Game Setup > 2. Determine Houses` 2. Determine Houses Determine which player controls House Lannister and which pl
+  - game-of-thrones-hbo p.6 `Game Setup > 3. Create Plot Decks` 3. Create Plot Decks Look through all of the plots and create two plot decks , o
+  - game-of-thrones-hbo p.6 `Game Setup > 4. Shuffle Draw Decks` 4. Shuffle Draw Decks Each player shuffles his draw deck until the cards are suf
+  - game-of-thrones-hbo p.6 `Game Setup > 7. Draw Starting Hand` 7. Draw Starting Hand Each player draws cards from his draw deck until he has se
+  - game-of-thrones-hbo p.6 `Game Setup > 6. Place Setup Cards` 6. Place Setup Cards Each player now has a chance to secretly place setup cards 
+  - game-of-thrones-hbo p.7 `Game Setup > Example Play Area` Example Play Area 1. Treasury 6. Lannister cards in play 11. Stark draw deck 16.
+  - game-of-thrones-hbo p.8 `Game Setup > Round Sequence > Phase 1: Plot` Phase 1: Plot At the beginning of the plot phase, each player de- cides which pl
+  - game-of-thrones-hbo p.8 `Game Setup > Example Play Area > Phase 2: Draw` Phase 2: Draw Each player draws two cards from his draw deck and adds them to hi
+  - game-of-thrones-hbo p.8 `Game Setup > Example Play Area` When the active player begins his turn in the mar- shalling phase, he first dete
+  - game-of-thrones-hbo p.8 `Game Setup > Round Sequence` Round Sequence Game of Thrones takes place over multiple rounds , with each roun
+  - game-of-thrones-hbo p.8 `Game Setup > Example Play Area` Finally, all revealed plots with an ability that be- gins with the phrase “when 
+  - game-of-thrones-hbo p.9 `Game Setup > Round Sequence > Income Bonuses` 1. Declare attackers. 2. Declare defenders. 3. Resolve. Before and between each 
+  - game-of-thrones-hbo p.9,10 `Game Setup > Round Sequence > Income Bonuses > Ste` Step 3: Resolve standing position kneeling position Add the strengths of all the
+  - game-of-thrones-hbo p.9 `Game Setup > Round Sequence > Income Bonuses > Ste` Step 2: Declare Defenders Standing and Kneeling When a player plays a character,
+- **+** `plan` "how do I set up the game" -> route `setup`, general=False, seeds=4, setup_missing=False
+  - game-of-thrones-hbo p.5 `Component Overview > Event & Plot Card Anatomy` 12. Initiative Value: A number that determines which player wins the initiative 
+  - game-of-thrones-hbo p.6 `Game Setup` Game Setup Before each game begins, sort all of the cards into three facedown de
+  - game-of-thrones-hbo p.6 `Game Setup > 2. Determine Houses` 2. Determine Houses Determine which player controls House Lannister and which pl
+  - game-of-thrones-hbo p.6 `Game Setup > 3. Create Plot Decks` 3. Create Plot Decks Look through all of the plots and create two plot decks , o
+  - game-of-thrones-hbo p.6 `Game Setup > 4. Shuffle Draw Decks` 4. Shuffle Draw Decks Each player shuffles his draw deck until the cards are suf
+  - game-of-thrones-hbo p.6 `Game Setup > 7. Draw Starting Hand` 7. Draw Starting Hand Each player draws cards from his draw deck until he has se
+  - game-of-thrones-hbo p.6 `Game Setup > 6. Place Setup Cards` 6. Place Setup Cards Each player now has a chance to secretly place setup cards 
+  - game-of-thrones-hbo p.7 `Game Setup > Example Play Area` Example Play Area 1. Treasury 6. Lannister cards in play 11. Stark draw deck 16.
+  - game-of-thrones-hbo p.8 `Game Setup > Round Sequence > Phase 1: Plot` Phase 1: Plot At the beginning of the plot phase, each player de- cides which pl
+  - game-of-thrones-hbo p.8 `Game Setup > Example Play Area` When the active player begins his turn in the mar- shalling phase, he first dete
+  - game-of-thrones-hbo p.8 `Game Setup > Round Sequence` Round Sequence Game of Thrones takes place over multiple rounds , with each roun
+  - game-of-thrones-hbo p.8 `Game Setup > Example Play Area` Finally, all revealed plots with an ability that be- gins with the phrase “when 
+  - game-of-thrones-hbo p.8 `Game Setup > Playing Cards` Playing Cards A card is “played” when its owner takes the card from his hand and
+  - game-of-thrones-hbo p.8,9 `Game Setup > Income Bonuses` Income Bonuses Some cards have a large gold coin im- printed with a number such 
+  - game-of-thrones-hbo p.9 `Game Setup > Round Sequence > Income Bonuses` 1. Declare attackers. 2. Declare defenders. 3. Resolve. Before and between each 
+  - game-of-thrones-hbo p.11 `Game Setup > Round Sequence > Example of a Challen` Phase 5: Dominance At the beginning of the dominance phase, each player counts t
+- **+** `routing` "how do I set up the game" -> route `setup`, general=False, seeds=4, setup_missing=False
+  - game-of-thrones-hbo p.6 `Game Setup` Game Setup Before each game begins, sort all of the cards into three facedown de
+  - game-of-thrones-hbo p.6 `Game Setup > 2. Determine Houses` 2. Determine Houses Determine which player controls House Lannister and which pl
+  - game-of-thrones-hbo p.6 `Game Setup > 3. Create Plot Decks` 3. Create Plot Decks Look through all of the plots and create two plot decks , o
+  - game-of-thrones-hbo p.6 `Game Setup > 4. Shuffle Draw Decks` 4. Shuffle Draw Decks Each player shuffles his draw deck until the cards are suf
+  - game-of-thrones-hbo p.6 `Game Setup > 7. Draw Starting Hand` 7. Draw Starting Hand Each player draws cards from his draw deck until he has se
+  - game-of-thrones-hbo p.6 `Game Setup > 6. Place Setup Cards` 6. Place Setup Cards Each player now has a chance to secretly place setup cards 
+  - game-of-thrones-hbo p.7 `Game Setup > Example Play Area` Example Play Area 1. Treasury 6. Lannister cards in play 11. Stark draw deck 16.
+  - game-of-thrones-hbo p.8 `Game Setup > Round Sequence > Phase 1: Plot` Phase 1: Plot At the beginning of the plot phase, each player de- cides which pl
+  - game-of-thrones-hbo p.8 `Game Setup > Example Play Area` When the active player begins his turn in the mar- shalling phase, he first dete
+  - game-of-thrones-hbo p.8 `Game Setup > Round Sequence` Round Sequence Game of Thrones takes place over multiple rounds , with each roun
+  - game-of-thrones-hbo p.8 `Game Setup > Example Play Area` Finally, all revealed plots with an ability that be- gins with the phrase “when 
+  - game-of-thrones-hbo p.8 `Game Setup > Playing Cards` Playing Cards A card is “played” when its owner takes the card from his hand and
+  - game-of-thrones-hbo p.8,9 `Game Setup > Income Bonuses` Income Bonuses Some cards have a large gold coin im- printed with a number such 
+  - game-of-thrones-hbo p.9 `Game Setup > Round Sequence > Income Bonuses` 1. Declare attackers. 2. Declare defenders. 3. Resolve. Before and between each 
+  - game-of-thrones-hbo p.11 `Game Setup > Round Sequence > Example of a Challen` Phase 5: Dominance At the beginning of the dominance phase, each player counts t
+- **+** `plan` "розпиши підготовку покроково" -> route `setup`, general=False, seeds=4, setup_missing=False
+  - game-of-thrones-hbo p.6 `Game Setup` Game Setup Before each game begins, sort all of the cards into three facedown de
+  - game-of-thrones-hbo p.6 `Game Setup > 2. Determine Houses` 2. Determine Houses Determine which player controls House Lannister and which pl
+  - game-of-thrones-hbo p.6 `Game Setup > 3. Create Plot Decks` 3. Create Plot Decks Look through all of the plots and create two plot decks , o
+  - game-of-thrones-hbo p.6 `Game Setup > 4. Shuffle Draw Decks` 4. Shuffle Draw Decks Each player shuffles his draw deck until the cards are suf
+  - game-of-thrones-hbo p.6 `Game Setup > 6. Place Setup Cards` 6. Place Setup Cards Each player now has a chance to secretly place setup cards 
+  - game-of-thrones-hbo p.6 `Game Setup > 7. Draw Starting Hand` 7. Draw Starting Hand Each player draws cards from his draw deck until he has se
+  - game-of-thrones-hbo p.7 `Game Setup > Example Play Area` Example Play Area 1. Treasury 6. Lannister cards in play 11. Stark draw deck 16.
+  - game-of-thrones-hbo p.8 `Game Setup > Round Sequence` Round Sequence Game of Thrones takes place over multiple rounds , with each roun
+  - game-of-thrones-hbo p.8 `Game Setup > Example Play Area > Phase 2: Draw` Phase 2: Draw Each player draws two cards from his draw deck and adds them to hi
+  - game-of-thrones-hbo p.8 `Game Setup > Round Sequence > Phase 1: Plot` Phase 1: Plot At the beginning of the plot phase, each player de- cides which pl
+  - game-of-thrones-hbo p.8 `Game Setup > Example Play Area` Finally, all revealed plots with an ability that be- gins with the phrase “when 
+  - game-of-thrones-hbo p.9 `Game Setup > Round Sequence > Income Bonuses` 1. Declare attackers. 2. Declare defenders. 3. Resolve. Before and between each 
+  - game-of-thrones-hbo p.9,10 `Game Setup > Round Sequence > Income Bonuses > Ste` Step 3: Resolve standing position kneeling position Add the strengths of all the
+  - game-of-thrones-hbo p.9 `Game Setup > Round Sequence > Income Bonuses > Pha` Phase 4: Challenges The challenges phase is the center of conflict in Game of Th
+  - game-of-thrones-hbo p.10 `Game Setup > Round Sequence > Standing and Kneelin` Winning as the Defender If the defending player wins a challenge no claim effect
+- **+** `routing` "розпиши підготовку покроково" -> route `setup`, general=False, seeds=4, setup_missing=False
+  - game-of-thrones-hbo p.6 `Game Setup` Game Setup Before each game begins, sort all of the cards into three facedown de
+  - game-of-thrones-hbo p.6 `Game Setup > 2. Determine Houses` 2. Determine Houses Determine which player controls House Lannister and which pl
+  - game-of-thrones-hbo p.6 `Game Setup > 3. Create Plot Decks` 3. Create Plot Decks Look through all of the plots and create two plot decks , o
+  - game-of-thrones-hbo p.6 `Game Setup > 4. Shuffle Draw Decks` 4. Shuffle Draw Decks Each player shuffles his draw deck until the cards are suf
+  - game-of-thrones-hbo p.6 `Game Setup > 6. Place Setup Cards` 6. Place Setup Cards Each player now has a chance to secretly place setup cards 
+  - game-of-thrones-hbo p.6 `Game Setup > 7. Draw Starting Hand` 7. Draw Starting Hand Each player draws cards from his draw deck until he has se
+  - game-of-thrones-hbo p.7 `Game Setup > Example Play Area` Example Play Area 1. Treasury 6. Lannister cards in play 11. Stark draw deck 16.
+  - game-of-thrones-hbo p.8 `Game Setup > Round Sequence` Round Sequence Game of Thrones takes place over multiple rounds , with each roun
+  - game-of-thrones-hbo p.8 `Game Setup > Example Play Area > Phase 2: Draw` Phase 2: Draw Each player draws two cards from his draw deck and adds them to hi
+  - game-of-thrones-hbo p.8 `Game Setup > Round Sequence > Phase 1: Plot` Phase 1: Plot At the beginning of the plot phase, each player de- cides which pl
+  - game-of-thrones-hbo p.8 `Game Setup > Example Play Area` Finally, all revealed plots with an ability that be- gins with the phrase “when 
+  - game-of-thrones-hbo p.9 `Game Setup > Round Sequence > Income Bonuses` 1. Declare attackers. 2. Declare defenders. 3. Resolve. Before and between each 
+  - game-of-thrones-hbo p.9,10 `Game Setup > Round Sequence > Income Bonuses > Ste` Step 3: Resolve standing position kneeling position Add the strengths of all the
+  - game-of-thrones-hbo p.9 `Game Setup > Round Sequence > Income Bonuses > Pha` Phase 4: Challenges The challenges phase is the center of conflict in Game of Th
+  - game-of-thrones-hbo p.10 `Game Setup > Round Sequence > Standing and Kneelin` Winning as the Defender If the defending player wins a challenge no claim effect
+
+### turn: truth pages [8, 9]
+
+- **+** `plan` "що робити у свій хід" -> route `turn`, general=False, seeds=0, setup_missing=False
+  - game-of-thrones-hbo p.6 `Game Setup > 7. Draw Starting Hand` 7. Draw Starting Hand Each player draws cards from his draw deck until he has se
+  - game-of-thrones-hbo p.6 `Game Setup > 4. Shuffle Draw Decks` 4. Shuffle Draw Decks Each player shuffles his draw deck until the cards are suf
+  - game-of-thrones-hbo p.6 `Game Setup > 3. Create Plot Decks` 3. Create Plot Decks Look through all of the plots and create two plot decks , o
+  - game-of-thrones-hbo p.6 `Game Setup` Game Setup Before each game begins, sort all of the cards into three facedown de
+  - game-of-thrones-hbo p.6 `Game Setup > 2. Determine Houses` 2. Determine Houses Determine which player controls House Lannister and which pl
+  - game-of-thrones-hbo p.6 `Game Setup > 6. Place Setup Cards` 6. Place Setup Cards Each player now has a chance to secretly place setup cards 
+  - game-of-thrones-hbo p.7 `Game Setup > Example Play Area` Example Play Area 1. Treasury 6. Lannister cards in play 11. Stark draw deck 16.
+  - game-of-thrones-hbo p.8 `Game Setup > Round Sequence` Round Sequence Game of Thrones takes place over multiple rounds , with each roun
+  - game-of-thrones-hbo p.8 `Game Setup > Round Sequence > Phase 1: Plot` Phase 1: Plot At the beginning of the plot phase, each player de- cides which pl
+  - game-of-thrones-hbo p.8 `Game Setup > Example Play Area > Phase 2: Draw` Phase 2: Draw Each player draws two cards from his draw deck and adds them to hi
+  - game-of-thrones-hbo p.8 `Game Setup > Example Play Area` When the active player begins his turn in the mar- shalling phase, he first dete
+  - game-of-thrones-hbo p.8 `Game Setup > Playing Cards` Playing Cards A card is “played” when its owner takes the card from his hand and
+  - game-of-thrones-hbo p.9 `Game Setup > Round Sequence > Income Bonuses > Pha` Phase 4: Challenges The challenges phase is the center of conflict in Game of Th
+  - game-of-thrones-hbo p.9 `Game Setup > Round Sequence > Income Bonuses` 1. Declare attackers. 2. Declare defenders. 3. Resolve. Before and between each 
+  - game-of-thrones-hbo p.11 `Game Setup > Round Sequence > Example of a Challen` Phase 5: Dominance At the beginning of the dominance phase, each player counts t
+- **+** `routing` "що робити у свій хід" -> route `turn`, general=False, seeds=0, setup_missing=False
+  - game-of-thrones-hbo p.6 `Game Setup > 7. Draw Starting Hand` 7. Draw Starting Hand Each player draws cards from his draw deck until he has se
+  - game-of-thrones-hbo p.6 `Game Setup > 4. Shuffle Draw Decks` 4. Shuffle Draw Decks Each player shuffles his draw deck until the cards are suf
+  - game-of-thrones-hbo p.6 `Game Setup > 3. Create Plot Decks` 3. Create Plot Decks Look through all of the plots and create two plot decks , o
+  - game-of-thrones-hbo p.6 `Game Setup` Game Setup Before each game begins, sort all of the cards into three facedown de
+  - game-of-thrones-hbo p.6 `Game Setup > 2. Determine Houses` 2. Determine Houses Determine which player controls House Lannister and which pl
+  - game-of-thrones-hbo p.6 `Game Setup > 6. Place Setup Cards` 6. Place Setup Cards Each player now has a chance to secretly place setup cards 
+  - game-of-thrones-hbo p.7 `Game Setup > Example Play Area` Example Play Area 1. Treasury 6. Lannister cards in play 11. Stark draw deck 16.
+  - game-of-thrones-hbo p.8 `Game Setup > Round Sequence` Round Sequence Game of Thrones takes place over multiple rounds , with each roun
+  - game-of-thrones-hbo p.8 `Game Setup > Round Sequence > Phase 1: Plot` Phase 1: Plot At the beginning of the plot phase, each player de- cides which pl
+  - game-of-thrones-hbo p.8 `Game Setup > Example Play Area > Phase 2: Draw` Phase 2: Draw Each player draws two cards from his draw deck and adds them to hi
+  - game-of-thrones-hbo p.8 `Game Setup > Example Play Area` When the active player begins his turn in the mar- shalling phase, he first dete
+  - game-of-thrones-hbo p.8 `Game Setup > Playing Cards` Playing Cards A card is “played” when its owner takes the card from his hand and
+  - game-of-thrones-hbo p.9 `Game Setup > Round Sequence > Income Bonuses > Pha` Phase 4: Challenges The challenges phase is the center of conflict in Game of Th
+  - game-of-thrones-hbo p.9 `Game Setup > Round Sequence > Income Bonuses` 1. Declare attackers. 2. Declare defenders. 3. Resolve. Before and between each 
+  - game-of-thrones-hbo p.11 `Game Setup > Round Sequence > Example of a Challen` Phase 5: Dominance At the beginning of the dominance phase, each player counts t
+- **+** `plan` "what do I do on my turn" -> route `turn`, general=False, seeds=0, setup_missing=False
+  - game-of-thrones-hbo p.6 `Game Setup > 7. Draw Starting Hand` 7. Draw Starting Hand Each player draws cards from his draw deck until he has se
+  - game-of-thrones-hbo p.6 `Game Setup > 4. Shuffle Draw Decks` 4. Shuffle Draw Decks Each player shuffles his draw deck until the cards are suf
+  - game-of-thrones-hbo p.6 `Game Setup` Game Setup Before each game begins, sort all of the cards into three facedown de
+  - game-of-thrones-hbo p.6 `Game Setup > 2. Determine Houses` 2. Determine Houses Determine which player controls House Lannister and which pl
+  - game-of-thrones-hbo p.6 `Game Setup > 3. Create Plot Decks` 3. Create Plot Decks Look through all of the plots and create two plot decks , o
+  - game-of-thrones-hbo p.6 `Game Setup > 6. Place Setup Cards` 6. Place Setup Cards Each player now has a chance to secretly place setup cards 
+  - game-of-thrones-hbo p.7 `Game Setup > Example Play Area` Example Play Area 1. Treasury 6. Lannister cards in play 11. Stark draw deck 16.
+  - game-of-thrones-hbo p.8 `Game Setup > Round Sequence` Round Sequence Game of Thrones takes place over multiple rounds , with each roun
+  - game-of-thrones-hbo p.8 `Game Setup > Round Sequence > Phase 1: Plot` Phase 1: Plot At the beginning of the plot phase, each player de- cides which pl
+  - game-of-thrones-hbo p.8 `Game Setup > Example Play Area > Phase 2: Draw` Phase 2: Draw Each player draws two cards from his draw deck and adds them to hi
+  - game-of-thrones-hbo p.8 `Game Setup > Playing Cards` Playing Cards A card is “played” when its owner takes the card from his hand and
+  - game-of-thrones-hbo p.8 `Game Setup > Example Play Area` When the active player begins his turn in the mar- shalling phase, he first dete
+  - game-of-thrones-hbo p.9 `Game Setup > Round Sequence > Income Bonuses > Pha` Phase 4: Challenges The challenges phase is the center of conflict in Game of Th
+  - game-of-thrones-hbo p.9 `Game Setup > Round Sequence > Income Bonuses` 1. Declare attackers. 2. Declare defenders. 3. Resolve. Before and between each 
+  - game-of-thrones-hbo p.11 `Game Setup > Round Sequence > Example of a Challen` Phase 5: Dominance At the beginning of the dominance phase, each player counts t
+- **+** `routing` "what do I do on my turn" -> route `turn`, general=False, seeds=0, setup_missing=False
+  - game-of-thrones-hbo p.6 `Game Setup > 7. Draw Starting Hand` 7. Draw Starting Hand Each player draws cards from his draw deck until he has se
+  - game-of-thrones-hbo p.6 `Game Setup > 4. Shuffle Draw Decks` 4. Shuffle Draw Decks Each player shuffles his draw deck until the cards are suf
+  - game-of-thrones-hbo p.6 `Game Setup` Game Setup Before each game begins, sort all of the cards into three facedown de
+  - game-of-thrones-hbo p.6 `Game Setup > 2. Determine Houses` 2. Determine Houses Determine which player controls House Lannister and which pl
+  - game-of-thrones-hbo p.6 `Game Setup > 3. Create Plot Decks` 3. Create Plot Decks Look through all of the plots and create two plot decks , o
+  - game-of-thrones-hbo p.6 `Game Setup > 6. Place Setup Cards` 6. Place Setup Cards Each player now has a chance to secretly place setup cards 
+  - game-of-thrones-hbo p.8 `Game Setup > Round Sequence` Round Sequence Game of Thrones takes place over multiple rounds , with each roun
+  - game-of-thrones-hbo p.8 `Game Setup > Round Sequence > Phase 1: Plot` Phase 1: Plot At the beginning of the plot phase, each player de- cides which pl
+  - game-of-thrones-hbo p.8 `Game Setup > Example Play Area > Phase 2: Draw` Phase 2: Draw Each player draws two cards from his draw deck and adds them to hi
+  - game-of-thrones-hbo p.8 `Game Setup > Playing Cards` Playing Cards A card is “played” when its owner takes the card from his hand and
+  - game-of-thrones-hbo p.8 `Game Setup > Example Play Area` When the active player begins his turn in the mar- shalling phase, he first dete
+  - game-of-thrones-hbo p.8 `Game Setup > Example Play Area` Finally, all revealed plots with an ability that be- gins with the phrase “when 
+  - game-of-thrones-hbo p.9 `Game Setup > Round Sequence > Income Bonuses > Pha` Phase 4: Challenges The challenges phase is the center of conflict in Game of Th
+  - game-of-thrones-hbo p.9 `Game Setup > Round Sequence > Income Bonuses` 1. Declare attackers. 2. Declare defenders. 3. Resolve. Before and between each 
+  - game-of-thrones-hbo p.11 `Game Setup > Round Sequence > Example of a Challen` Phase 5: Dominance At the beginning of the dominance phase, each player counts t
+- **+** `plan` "розпиши, з чого складається хід гравця" -> route `turn`, general=False, seeds=0, setup_missing=False
+  - game-of-thrones-hbo p.6 `Game Setup > 7. Draw Starting Hand` 7. Draw Starting Hand Each player draws cards from his draw deck until he has se
+  - game-of-thrones-hbo p.6 `Game Setup > 4. Shuffle Draw Decks` 4. Shuffle Draw Decks Each player shuffles his draw deck until the cards are suf
+  - game-of-thrones-hbo p.6 `Game Setup` Game Setup Before each game begins, sort all of the cards into three facedown de
+  - game-of-thrones-hbo p.6 `Game Setup > 2. Determine Houses` 2. Determine Houses Determine which player controls House Lannister and which pl
+  - game-of-thrones-hbo p.6 `Game Setup > 3. Create Plot Decks` 3. Create Plot Decks Look through all of the plots and create two plot decks , o
+  - game-of-thrones-hbo p.6 `Game Setup > 6. Place Setup Cards` 6. Place Setup Cards Each player now has a chance to secretly place setup cards 
+  - game-of-thrones-hbo p.7 `Game Setup > Example Play Area` Example Play Area 1. Treasury 6. Lannister cards in play 11. Stark draw deck 16.
+  - game-of-thrones-hbo p.8 `Game Setup > Round Sequence` Round Sequence Game of Thrones takes place over multiple rounds , with each roun
+  - game-of-thrones-hbo p.8 `Game Setup > Round Sequence > Phase 1: Plot` Phase 1: Plot At the beginning of the plot phase, each player de- cides which pl
+  - game-of-thrones-hbo p.8 `Game Setup > Example Play Area > Phase 2: Draw` Phase 2: Draw Each player draws two cards from his draw deck and adds them to hi
+  - game-of-thrones-hbo p.8 `Game Setup > Playing Cards` Playing Cards A card is “played” when its owner takes the card from his hand and
+  - game-of-thrones-hbo p.8 `Game Setup > Example Play Area` When the active player begins his turn in the mar- shalling phase, he first dete
+  - game-of-thrones-hbo p.8 `Game Setup > Example Play Area` Finally, all revealed plots with an ability that be- gins with the phrase “when 
+  - game-of-thrones-hbo p.9 `Game Setup > Round Sequence > Income Bonuses > Pha` Phase 4: Challenges The challenges phase is the center of conflict in Game of Th
+  - game-of-thrones-hbo p.9 `Game Setup > Round Sequence > Income Bonuses` 1. Declare attackers. 2. Declare defenders. 3. Resolve. Before and between each 
+- **+** `routing` "розпиши, з чого складається хід гравця" -> route `turn`, general=False, seeds=0, setup_missing=False
+  - game-of-thrones-hbo p.6 `Game Setup > 7. Draw Starting Hand` 7. Draw Starting Hand Each player draws cards from his draw deck until he has se
+  - game-of-thrones-hbo p.6 `Game Setup > 4. Shuffle Draw Decks` 4. Shuffle Draw Decks Each player shuffles his draw deck until the cards are suf
+  - game-of-thrones-hbo p.6 `Game Setup` Game Setup Before each game begins, sort all of the cards into three facedown de
+  - game-of-thrones-hbo p.6 `Game Setup > 2. Determine Houses` 2. Determine Houses Determine which player controls House Lannister and which pl
+  - game-of-thrones-hbo p.6 `Game Setup > 3. Create Plot Decks` 3. Create Plot Decks Look through all of the plots and create two plot decks , o
+  - game-of-thrones-hbo p.6 `Game Setup > 6. Place Setup Cards` 6. Place Setup Cards Each player now has a chance to secretly place setup cards 
+  - game-of-thrones-hbo p.8 `Game Setup > Round Sequence` Round Sequence Game of Thrones takes place over multiple rounds , with each roun
+  - game-of-thrones-hbo p.8 `Game Setup > Round Sequence > Phase 1: Plot` Phase 1: Plot At the beginning of the plot phase, each player de- cides which pl
+  - game-of-thrones-hbo p.8 `Game Setup > Example Play Area > Phase 2: Draw` Phase 2: Draw Each player draws two cards from his draw deck and adds them to hi
+  - game-of-thrones-hbo p.8 `Game Setup > Playing Cards` Playing Cards A card is “played” when its owner takes the card from his hand and
+  - game-of-thrones-hbo p.8 `Game Setup > Example Play Area` When the active player begins his turn in the mar- shalling phase, he first dete
+  - game-of-thrones-hbo p.8 `Game Setup > Example Play Area` Finally, all revealed plots with an ability that be- gins with the phrase “when 
+  - game-of-thrones-hbo p.9 `Game Setup > Round Sequence > Income Bonuses > Pha` Phase 4: Challenges The challenges phase is the center of conflict in Game of Th
+  - game-of-thrones-hbo p.9,10 `Game Setup > Round Sequence > Income Bonuses > Ste` Step 3: Resolve standing position kneeling position Add the strengths of all the
+
+## Rules UNO Colors Rule Mattel (base `rules-uno-colors-rule-mattel-56de774a`)
+
+### setup: truth pages n/a
+
+- **n/a** `plan` "як почати гру / перші кроки: покроково розпиши, як почати гру" -> route `setup`, general=False, seeds=0, setup_missing=True
+  - rules-uno-colors-rule-mattel-56de774a p.1 `Об’єкт гри` Об’єкт гри Будьте першим гравцем, який позбудеться всіх ваших карт у кожному рау
+  - rules-uno-colors-rule-mattel-56de774a p.1 `Об’єкт гри > Давай грати` Давай грати Людина зліва від дилера починає грати. У свою чергу, ви повинні зіст
+  - rules-uno-colors-rule-mattel-56de774a p.1 `` 7+ 2-10 Карткова гра ™ Зміст 112 карт таким чином: 17 блакитних карт - 1 до 9 17
+  - rules-uno-colors-rule-mattel-56de774a p.2 `Функції карт дій` Карти кольорових символів є дикими, тому ви можете грати в них, коли захочете, а
+  - rules-uno-colors-rule-mattel-56de774a p.2 `Функції карт дій` Функції карт дій + 2 Картка DrawTwo - Коли ви граєте в цю карту, наступний граве
+  - rules-uno-colors-rule-mattel-56de774a p.2 `Функції карт дій` ПРИМІТКА: Якщо ви підозрюєте, що картка aWild Draw 4 була зіграна на вас незакон
+  - rules-uno-colors-rule-mattel-56de774a p.3 `Виходить` Виходить Коли ви розігруєте свою останню карту, ви повинні кричати "UNO" (що озн
+- **n/a** `routing` "як почати гру / перші кроки: покроково розпиши, як почати гру" -> route `setup`, general=False, seeds=0, setup_missing=True
+  - rules-uno-colors-rule-mattel-56de774a p.1 `Об’єкт гри` Об’єкт гри Будьте першим гравцем, який позбудеться всіх ваших карт у кожному рау
+  - rules-uno-colors-rule-mattel-56de774a p.1 `Об’єкт гри > Давай грати` Давай грати Людина зліва від дилера починає грати. У свою чергу, ви повинні зіст
+  - rules-uno-colors-rule-mattel-56de774a p.1 `` 7+ 2-10 Карткова гра ™ Зміст 112 карт таким чином: 17 блакитних карт - 1 до 9 17
+  - rules-uno-colors-rule-mattel-56de774a p.2 `Функції карт дій` Карти кольорових символів є дикими, тому ви можете грати в них, коли захочете, а
+  - rules-uno-colors-rule-mattel-56de774a p.2 `Функції карт дій` Функції карт дій + 2 Картка DrawTwo - Коли ви граєте в цю карту, наступний граве
+  - rules-uno-colors-rule-mattel-56de774a p.2 `Функції карт дій` ПРИМІТКА: Якщо ви підозрюєте, що картка aWild Draw 4 була зіграна на вас незакон
+  - rules-uno-colors-rule-mattel-56de774a p.3 `Виходить` Виходить Коли ви розігруєте свою останню карту, ви повинні кричати "UNO" (що озн
+- **n/a** `plan` "how do I set up the game" -> route `setup`, general=False, seeds=0, setup_missing=True
+  - rules-uno-colors-rule-mattel-56de774a p.1 `Об’єкт гри` Об’єкт гри Будьте першим гравцем, який позбудеться всіх ваших карт у кожному рау
+  - rules-uno-colors-rule-mattel-56de774a p.1 `Об’єкт гри > Давай грати` Давай грати Людина зліва від дилера починає грати. У свою чергу, ви повинні зіст
+  - rules-uno-colors-rule-mattel-56de774a p.2 `Функції карт дій` Карти кольорових символів є дикими, тому ви можете грати в них, коли захочете, а
+  - rules-uno-colors-rule-mattel-56de774a p.2 `Функції карт дій` ПРИМІТКА: Якщо ви підозрюєте, що картка aWild Draw 4 була зіграна на вас незакон
+  - rules-uno-colors-rule-mattel-56de774a p.2 `Функції карт дій` Функції карт дій + 2 Картка DrawTwo - Коли ви граєте в цю карту, наступний граве
+  - rules-uno-colors-rule-mattel-56de774a p.3 `Виходить` Виходить Коли ви розігруєте свою останню карту, ви повинні кричати "UNO" (що озн
+  - rules-uno-colors-rule-mattel-56de774a p.3 `Перемога у грі` Перемога у грі ПЕРЕМОЖЦЯ - перший гравець, який набрав 500 очок. Альтернативна о
+- **n/a** `routing` "how do I set up the game" -> route `setup`, general=False, seeds=0, setup_missing=True
+  - rules-uno-colors-rule-mattel-56de774a p.1 `Об’єкт гри` Об’єкт гри Будьте першим гравцем, який позбудеться всіх ваших карт у кожному рау
+  - rules-uno-colors-rule-mattel-56de774a p.1 `Об’єкт гри > Давай грати` Давай грати Людина зліва від дилера починає грати. У свою чергу, ви повинні зіст
+  - rules-uno-colors-rule-mattel-56de774a p.2 `Функції карт дій` Карти кольорових символів є дикими, тому ви можете грати в них, коли захочете, а
+  - rules-uno-colors-rule-mattel-56de774a p.2 `Функції карт дій` ПРИМІТКА: Якщо ви підозрюєте, що картка aWild Draw 4 була зіграна на вас незакон
+  - rules-uno-colors-rule-mattel-56de774a p.2 `Функції карт дій` Функції карт дій + 2 Картка DrawTwo - Коли ви граєте в цю карту, наступний граве
+  - rules-uno-colors-rule-mattel-56de774a p.3 `Виходить` Виходить Коли ви розігруєте свою останню карту, ви повинні кричати "UNO" (що озн
+  - rules-uno-colors-rule-mattel-56de774a p.3 `Перемога у грі` Перемога у грі ПЕРЕМОЖЦЯ - перший гравець, який набрав 500 очок. Альтернативна о
+- **n/a** `plan` "розпиши підготовку покроково" -> route `setup`, general=False, seeds=0, setup_missing=True
+  - rules-uno-colors-rule-mattel-56de774a p.1 `Об’єкт гри` Об’єкт гри Будьте першим гравцем, який позбудеться всіх ваших карт у кожному рау
+  - rules-uno-colors-rule-mattel-56de774a p.1 `Об’єкт гри > Давай грати` Давай грати Людина зліва від дилера починає грати. У свою чергу, ви повинні зіст
+  - rules-uno-colors-rule-mattel-56de774a p.1 `` 7+ 2-10 Карткова гра ™ Зміст 112 карт таким чином: 17 блакитних карт - 1 до 9 17
+  - rules-uno-colors-rule-mattel-56de774a p.2 `Функції карт дій` ПРИМІТКА: Якщо ви підозрюєте, що картка aWild Draw 4 була зіграна на вас незакон
+  - rules-uno-colors-rule-mattel-56de774a p.2 `Функції карт дій` Функції карт дій + 2 Картка DrawTwo - Коли ви граєте в цю карту, наступний граве
+  - rules-uno-colors-rule-mattel-56de774a p.2 `Функції карт дій` Карти кольорових символів є дикими, тому ви можете грати в них, коли захочете, а
+  - rules-uno-colors-rule-mattel-56de774a p.3 `Виходить` Виходить Коли ви розігруєте свою останню карту, ви повинні кричати "UNO" (що озн
+- **n/a** `routing` "розпиши підготовку покроково" -> route `setup`, general=False, seeds=0, setup_missing=True
+  - rules-uno-colors-rule-mattel-56de774a p.1 `Об’єкт гри` Об’єкт гри Будьте першим гравцем, який позбудеться всіх ваших карт у кожному рау
+  - rules-uno-colors-rule-mattel-56de774a p.1 `Об’єкт гри > Давай грати` Давай грати Людина зліва від дилера починає грати. У свою чергу, ви повинні зіст
+  - rules-uno-colors-rule-mattel-56de774a p.1 `` 7+ 2-10 Карткова гра ™ Зміст 112 карт таким чином: 17 блакитних карт - 1 до 9 17
+  - rules-uno-colors-rule-mattel-56de774a p.2 `Функції карт дій` ПРИМІТКА: Якщо ви підозрюєте, що картка aWild Draw 4 була зіграна на вас незакон
+  - rules-uno-colors-rule-mattel-56de774a p.2 `Функції карт дій` Функції карт дій + 2 Картка DrawTwo - Коли ви граєте в цю карту, наступний граве
+  - rules-uno-colors-rule-mattel-56de774a p.2 `Функції карт дій` Карти кольорових символів є дикими, тому ви можете грати в них, коли захочете, а
+  - rules-uno-colors-rule-mattel-56de774a p.3 `Виходить` Виходить Коли ви розігруєте свою останню карту, ви повинні кричати "UNO" (що озн
+
+### turn: truth pages n/a
+
+- **n/a** `plan` "що робити у свій хід" -> route `turn`, general=False, seeds=0, setup_missing=False
+  - rules-uno-colors-rule-mattel-56de774a p.1 `Об’єкт гри > Давай грати` Давай грати Людина зліва від дилера починає грати. У свою чергу, ви повинні зіст
+  - rules-uno-colors-rule-mattel-56de774a p.1 `Об’єкт гри` Об’єкт гри Будьте першим гравцем, який позбудеться всіх ваших карт у кожному рау
+  - rules-uno-colors-rule-mattel-56de774a p.1 `` 7+ 2-10 Карткова гра ™ Зміст 112 карт таким чином: 17 блакитних карт - 1 до 9 17
+  - rules-uno-colors-rule-mattel-56de774a p.2 `Функції карт дій` ПРИМІТКА: Якщо ви підозрюєте, що картка aWild Draw 4 була зіграна на вас незакон
+  - rules-uno-colors-rule-mattel-56de774a p.2 `Функції карт дій` Функції карт дій + 2 Картка DrawTwo - Коли ви граєте в цю карту, наступний граве
+  - rules-uno-colors-rule-mattel-56de774a p.2 `Функції карт дій` Карти кольорових символів є дикими, тому ви можете грати в них, коли захочете, а
+  - rules-uno-colors-rule-mattel-56de774a p.3 `Виходить` Виходить Коли ви розігруєте свою останню карту, ви повинні кричати "UNO" (що озн
+- **n/a** `routing` "що робити у свій хід" -> route `turn`, general=False, seeds=0, setup_missing=False
+  - rules-uno-colors-rule-mattel-56de774a p.1 `Об’єкт гри > Давай грати` Давай грати Людина зліва від дилера починає грати. У свою чергу, ви повинні зіст
+  - rules-uno-colors-rule-mattel-56de774a p.1 `Об’єкт гри` Об’єкт гри Будьте першим гравцем, який позбудеться всіх ваших карт у кожному рау
+  - rules-uno-colors-rule-mattel-56de774a p.1 `` 7+ 2-10 Карткова гра ™ Зміст 112 карт таким чином: 17 блакитних карт - 1 до 9 17
+  - rules-uno-colors-rule-mattel-56de774a p.2 `Функції карт дій` ПРИМІТКА: Якщо ви підозрюєте, що картка aWild Draw 4 була зіграна на вас незакон
+  - rules-uno-colors-rule-mattel-56de774a p.2 `Функції карт дій` Функції карт дій + 2 Картка DrawTwo - Коли ви граєте в цю карту, наступний граве
+  - rules-uno-colors-rule-mattel-56de774a p.2 `Функції карт дій` Карти кольорових символів є дикими, тому ви можете грати в них, коли захочете, а
+  - rules-uno-colors-rule-mattel-56de774a p.3 `Виходить` Виходить Коли ви розігруєте свою останню карту, ви повинні кричати "UNO" (що озн
+- **n/a** `plan` "what do I do on my turn" -> route `turn`, general=False, seeds=0, setup_missing=False
+  - rules-uno-colors-rule-mattel-56de774a p.1 `Об’єкт гри` Об’єкт гри Будьте першим гравцем, який позбудеться всіх ваших карт у кожному рау
+  - rules-uno-colors-rule-mattel-56de774a p.1 `Об’єкт гри > Давай грати` Давай грати Людина зліва від дилера починає грати. У свою чергу, ви повинні зіст
+  - rules-uno-colors-rule-mattel-56de774a p.2 `Функції карт дій` Карти кольорових символів є дикими, тому ви можете грати в них, коли захочете, а
+  - rules-uno-colors-rule-mattel-56de774a p.2 `Функції карт дій` ПРИМІТКА: Якщо ви підозрюєте, що картка aWild Draw 4 була зіграна на вас незакон
+  - rules-uno-colors-rule-mattel-56de774a p.2 `Функції карт дій` Функції карт дій + 2 Картка DrawTwo - Коли ви граєте в цю карту, наступний граве
+  - rules-uno-colors-rule-mattel-56de774a p.3 `Виходить` Виходить Коли ви розігруєте свою останню карту, ви повинні кричати "UNO" (що озн
+  - rules-uno-colors-rule-mattel-56de774a p.3 `Перемога у грі` Перемога у грі ПЕРЕМОЖЦЯ - перший гравець, який набрав 500 очок. Альтернативна о
+- **n/a** `routing` "what do I do on my turn" -> route `turn`, general=False, seeds=0, setup_missing=False
+  - rules-uno-colors-rule-mattel-56de774a p.1 `Об’єкт гри` Об’єкт гри Будьте першим гравцем, який позбудеться всіх ваших карт у кожному рау
+  - rules-uno-colors-rule-mattel-56de774a p.1 `Об’єкт гри > Давай грати` Давай грати Людина зліва від дилера починає грати. У свою чергу, ви повинні зіст
+  - rules-uno-colors-rule-mattel-56de774a p.2 `Функції карт дій` Карти кольорових символів є дикими, тому ви можете грати в них, коли захочете, а
+  - rules-uno-colors-rule-mattel-56de774a p.2 `Функції карт дій` ПРИМІТКА: Якщо ви підозрюєте, що картка aWild Draw 4 була зіграна на вас незакон
+  - rules-uno-colors-rule-mattel-56de774a p.2 `Функції карт дій` Функції карт дій + 2 Картка DrawTwo - Коли ви граєте в цю карту, наступний граве
+  - rules-uno-colors-rule-mattel-56de774a p.3 `Виходить` Виходить Коли ви розігруєте свою останню карту, ви повинні кричати "UNO" (що озн
+  - rules-uno-colors-rule-mattel-56de774a p.3 `Перемога у грі` Перемога у грі ПЕРЕМОЖЦЯ - перший гравець, який набрав 500 очок. Альтернативна о
+- **n/a** `plan` "розпиши, з чого складається хід гравця" -> route `turn`, general=False, seeds=0, setup_missing=False
+  - rules-uno-colors-rule-mattel-56de774a p.1 `Об’єкт гри > Давай грати` Давай грати Людина зліва від дилера починає грати. У свою чергу, ви повинні зіст
+  - rules-uno-colors-rule-mattel-56de774a p.1 `` 7+ 2-10 Карткова гра ™ Зміст 112 карт таким чином: 17 блакитних карт - 1 до 9 17
+  - rules-uno-colors-rule-mattel-56de774a p.1 `Об’єкт гри` Об’єкт гри Будьте першим гравцем, який позбудеться всіх ваших карт у кожному рау
+  - rules-uno-colors-rule-mattel-56de774a p.2 `Функції карт дій` ПРИМІТКА: Якщо ви підозрюєте, що картка aWild Draw 4 була зіграна на вас незакон
+  - rules-uno-colors-rule-mattel-56de774a p.2 `Функції карт дій` Функції карт дій + 2 Картка DrawTwo - Коли ви граєте в цю карту, наступний граве
+  - rules-uno-colors-rule-mattel-56de774a p.2 `Функції карт дій` Карти кольорових символів є дикими, тому ви можете грати в них, коли захочете, а
+  - rules-uno-colors-rule-mattel-56de774a p.3 `Виходить` Виходить Коли ви розігруєте свою останню карту, ви повинні кричати "UNO" (що озн
+- **n/a** `routing` "розпиши, з чого складається хід гравця" -> route `turn`, general=False, seeds=0, setup_missing=False
+  - rules-uno-colors-rule-mattel-56de774a p.1 `Об’єкт гри > Давай грати` Давай грати Людина зліва від дилера починає грати. У свою чергу, ви повинні зіст
+  - rules-uno-colors-rule-mattel-56de774a p.1 `` 7+ 2-10 Карткова гра ™ Зміст 112 карт таким чином: 17 блакитних карт - 1 до 9 17
+  - rules-uno-colors-rule-mattel-56de774a p.1 `Об’єкт гри` Об’єкт гри Будьте першим гравцем, який позбудеться всіх ваших карт у кожному рау
+  - rules-uno-colors-rule-mattel-56de774a p.2 `Функції карт дій` ПРИМІТКА: Якщо ви підозрюєте, що картка aWild Draw 4 була зіграна на вас незакон
+  - rules-uno-colors-rule-mattel-56de774a p.2 `Функції карт дій` Функції карт дій + 2 Картка DrawTwo - Коли ви граєте в цю карту, наступний граве
+  - rules-uno-colors-rule-mattel-56de774a p.2 `Функції карт дій` Карти кольорових символів є дикими, тому ви можете грати в них, коли захочете, а
+  - rules-uno-colors-rule-mattel-56de774a p.3 `Виходить` Виходить Коли ви розігруєте свою останню карту, ви повинні кричати "UNO" (що озн
+
+## Scythe (base `scythe`)
+
+### setup: truth pages [6, 7, 8, 9]
+
+- **+** `plan` "як почати гру / перші кроки: покроково розпиши, як почати гру" -> route `setup`, general=False, seeds=4, setup_missing=False
+  - scythe p.1 `OBJECT OF THE GAME` OBJECT OF THE GAME In Scythe, each player represents a character attempting to m
+  - scythe p.6 `SETUP` SETUP BOARD SETUP 6 ENCOUNTER TOKENS (GREEN COMPASS): Place 1 encounter token on
+  - scythe p.6,7 `SETUP > FACTION SELECTION:` FACTION SELECTION: Randomly shuffle the Faction Mats and Player Mats, then deal 
+  - scythe p.7 `SETUP > STARTING CARDS AND TRACK POSITIONS: > FACT` FACTION MAT POWER TOKEN: Place your power token ( ) on the indicated level of th
+  - scythe p.7 `SETUP > STARTING CARDS AND TRACK POSITIONS: > PLAY` PLAYER MAT POPULARITY TOKEN: Place your popularity token (heart) on the indicate
+  - scythe p.7,8 `SETUP > FACTION SELECTION: > CHARACTER` CHARACTER Place your character (miniature with the person & animal) on your fact
+  - scythe p.8 `SETUP > STARTING PLAYER:` STARTING PLAYER: The player with the lowest number in the label on their Player 
+  - scythe p.9 `SETUP > QUICK-START CARD` QUICK-START CARD We recommend that you don’t try to teach every little rule to n
+  - scythe p.9 `SETUP > FACTION MAT` FACTION MAT Your Faction Mat is where you keep your mechs, stars, and coins. Eac
+  - scythe p.9,10 `SETUP > RIVERWALK CARD` RIVERWALK CARD The riverwalk cards—one per player—are a reminder as to which fac
+  - scythe p.25 `THE FACTORY` THE FACTORY The Factory is the centerpiece of the Scythe board. It is a place of
+  - scythe p.26 `OBJECTIVES` OBJECTIVES Each player starts the game with 2 objective cards that are kept secr
+  - scythe p.31 `HIGHLIGHTED RULES` HIGHLIGHTED RULES RESOURCES: All units—characters, mechs, & workers—can carry ar
+- **+** `routing` "як почати гру / перші кроки: покроково розпиши, як почати гру" -> route `setup`, general=False, seeds=4, setup_missing=False
+  - scythe p.1 `OBJECT OF THE GAME` OBJECT OF THE GAME In Scythe, each player represents a character attempting to m
+  - scythe p.6 `SETUP` SETUP BOARD SETUP 6 ENCOUNTER TOKENS (GREEN COMPASS): Place 1 encounter token on
+  - scythe p.6,7 `SETUP > FACTION SELECTION:` FACTION SELECTION: Randomly shuffle the Faction Mats and Player Mats, then deal 
+  - scythe p.7 `SETUP > STARTING CARDS AND TRACK POSITIONS: > FACT` FACTION MAT POWER TOKEN: Place your power token ( ) on the indicated level of th
+  - scythe p.7 `SETUP > STARTING CARDS AND TRACK POSITIONS: > PLAY` PLAYER MAT POPULARITY TOKEN: Place your popularity token (heart) on the indicate
+  - scythe p.7,8 `SETUP > FACTION SELECTION: > CHARACTER` CHARACTER Place your character (miniature with the person & animal) on your fact
+  - scythe p.8 `SETUP > STARTING PLAYER:` STARTING PLAYER: The player with the lowest number in the label on their Player 
+  - scythe p.9 `SETUP > QUICK-START CARD` QUICK-START CARD We recommend that you don’t try to teach every little rule to n
+  - scythe p.9 `SETUP > FACTION MAT` FACTION MAT Your Faction Mat is where you keep your mechs, stars, and coins. Eac
+  - scythe p.9,10 `SETUP > RIVERWALK CARD` RIVERWALK CARD The riverwalk cards—one per player—are a reminder as to which fac
+  - scythe p.10 `GAMEPLAY` After you’ve completed your turn ( or as you’re finalizing your decision on a bo
+  - scythe p.26 `OBJECTIVES` OBJECTIVES Each player starts the game with 2 objective cards that are kept secr
+  - scythe p.29 `GAME END AND SCORING > DECLARING THE WINNER` DECLARING THE WINNER Announce your coin total, and the player with the most coin
+  - scythe p.31 `HIGHLIGHTED RULES` HIGHLIGHTED RULES RESOURCES: All units—characters, mechs, & workers—can carry ar
+- **+** `plan` "how do I set up the game" -> route `setup`, general=False, seeds=4, setup_missing=False
+  - scythe p.1,2 `GOAL` GOAL The goal is to have the greatest fortune at the end of the game; a typical 
+  - scythe p.1 `OBJECT OF THE GAME` OBJECT OF THE GAME In Scythe, each player represents a character attempting to m
+  - scythe p.6 `SETUP` SETUP BOARD SETUP 6 ENCOUNTER TOKENS (GREEN COMPASS): Place 1 encounter token on
+  - scythe p.6,7 `SETUP > FACTION SELECTION:` FACTION SELECTION: Randomly shuffle the Faction Mats and Player Mats, then deal 
+  - scythe p.7 `SETUP > STARTING CARDS AND TRACK POSITIONS: > FACT` FACTION MAT POWER TOKEN: Place your power token ( ) on the indicated level of th
+  - scythe p.7 `SETUP > STARTING CARDS AND TRACK POSITIONS: > PLAY` PLAYER MAT POPULARITY TOKEN: Place your popularity token (heart) on the indicate
+  - scythe p.7,8 `SETUP > FACTION SELECTION: > CHARACTER` CHARACTER Place your character (miniature with the person & animal) on your fact
+  - scythe p.8 `SETUP > STARTING PLAYER:` STARTING PLAYER: The player with the lowest number in the label on their Player 
+  - scythe p.9 `SETUP > FACTION MAT` FACTION MAT Your Faction Mat is where you keep your mechs, stars, and coins. Eac
+  - scythe p.9 `SETUP > QUICK-START CARD` QUICK-START CARD We recommend that you don’t try to teach every little rule to n
+  - scythe p.9,10 `SETUP > RIVERWALK CARD` RIVERWALK CARD The riverwalk cards—one per player—are a reminder as to which fac
+  - scythe p.22 `COMBAT > SELECT POWER` SELECT POWER Simultaneously and secretly select a number on your Power Dial (ali
+  - scythe p.26 `OBJECTIVES` OBJECTIVES Each player starts the game with 2 objective cards that are kept secr
+- **+** `routing` "how do I set up the game" -> route `setup`, general=False, seeds=4, setup_missing=False
+  - scythe p.1,2 `GOAL` GOAL The goal is to have the greatest fortune at the end of the game; a typical 
+  - scythe p.1 `OBJECT OF THE GAME` OBJECT OF THE GAME In Scythe, each player represents a character attempting to m
+  - scythe p.6 `SETUP` SETUP BOARD SETUP 6 ENCOUNTER TOKENS (GREEN COMPASS): Place 1 encounter token on
+  - scythe p.6,7 `SETUP > FACTION SELECTION:` FACTION SELECTION: Randomly shuffle the Faction Mats and Player Mats, then deal 
+  - scythe p.7 `SETUP > STARTING CARDS AND TRACK POSITIONS: > FACT` FACTION MAT POWER TOKEN: Place your power token ( ) on the indicated level of th
+  - scythe p.7 `SETUP > STARTING CARDS AND TRACK POSITIONS: > PLAY` PLAYER MAT POPULARITY TOKEN: Place your popularity token (heart) on the indicate
+  - scythe p.7,8 `SETUP > FACTION SELECTION: > CHARACTER` CHARACTER Place your character (miniature with the person & animal) on your fact
+  - scythe p.8 `SETUP > STARTING PLAYER:` STARTING PLAYER: The player with the lowest number in the label on their Player 
+  - scythe p.9 `SETUP > FACTION MAT` FACTION MAT Your Faction Mat is where you keep your mechs, stars, and coins. Eac
+  - scythe p.9 `SETUP > QUICK-START CARD` QUICK-START CARD We recommend that you don’t try to teach every little rule to n
+  - scythe p.9,10 `SETUP > RIVERWALK CARD` RIVERWALK CARD The riverwalk cards—one per player—are a reminder as to which fac
+  - scythe p.26 `OBJECTIVES` OBJECTIVES Each player starts the game with 2 objective cards that are kept secr
+  - scythe p.29 `GAME END AND SCORING > DECLARING THE WINNER` DECLARING THE WINNER Announce your coin total, and the player with the most coin
+- **+** `plan` "розпиши підготовку покроково" -> route `setup`, general=False, seeds=4, setup_missing=False
+  - scythe p.2,3 `GLOBAL COMPONENTS` GLOBAL COMPONENTS 1 quick-reference guide 42 combat cards (yellow) 5 player mats
+  - scythe p.6 `SETUP` SETUP BOARD SETUP 6 ENCOUNTER TOKENS (GREEN COMPASS): Place 1 encounter token on
+  - scythe p.6,7 `SETUP > FACTION SELECTION:` FACTION SELECTION: Randomly shuffle the Faction Mats and Player Mats, then deal 
+  - scythe p.7 `SETUP > STARTING CARDS AND TRACK POSITIONS: > FACT` FACTION MAT POWER TOKEN: Place your power token ( ) on the indicated level of th
+  - scythe p.7 `SETUP > STARTING CARDS AND TRACK POSITIONS: > PLAY` PLAYER MAT POPULARITY TOKEN: Place your popularity token (heart) on the indicate
+  - scythe p.7,8 `SETUP > FACTION SELECTION: > CHARACTER` CHARACTER Place your character (miniature with the person & animal) on your fact
+  - scythe p.8 `SETUP > STARTING PLAYER:` STARTING PLAYER: The player with the lowest number in the label on their Player 
+  - scythe p.9 `SETUP > FACTION MAT` FACTION MAT Your Faction Mat is where you keep your mechs, stars, and coins. Eac
+  - scythe p.9 `SETUP > QUICK-START CARD` QUICK-START CARD We recommend that you don’t try to teach every little rule to n
+  - scythe p.9,10 `SETUP > RIVERWALK CARD` RIVERWALK CARD The riverwalk cards—one per player—are a reminder as to which fac
+  - scythe p.13 `TOP-ROW ACTIONS > PRODUCE` PRODUCE Pay the cost (depending on what is shown on all exposed red rectangles b
+  - scythe p.14 `BOTTOM-ROW ACTIONS > UPGRADE` UPGRADE 14 Upgrading improves the efficiency of the infrastructure in your growi
+  - scythe p.17 `BOTTOM-ROW ACTIONS > CRIMEA` CRIMEA RIVERWALK: Your character and mechs can move across rivers onto farms and
+  - scythe p.31 `HIGHLIGHTED RULES` WORKERS: Workers are not resources, but they are produced on villages just like 
+- **+** `routing` "розпиши підготовку покроково" -> route `setup`, general=False, seeds=4, setup_missing=False
+  - scythe p.2,3 `GLOBAL COMPONENTS` GLOBAL COMPONENTS 1 quick-reference guide 42 combat cards (yellow) 5 player mats
+  - scythe p.6 `SETUP` SETUP BOARD SETUP 6 ENCOUNTER TOKENS (GREEN COMPASS): Place 1 encounter token on
+  - scythe p.6,7 `SETUP > FACTION SELECTION:` FACTION SELECTION: Randomly shuffle the Faction Mats and Player Mats, then deal 
+  - scythe p.7 `SETUP > STARTING CARDS AND TRACK POSITIONS: > FACT` FACTION MAT POWER TOKEN: Place your power token ( ) on the indicated level of th
+  - scythe p.7 `SETUP > STARTING CARDS AND TRACK POSITIONS: > PLAY` PLAYER MAT POPULARITY TOKEN: Place your popularity token (heart) on the indicate
+  - scythe p.7,8 `SETUP > FACTION SELECTION: > CHARACTER` CHARACTER Place your character (miniature with the person & animal) on your fact
+  - scythe p.8 `SETUP > STARTING PLAYER:` STARTING PLAYER: The player with the lowest number in the label on their Player 
+  - scythe p.9 `SETUP > FACTION MAT` FACTION MAT Your Faction Mat is where you keep your mechs, stars, and coins. Eac
+  - scythe p.9 `SETUP > QUICK-START CARD` QUICK-START CARD We recommend that you don’t try to teach every little rule to n
+  - scythe p.9,10 `SETUP > RIVERWALK CARD` RIVERWALK CARD The riverwalk cards—one per player—are a reminder as to which fac
+  - scythe p.10 `GAMEPLAY` After you’ve completed your turn ( or as you’re finalizing your decision on a bo
+  - scythe p.13 `TOP-ROW ACTIONS > PRODUCE` PRODUCE Pay the cost (depending on what is shown on all exposed red rectangles b
+  - scythe p.14 `BOTTOM-ROW ACTIONS > UPGRADE` UPGRADE 14 Upgrading improves the efficiency of the infrastructure in your growi
+  - scythe p.31 `HIGHLIGHTED RULES` WORKERS: Workers are not resources, but they are produced on villages just like 
+
+### turn: truth pages [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+
+- **+** `plan` "що робити у свій хід" -> route `turn`, general=False, seeds=0, setup_missing=False
+  - scythe p.10 `GAMEPLAY` After you’ve completed your turn ( or as you’re finalizing your decision on a bo
+  - scythe p.14 `BOTTOM-ROW ACTIONS` BOTTOM-ROW ACTIONS The bottom-row actions are in the same order on all Player Ma
+  - scythe p.14 `BOTTOM-ROW ACTIONS > UPGRADE` UPGRADE 14 Upgrading improves the efficiency of the infrastructure in your growi
+  - scythe p.15 `BOTTOM-ROW ACTIONS > DEPLOY > SAXONY` SAXONY RIVERWALK: Your character and mechs can move across rivers onto forests a
+  - scythe p.15 `BOTTOM-ROW ACTIONS > DEPLOY` DEPLOY You can deploy mechs (miniatures) to protect your workers, expand your em
+  - scythe p.16 `BOTTOM-ROW ACTIONS` BOTTOM-ROW ACTIONS continued RUSVIET RIVERWALK: Your character and mechs can mov
+  - scythe p.16 `BOTTOM-ROW ACTIONS > NORDIC` NORDIC RIVERWALK: Your character and mechs can move across rivers onto forests a
+  - scythe p.17 `BOTTOM-ROW ACTIONS > CRIMEA` CRIMEA RIVERWALK: Your character and mechs can move across rivers onto farms and
+  - scythe p.17 `BOTTOM-ROW ACTIONS > POLANIA` POLANIA RIVERWALK: Your character and mechs can move across rivers onto villages
+  - scythe p.18 `BOTTOM-ROW ACTIONS` BOTTOM-ROW ACTIONS continued BUILD You can build structures (structure tokens) t
+  - scythe p.18,19 `BOTTOM-ROW ACTIONS` MILL: Whenever you take the Produce action, the territory with the Mill may coun
+- **+** `routing` "що робити у свій хід" -> route `turn`, general=False, seeds=0, setup_missing=False
+  - scythe p.10 `GAMEPLAY` After you’ve completed your turn ( or as you’re finalizing your decision on a bo
+  - scythe p.14 `BOTTOM-ROW ACTIONS` BOTTOM-ROW ACTIONS The bottom-row actions are in the same order on all Player Ma
+  - scythe p.14 `BOTTOM-ROW ACTIONS > UPGRADE` UPGRADE 14 Upgrading improves the efficiency of the infrastructure in your growi
+  - scythe p.15 `BOTTOM-ROW ACTIONS > DEPLOY > SAXONY` SAXONY RIVERWALK: Your character and mechs can move across rivers onto forests a
+  - scythe p.15 `BOTTOM-ROW ACTIONS > DEPLOY` DEPLOY You can deploy mechs (miniatures) to protect your workers, expand your em
+  - scythe p.16 `BOTTOM-ROW ACTIONS` BOTTOM-ROW ACTIONS continued RUSVIET RIVERWALK: Your character and mechs can mov
+  - scythe p.16 `BOTTOM-ROW ACTIONS > NORDIC` NORDIC RIVERWALK: Your character and mechs can move across rivers onto forests a
+  - scythe p.17 `BOTTOM-ROW ACTIONS > CRIMEA` CRIMEA RIVERWALK: Your character and mechs can move across rivers onto farms and
+  - scythe p.17 `BOTTOM-ROW ACTIONS > POLANIA` POLANIA RIVERWALK: Your character and mechs can move across rivers onto villages
+  - scythe p.18 `BOTTOM-ROW ACTIONS` BOTTOM-ROW ACTIONS continued BUILD You can build structures (structure tokens) t
+  - scythe p.18,19 `BOTTOM-ROW ACTIONS` MILL: Whenever you take the Produce action, the territory with the Mill may coun
+- **+** `plan` "what do I do on my turn" -> route `turn`, general=False, seeds=0, setup_missing=False
+  - scythe p.10 `GAMEPLAY` After you’ve completed your turn ( or as you’re finalizing your decision on a bo
+  - scythe p.14 `BOTTOM-ROW ACTIONS` BOTTOM-ROW ACTIONS The bottom-row actions are in the same order on all Player Ma
+  - scythe p.14 `BOTTOM-ROW ACTIONS > UPGRADE` UPGRADE 14 Upgrading improves the efficiency of the infrastructure in your growi
+  - scythe p.15 `BOTTOM-ROW ACTIONS > DEPLOY` DEPLOY You can deploy mechs (miniatures) to protect your workers, expand your em
+  - scythe p.15 `BOTTOM-ROW ACTIONS > DEPLOY > SAXONY` SAXONY RIVERWALK: Your character and mechs can move across rivers onto forests a
+  - scythe p.16 `BOTTOM-ROW ACTIONS` BOTTOM-ROW ACTIONS continued RUSVIET RIVERWALK: Your character and mechs can mov
+  - scythe p.16 `BOTTOM-ROW ACTIONS > NORDIC` NORDIC RIVERWALK: Your character and mechs can move across rivers onto forests a
+  - scythe p.17 `BOTTOM-ROW ACTIONS > CRIMEA` CRIMEA RIVERWALK: Your character and mechs can move across rivers onto farms and
+  - scythe p.17 `BOTTOM-ROW ACTIONS > POLANIA` POLANIA RIVERWALK: Your character and mechs can move across rivers onto villages
+  - scythe p.18 `BOTTOM-ROW ACTIONS` BOTTOM-ROW ACTIONS continued BUILD You can build structures (structure tokens) t
+  - scythe p.18,19 `BOTTOM-ROW ACTIONS` MILL: Whenever you take the Produce action, the territory with the Mill may coun
+- **+** `routing` "what do I do on my turn" -> route `turn`, general=False, seeds=0, setup_missing=False
+  - scythe p.10 `GAMEPLAY` After you’ve completed your turn ( or as you’re finalizing your decision on a bo
+  - scythe p.14 `BOTTOM-ROW ACTIONS` BOTTOM-ROW ACTIONS The bottom-row actions are in the same order on all Player Ma
+  - scythe p.14 `BOTTOM-ROW ACTIONS > UPGRADE` UPGRADE 14 Upgrading improves the efficiency of the infrastructure in your growi
+  - scythe p.15 `BOTTOM-ROW ACTIONS > DEPLOY` DEPLOY You can deploy mechs (miniatures) to protect your workers, expand your em
+  - scythe p.15 `BOTTOM-ROW ACTIONS > DEPLOY > SAXONY` SAXONY RIVERWALK: Your character and mechs can move across rivers onto forests a
+  - scythe p.16 `BOTTOM-ROW ACTIONS` BOTTOM-ROW ACTIONS continued RUSVIET RIVERWALK: Your character and mechs can mov
+  - scythe p.16 `BOTTOM-ROW ACTIONS > NORDIC` NORDIC RIVERWALK: Your character and mechs can move across rivers onto forests a
+  - scythe p.17 `BOTTOM-ROW ACTIONS > CRIMEA` CRIMEA RIVERWALK: Your character and mechs can move across rivers onto farms and
+  - scythe p.17 `BOTTOM-ROW ACTIONS > POLANIA` POLANIA RIVERWALK: Your character and mechs can move across rivers onto villages
+  - scythe p.18 `BOTTOM-ROW ACTIONS` BOTTOM-ROW ACTIONS continued BUILD You can build structures (structure tokens) t
+  - scythe p.18,19 `BOTTOM-ROW ACTIONS` MILL: Whenever you take the Produce action, the territory with the Mill may coun
+- **+** `plan` "розпиши, з чого складається хід гравця" -> route `turn`, general=False, seeds=0, setup_missing=False
+  - scythe p.10 `GAMEPLAY` After you’ve completed your turn ( or as you’re finalizing your decision on a bo
+  - scythe p.14 `BOTTOM-ROW ACTIONS` BOTTOM-ROW ACTIONS The bottom-row actions are in the same order on all Player Ma
+  - scythe p.14 `BOTTOM-ROW ACTIONS > UPGRADE` UPGRADE 14 Upgrading improves the efficiency of the infrastructure in your growi
+  - scythe p.15 `BOTTOM-ROW ACTIONS > DEPLOY` DEPLOY You can deploy mechs (miniatures) to protect your workers, expand your em
+  - scythe p.15 `BOTTOM-ROW ACTIONS > DEPLOY > SAXONY` SAXONY RIVERWALK: Your character and mechs can move across rivers onto forests a
+  - scythe p.16 `BOTTOM-ROW ACTIONS` BOTTOM-ROW ACTIONS continued RUSVIET RIVERWALK: Your character and mechs can mov
+  - scythe p.16 `BOTTOM-ROW ACTIONS > NORDIC` NORDIC RIVERWALK: Your character and mechs can move across rivers onto forests a
+  - scythe p.17 `BOTTOM-ROW ACTIONS > CRIMEA` CRIMEA RIVERWALK: Your character and mechs can move across rivers onto farms and
+  - scythe p.17 `BOTTOM-ROW ACTIONS > POLANIA` POLANIA RIVERWALK: Your character and mechs can move across rivers onto villages
+  - scythe p.18 `BOTTOM-ROW ACTIONS` BOTTOM-ROW ACTIONS continued BUILD You can build structures (structure tokens) t
+  - scythe p.18,19 `BOTTOM-ROW ACTIONS` MILL: Whenever you take the Produce action, the territory with the Mill may coun
+- **+** `routing` "розпиши, з чого складається хід гравця" -> route `turn`, general=False, seeds=0, setup_missing=False
+  - scythe p.10 `GAMEPLAY` After you’ve completed your turn ( or as you’re finalizing your decision on a bo
+  - scythe p.14 `BOTTOM-ROW ACTIONS` BOTTOM-ROW ACTIONS The bottom-row actions are in the same order on all Player Ma
+  - scythe p.14 `BOTTOM-ROW ACTIONS > UPGRADE` UPGRADE 14 Upgrading improves the efficiency of the infrastructure in your growi
+  - scythe p.15 `BOTTOM-ROW ACTIONS > DEPLOY` DEPLOY You can deploy mechs (miniatures) to protect your workers, expand your em
+  - scythe p.15 `BOTTOM-ROW ACTIONS > DEPLOY > SAXONY` SAXONY RIVERWALK: Your character and mechs can move across rivers onto forests a
+  - scythe p.16 `BOTTOM-ROW ACTIONS` BOTTOM-ROW ACTIONS continued RUSVIET RIVERWALK: Your character and mechs can mov
+  - scythe p.16 `BOTTOM-ROW ACTIONS > NORDIC` NORDIC RIVERWALK: Your character and mechs can move across rivers onto forests a
+  - scythe p.17 `BOTTOM-ROW ACTIONS > CRIMEA` CRIMEA RIVERWALK: Your character and mechs can move across rivers onto farms and
+  - scythe p.17 `BOTTOM-ROW ACTIONS > POLANIA` POLANIA RIVERWALK: Your character and mechs can move across rivers onto villages
+  - scythe p.18 `BOTTOM-ROW ACTIONS` BOTTOM-ROW ACTIONS continued BUILD You can build structures (structure tokens) t
+  - scythe p.18,19 `BOTTOM-ROW ACTIONS` MILL: Whenever you take the Produce action, the territory with the Mill may coun
+
+## Terraforming Mars (base `terraforming-mars`)
+
+### setup: truth pages [7]
+
+- **+** `plan` "як почати гру / перші кроки: покроково розпиши, як почати гру" -> route `setup`, general=False, seeds=3, setup_missing=False
+  - terraforming-mars p.4 `G A M E B OA R D` G A M E B OA R D Don’t forget! Increasing a global parameter also increases your
+  - terraforming-mars p.4 `G A M E B OA R D > The Bonus Steps` The Bonus Steps As the atmosphere thickens, greenhouse effects will raise the te
+  - terraforming-mars p.6,7 `C A R D S` 4. Flavor text: Gives you some background information and feeling for the card. 
+  - terraforming-mars p.7 `C A R D S` 2) Resource cubes and remaining tiles are placed so that everyone can reach them
+  - terraforming-mars p.7 `C A R D S` 6) Project cards: Deal 10 cards to each remaining player. These are cards that p
+  - terraforming-mars p.7 `C A R D S` Kim reveals her corporation: PhoboLog, which gives her 10 titanium resources and
+  - terraforming-mars p.8 `G E N E R AT I O N S > 4) Production phase` 4) Production phase All players perform this phase simultaneously. First, all en
+  - terraforming-mars p.9 `AC T I O N S > A) Play a card from your hand` A) Play a card from your hand When playing a card, there are 3 steps to consider
+  - terraforming-mars p.10 `AC T I O N S > B) Use a standard project` B) Use a standard project The 6 standard projects printed on the game board are 
+  - terraforming-mars p.10 `AC T I O N S > A) Play a card from your hand > EVE` EVENT PILE Many cards represent ideas for terra- forming. They may affect the gl
+- **+** `routing` "як почати гру / перші кроки: покроково розпиши, як почати гру" -> route `setup`, general=False, seeds=3, setup_missing=False
+  - terraforming-mars p.4 `G A M E B OA R D` G A M E B OA R D Don’t forget! Increasing a global parameter also increases your
+  - terraforming-mars p.4 `G A M E B OA R D > The Bonus Steps` The Bonus Steps As the atmosphere thickens, greenhouse effects will raise the te
+  - terraforming-mars p.6,7 `C A R D S` 4. Flavor text: Gives you some background information and feeling for the card. 
+  - terraforming-mars p.6 `P L AY E R B OA R D S` 5. Plants: May be converted into greenery tiles by using the depicted action (se
+  - terraforming-mars p.7 `C A R D S` 2) Resource cubes and remaining tiles are placed so that everyone can reach them
+  - terraforming-mars p.7 `C A R D S` 6) Project cards: Deal 10 cards to each remaining player. These are cards that p
+  - terraforming-mars p.7 `C A R D S` Kim reveals her corporation: PhoboLog, which gives her 10 titanium resources and
+  - terraforming-mars p.8 `G E N E R AT I O N S > 4) Production phase` 4) Production phase All players perform this phase simultaneously. First, all en
+  - terraforming-mars p.9 `AC T I O N S > A) Play a card from your hand` A) Play a card from your hand When playing a card, there are 3 steps to consider
+  - terraforming-mars p.9 `AC T I O N S` AC T I O N S As shown on page 8, there are 7 different actions that players may 
+- **+** `plan` "how do I set up the game" -> route `setup`, general=False, seeds=3, setup_missing=False
+  - terraforming-mars p.2 `B AC K G R O U N D` B AC K G R O U N D C O N T E N T S Humanity has begun to spread throughout the s
+  - terraforming-mars p.4 `G A M E B OA R D` G A M E B OA R D Don’t forget! Increasing a global parameter also increases your
+  - terraforming-mars p.6,7 `C A R D S` 4. Flavor text: Gives you some background information and feeling for the card. 
+  - terraforming-mars p.7 `C A R D S` 2) Resource cubes and remaining tiles are placed so that everyone can reach them
+  - terraforming-mars p.7 `C A R D S` 6) Project cards: Deal 10 cards to each remaining player. These are cards that p
+  - terraforming-mars p.7 `C A R D S` Kim reveals her corporation: PhoboLog, which gives her 10 titanium resources and
+  - terraforming-mars p.9 `AC T I O N S > A) Play a card from your hand` A) Play a card from your hand When playing a card, there are 3 steps to consider
+  - terraforming-mars p.9 `AC T I O N S` AC T I O N S As shown on page 8, there are 7 different actions that players may 
+  - terraforming-mars p.13 `G A M E VA R I A N T S` G A M E VA R I A N T S Corporate Era (extended game): To play the extended game,
+  - terraforming-mars p.14 `S Y M B O L S > Parameters` Each ocean tile represents 1% ocean coverage. With 9% of the surface covered by 
+- **+** `routing` "how do I set up the game" -> route `setup`, general=False, seeds=3, setup_missing=False
+  - terraforming-mars p.2 `B AC K G R O U N D` B AC K G R O U N D C O N T E N T S Humanity has begun to spread throughout the s
+  - terraforming-mars p.4 `G A M E B OA R D` G A M E B OA R D Don’t forget! Increasing a global parameter also increases your
+  - terraforming-mars p.6,7 `C A R D S` 4. Flavor text: Gives you some background information and feeling for the card. 
+  - terraforming-mars p.6 `P L AY E R B OA R D S` 5. Plants: May be converted into greenery tiles by using the depicted action (se
+  - terraforming-mars p.7 `C A R D S` 2) Resource cubes and remaining tiles are placed so that everyone can reach them
+  - terraforming-mars p.7 `C A R D S` 6) Project cards: Deal 10 cards to each remaining player. These are cards that p
+  - terraforming-mars p.7 `C A R D S` Kim reveals her corporation: PhoboLog, which gives her 10 titanium resources and
+  - terraforming-mars p.8 `G E N E R AT I O N S > 2) Research phase` 2) Research phase Each player draws 4 cards and decides which of them he wants t
+  - terraforming-mars p.9 `AC T I O N S > A) Play a card from your hand` A) Play a card from your hand When playing a card, there are 3 steps to consider
+  - terraforming-mars p.13 `G A M E VA R I A N T S` G A M E VA R I A N T S Corporate Era (extended game): To play the extended game,
+- **+** `plan` "розпиши підготовку покроково" -> route `setup`, general=False, seeds=3, setup_missing=False
+  - terraforming-mars p.2 `B AC K G R O U N D` B AC K G R O U N D C O N T E N T S Humanity has begun to spread throughout the s
+  - terraforming-mars p.4 `G A M E B OA R D` G A M E B OA R D Don’t forget! Increasing a global parameter also increases your
+  - terraforming-mars p.4 `G A M E B OA R D > The Bonus Steps` The Bonus Steps As the atmosphere thickens, greenhouse effects will raise the te
+  - terraforming-mars p.5 `M A R K E R S` M A R K E R S One small step for man, but make sure you watch that step! Resourc
+  - terraforming-mars p.6,7 `C A R D S` 4. Flavor text: Gives you some background information and feeling for the card. 
+  - terraforming-mars p.7 `C A R D S` 2) Resource cubes and remaining tiles are placed so that everyone can reach them
+  - terraforming-mars p.7 `C A R D S` 6) Project cards: Deal 10 cards to each remaining player. These are cards that p
+  - terraforming-mars p.7 `C A R D S` Kim reveals her corporation: PhoboLog, which gives her 10 titanium resources and
+  - terraforming-mars p.8 `G E N E R AT I O N S > 4) Production phase` 4) Production phase All players perform this phase simultaneously. First, all en
+  - terraforming-mars p.10 `AC T I O N S > B) Use a standard project` B) Use a standard project The 6 standard projects printed on the game board are 
+- **+** `routing` "розпиши підготовку покроково" -> route `setup`, general=False, seeds=3, setup_missing=False
+  - terraforming-mars p.2 `B AC K G R O U N D` B AC K G R O U N D C O N T E N T S Humanity has begun to spread throughout the s
+  - terraforming-mars p.6,7 `C A R D S` 4. Flavor text: Gives you some background information and feeling for the card. 
+  - terraforming-mars p.6 `P L AY E R B OA R D S` P L AY E R B OA R D S The player board keeps track of your current resources and
+  - terraforming-mars p.7 `C A R D S` 2) Resource cubes and remaining tiles are placed so that everyone can reach them
+  - terraforming-mars p.7 `C A R D S` 6) Project cards: Deal 10 cards to each remaining player. These are cards that p
+  - terraforming-mars p.7 `C A R D S` Kim reveals her corporation: PhoboLog, which gives her 10 titanium resources and
+  - terraforming-mars p.8 `G E N E R AT I O N S > 4) Production phase` 4) Production phase All players perform this phase simultaneously. First, all en
+  - terraforming-mars p.9,10 `AC T I O N S > 2) Paying and performing immediate ` 2) Paying and performing immediate effects. First you must pay the card’s cost. 
+  - terraforming-mars p.10 `AC T I O N S > B) Use a standard project` B) Use a standard project The 6 standard projects printed on the game board are 
+
+### turn: truth pages [8, 9]
+
+- **+** `plan` "що робити у свій хід" -> route `turn`, general=False, seeds=0, setup_missing=False
+  - terraforming-mars p.7 `C A R D S` Kim reveals her corporation: PhoboLog, which gives her 10 titanium resources and
+  - terraforming-mars p.8 `G E N E R AT I O N S > 2) Research phase` 2) Research phase Each player draws 4 cards and decides which of them he wants t
+  - terraforming-mars p.8 `G E N E R AT I O N S > 3) Action phase (see page 9` 3) Action phase (see page 9) Players take 1 or 2 actions each turn, or pass. Pla
+  - terraforming-mars p.8 `G E N E R AT I O N S > 4) Production phase` 4) Production phase All players perform this phase simultaneously. First, all en
+  - terraforming-mars p.8 `G E N E R AT I O N S` a total of 32 M€. She could have payed 7 titanium plus 2 M€, but she pays 8 anyw
+  - terraforming-mars p.8 `G E N E R AT I O N S` G E N E R AT I O N S Because of the long time spans needed for the projects, thi
+  - terraforming-mars p.9 `AC T I O N S` AC T I O N S As shown on page 8, there are 7 different actions that players may 
+  - terraforming-mars p.9 `AC T I O N S > A) Play a card from your hand` A) Play a card from your hand When playing a card, there are 3 steps to consider
+  - terraforming-mars p.9 `AC T I O N S` Cards A , B , D and E below each have a requirement listed next to the card’s co
+  - terraforming-mars p.10 `AC T I O N S > B) Use a standard project` B) Use a standard project The 6 standard projects printed on the game board are 
+  - terraforming-mars p.12 `G A M E E N D` G A M E E N D When all three global parameters (ocean, tempe- rature, and oxygen
+  - terraforming-mars p.13 `G A M E VA R I A N T S > Solo variant for Corporat` Solo variant for Corporate Era: All rules apply as usual for solo play, with the
+- **+** `routing` "що робити у свій хід" -> route `turn`, general=False, seeds=0, setup_missing=False
+  - terraforming-mars p.5 `M A R K E R S` M A R K E R S One small step for man, but make sure you watch that step! Resourc
+  - terraforming-mars p.8 `G E N E R AT I O N S > 2) Research phase` 2) Research phase Each player draws 4 cards and decides which of them he wants t
+  - terraforming-mars p.8 `G E N E R AT I O N S > 3) Action phase (see page 9` 3) Action phase (see page 9) Players take 1 or 2 actions each turn, or pass. Pla
+  - terraforming-mars p.8 `G E N E R AT I O N S > 4) Production phase` 4) Production phase All players perform this phase simultaneously. First, all en
+  - terraforming-mars p.8 `G E N E R AT I O N S` G E N E R AT I O N S Because of the long time spans needed for the projects, thi
+  - terraforming-mars p.8 `G E N E R AT I O N S` a total of 32 M€. She could have payed 7 titanium plus 2 M€, but she pays 8 anyw
+  - terraforming-mars p.9 `AC T I O N S` AC T I O N S As shown on page 8, there are 7 different actions that players may 
+  - terraforming-mars p.9 `AC T I O N S > A) Play a card from your hand` A) Play a card from your hand When playing a card, there are 3 steps to consider
+  - terraforming-mars p.10 `AC T I O N S > B) Use a standard project` B) Use a standard project The 6 standard projects printed on the game board are 
+  - terraforming-mars p.11 `AC T I O N S > G) Convert heat into temperature` G) Convert heat into temperature 8 heat resources may be spent to increase tempe
+  - terraforming-mars p.12 `G A M E E N D` G A M E E N D When all three global parameters (ocean, tempe- rature, and oxygen
+  - terraforming-mars p.13 `G A M E VA R I A N T S > Solo variant for Corporat` Solo variant for Corporate Era: All rules apply as usual for solo play, with the
+  - terraforming-mars p.13 `G A M E VA R I A N T S > Draft variant:` Draft variant: If more interaction is desired, the Draft variant may be used. Du
+- **+** `plan` "what do I do on my turn" -> route `turn`, general=False, seeds=0, setup_missing=False
+  - terraforming-mars p.3 `G A M E OV E RV I E W` G A M E OV E RV I E W In Terraforming Mars, you control a corporation, and you b
+  - terraforming-mars p.3 `G A M E OV E RV I E W` The game ends when there is enough oxygen to breathe (14 %), oceans enough to al
+  - terraforming-mars p.8 `G E N E R AT I O N S > 2) Research phase` 2) Research phase Each player draws 4 cards and decides which of them he wants t
+  - terraforming-mars p.8 `G E N E R AT I O N S > 3) Action phase (see page 9` 3) Action phase (see page 9) Players take 1 or 2 actions each turn, or pass. Pla
+  - terraforming-mars p.8 `G E N E R AT I O N S > 4) Production phase` 4) Production phase All players perform this phase simultaneously. First, all en
+  - terraforming-mars p.8 `G E N E R AT I O N S` a total of 32 M€. She could have payed 7 titanium plus 2 M€, but she pays 8 anyw
+  - terraforming-mars p.8 `G E N E R AT I O N S` G E N E R AT I O N S Because of the long time spans needed for the projects, thi
+  - terraforming-mars p.9 `AC T I O N S` AC T I O N S As shown on page 8, there are 7 different actions that players may 
+  - terraforming-mars p.9 `AC T I O N S > A) Play a card from your hand` A) Play a card from your hand When playing a card, there are 3 steps to consider
+  - terraforming-mars p.10 `AC T I O N S > B) Use a standard project` B) Use a standard project The 6 standard projects printed on the game board are 
+  - terraforming-mars p.10 `AC T I O N S > A) Play a card from your hand > EVE` EVENT PILE Many cards represent ideas for terra- forming. They may affect the gl
+  - terraforming-mars p.14 `S Y M B O L S > Parameters` Each ocean tile represents 1% ocean coverage. With 9% of the surface covered by 
+- **+** `routing` "what do I do on my turn" -> route `turn`, general=False, seeds=0, setup_missing=False
+  - terraforming-mars p.3 `G A M E OV E RV I E W` G A M E OV E RV I E W In Terraforming Mars, you control a corporation, and you b
+  - terraforming-mars p.3 `G A M E OV E RV I E W` The game ends when there is enough oxygen to breathe (14 %), oceans enough to al
+  - terraforming-mars p.5 `M A R K E R S` M A R K E R S One small step for man, but make sure you watch that step! Resourc
+  - terraforming-mars p.8 `G E N E R AT I O N S > 2) Research phase` 2) Research phase Each player draws 4 cards and decides which of them he wants t
+  - terraforming-mars p.8 `G E N E R AT I O N S > 3) Action phase (see page 9` 3) Action phase (see page 9) Players take 1 or 2 actions each turn, or pass. Pla
+  - terraforming-mars p.8 `G E N E R AT I O N S > 4) Production phase` 4) Production phase All players perform this phase simultaneously. First, all en
+  - terraforming-mars p.8 `G E N E R AT I O N S` a total of 32 M€. She could have payed 7 titanium plus 2 M€, but she pays 8 anyw
+  - terraforming-mars p.8 `G E N E R AT I O N S` G E N E R AT I O N S Because of the long time spans needed for the projects, thi
+  - terraforming-mars p.9 `AC T I O N S` AC T I O N S As shown on page 8, there are 7 different actions that players may 
+  - terraforming-mars p.9 `AC T I O N S > A) Play a card from your hand` A) Play a card from your hand When playing a card, there are 3 steps to consider
+  - terraforming-mars p.10 `AC T I O N S > B) Use a standard project` B) Use a standard project The 6 standard projects printed on the game board are 
+  - terraforming-mars p.10,11 `AC T I O N S > C) Claim a milestone` C) Claim a milestone If you meet the criteria of a milestone, you may claim it b
+- **+** `plan` "розпиши, з чого складається хід гравця" -> route `turn`, general=False, seeds=0, setup_missing=False
+  - terraforming-mars p.3 `G A M E OV E RV I E W` The game ends when there is enough oxygen to breathe (14 %), oceans enough to al
+  - terraforming-mars p.4 `G A M E B OA R D` G A M E B OA R D Don’t forget! Increasing a global parameter also increases your
+  - terraforming-mars p.8 `G E N E R AT I O N S > 2) Research phase` 2) Research phase Each player draws 4 cards and decides which of them he wants t
+  - terraforming-mars p.8 `G E N E R AT I O N S > 3) Action phase (see page 9` 3) Action phase (see page 9) Players take 1 or 2 actions each turn, or pass. Pla
+  - terraforming-mars p.8 `G E N E R AT I O N S > 4) Production phase` 4) Production phase All players perform this phase simultaneously. First, all en
+  - terraforming-mars p.8 `G E N E R AT I O N S` G E N E R AT I O N S Because of the long time spans needed for the projects, thi
+  - terraforming-mars p.8 `G E N E R AT I O N S` a total of 32 M€. She could have payed 7 titanium plus 2 M€, but she pays 8 anyw
+  - terraforming-mars p.9 `AC T I O N S` AC T I O N S As shown on page 8, there are 7 different actions that players may 
+  - terraforming-mars p.12 `G A M E E N D` G A M E E N D When all three global parameters (ocean, tempe- rature, and oxygen
+  - terraforming-mars p.12 `G A M E E N D > Suggestions` Suggestions If you don’t understand the symbols - read the explanation in parent
+  - terraforming-mars p.14 `S Y M B O L S > Parameters` Each ocean tile represents 1% ocean coverage. With 9% of the surface covered by 
+  - terraforming-mars p.14 `S Y M B O L S` Plants use photosynthesis. As an action, 8 plant resources can be converted into
+- **+** `routing` "розпиши, з чого складається хід гравця" -> route `turn`, general=False, seeds=0, setup_missing=False
+  - terraforming-mars p.4 `G A M E B OA R D` G A M E B OA R D Don’t forget! Increasing a global parameter also increases your
+  - terraforming-mars p.5 `M A R K E R S` M A R K E R S One small step for man, but make sure you watch that step! Resourc
+  - terraforming-mars p.6 `P L AY E R B OA R D S` 5. Plants: May be converted into greenery tiles by using the depicted action (se
+  - terraforming-mars p.8 `G E N E R AT I O N S > 2) Research phase` 2) Research phase Each player draws 4 cards and decides which of them he wants t
+  - terraforming-mars p.8 `G E N E R AT I O N S > 3) Action phase (see page 9` 3) Action phase (see page 9) Players take 1 or 2 actions each turn, or pass. Pla
+  - terraforming-mars p.8 `G E N E R AT I O N S > 4) Production phase` 4) Production phase All players perform this phase simultaneously. First, all en
+  - terraforming-mars p.8 `G E N E R AT I O N S` G E N E R AT I O N S Because of the long time spans needed for the projects, thi
+  - terraforming-mars p.8 `G E N E R AT I O N S` a total of 32 M€. She could have payed 7 titanium plus 2 M€, but she pays 8 anyw
+  - terraforming-mars p.9 `AC T I O N S` AC T I O N S As shown on page 8, there are 7 different actions that players may 
+  - terraforming-mars p.11 `AC T I O N S > G) Convert heat into temperature` G) Convert heat into temperature 8 heat resources may be spent to increase tempe
+  - terraforming-mars p.12 `G A M E E N D` G A M E E N D When all three global parameters (ocean, tempe- rature, and oxygen
+  - terraforming-mars p.12 `G A M E E N D > Suggestions` Suggestions If you don’t understand the symbols - read the explanation in parent
+  - terraforming-mars p.14 `S Y M B O L S > Parameters` Each ocean tile represents 1% ocean coverage. With 9% of the surface covered by 
+
+## Ark Nova (base `ark-nova`)
+
+### setup: truth pages [3, 4]
+
+- **+** `plan` "як почати гру / перші кроки: покроково розпиши, як почати гру" -> route `setup`, general=False, seeds=3, setup_missing=False
+  - ark-nova p.2,3 `INTRODUCTION & GOAL OF THE GAME` . . . . . . . . . . . . . . . . **20**| INTRODUCTION & GOAL OF THE GAME In Ark N
+  - ark-nova p.3 `INTRODUCTION & GOAL OF THE GAME` 1 Place the game board in the center of the table. Take the Break token and plac
+  - ark-nova p.3,4 `INTRODUCTION & GOAL OF THE GAME` B Take one set of Action cards each, consisting of the card types Build , Cards 
+  - ark-nova p.3 `INTRODUCTION & GOAL OF THE GAME` 4 of the 8 zoo maps have Map A on one side. All 4 copies of Map A are identical 
+  - ark-nova p.4 `INTRODUCTION & GOAL OF THE GAME` C1 Place the counters for appeal , conservation , and reputation on the first sp
+  - ark-nova p.4 `INTRODUCTION & GOAL OF THE GAME` We recommend that you choose 1–2 Sponsor cards and 2–3 Animal cards as your firs
+  - ark-nova p.6 `GAMEPLAY > The Break Track` To the right are the supply spaces for your additional association workers (9) ,
+  - ark-nova p.6 `GAMEPLAY > The Break Track` The right side of your zoo map has spaces for partner zoos (7) and universities 
+  - ark-nova p.8 `GAMEPLAY > The Reputation Track and the Display` If you have taken one or more cards from the display, do not replenish the displ
+  - ark-nova p.8 `GAMEPLAY > The Break Track > Example: Perform an a` Advance the Break token 2 spaces. Then draw cards from the deck OR snap. DRAWING
+  - ark-nova p.18 `GAMEPLAY > Th e Association Board > Appeal and Con` b. Collect income for the kiosks on your zoo map. Check each kiosk on your zoo m
+  - ark-nova p.19 `SOLO GAME > Difficulty Levels / Solo Challenge` Difficulty Levels / Solo Challenge We recommend that beginners start the solo ga
+- **+** `routing` "як почати гру / перші кроки: покроково розпиши, як почати гру" -> route `setup`, general=False, seeds=3, setup_missing=False
+  - ark-nova p.2,3 `INTRODUCTION & GOAL OF THE GAME` . . . . . . . . . . . . . . . . **20**| INTRODUCTION & GOAL OF THE GAME In Ark N
+  - ark-nova p.3 `INTRODUCTION & GOAL OF THE GAME` 1 Place the game board in the center of the table. Take the Break token and plac
+  - ark-nova p.3,4 `INTRODUCTION & GOAL OF THE GAME` B Take one set of Action cards each, consisting of the card types Build , Cards 
+  - ark-nova p.3 `INTRODUCTION & GOAL OF THE GAME` 4 of the 8 zoo maps have Map A on one side. All 4 copies of Map A are identical 
+  - ark-nova p.4 `INTRODUCTION & GOAL OF THE GAME` C1 Place the counters for appeal , conservation , and reputation on the first sp
+  - ark-nova p.4 `INTRODUCTION & GOAL OF THE GAME` We recommend that you choose 1–2 Sponsor cards and 2–3 Animal cards as your firs
+  - ark-nova p.6 `GAMEPLAY > The Break Track` To the right are the supply spaces for your additional association workers (9) ,
+  - ark-nova p.6 `GAMEPLAY > The Break Track` The right side of your zoo map has spaces for partner zoos (7) and universities 
+  - ark-nova p.8 `GAMEPLAY > The Reputation Track and the Display` If you have taken one or more cards from the display, do not replenish the displ
+  - ark-nova p.8 `GAMEPLAY > The Break Track > Example: Perform an a` Advance the Break token 2 spaces. Then draw cards from the deck OR snap. DRAWING
+  - ark-nova p.18 `GAMEPLAY > Th e Association Board > Appeal and Con` b. Collect income for the kiosks on your zoo map. Check each kiosk on your zoo m
+  - ark-nova p.19 `SOLO GAME > Difficulty Levels / Solo Challenge` Difficulty Levels / Solo Challenge We recommend that beginners start the solo ga
+- **+** `plan` "how do I set up the game" -> route `setup`, general=False, seeds=3, setup_missing=False
+  - ark-nova p.2,3 `INTRODUCTION & GOAL OF THE GAME` . . . . . . . . . . . . . . . . **20**| INTRODUCTION & GOAL OF THE GAME In Ark N
+  - ark-nova p.3 `INTRODUCTION & GOAL OF THE GAME` 1 Place the game board in the center of the table. Take the Break token and plac
+  - ark-nova p.3,4 `INTRODUCTION & GOAL OF THE GAME` B Take one set of Action cards each, consisting of the card types Build , Cards 
+  - ark-nova p.3 `INTRODUCTION & GOAL OF THE GAME` 4 of the 8 zoo maps have Map A on one side. All 4 copies of Map A are identical 
+  - ark-nova p.4 `INTRODUCTION & GOAL OF THE GAME` C1 Place the counters for appeal , conservation , and reputation on the first sp
+  - ark-nova p.4 `INTRODUCTION & GOAL OF THE GAME` We recommend that you choose 1–2 Sponsor cards and 2–3 Animal cards as your firs
+  - ark-nova p.8 `GAMEPLAY > The Reputation Track and the Display` If you have taken one or more cards from the display, do not replenish the displ
+  - ark-nova p.18,19 `END OF GAME & FINAL SCORING > Example: End of game` Example: End of game Red has 64 appeal and 20 conservation points. Both counters
+  - ark-nova p.18 `GAMEPLAY > Th e Association Board > Appeal and Con` b. Collect income for the kiosks on your zoo map. Check each kiosk on your zoo m
+  - ark-nova p.18 `GAMEPLAY > Th e Association Board > Appeal and Con` Example: Income for kiosks You take 4 money for your kiosks, 2 money for each of
+  - ark-nova p.19 `SOLO GAME > Difficulty Levels / Solo Challenge` Difficulty Levels / Solo Challenge We recommend that beginners start the solo ga
+  - ark-nova p.19 `SOLO GAME > Gameplay / Breaks` Gameplay / Breaks Every time you end a turn, move the topmost player token in th
+- **+** `routing` "how do I set up the game" -> route `setup`, general=False, seeds=3, setup_missing=False
+  - ark-nova p.2,3 `INTRODUCTION & GOAL OF THE GAME` . . . . . . . . . . . . . . . . **20**| INTRODUCTION & GOAL OF THE GAME In Ark N
+  - ark-nova p.3 `INTRODUCTION & GOAL OF THE GAME` 1 Place the game board in the center of the table. Take the Break token and plac
+  - ark-nova p.3,4 `INTRODUCTION & GOAL OF THE GAME` B Take one set of Action cards each, consisting of the card types Build , Cards 
+  - ark-nova p.3 `INTRODUCTION & GOAL OF THE GAME` 4 of the 8 zoo maps have Map A on one side. All 4 copies of Map A are identical 
+  - ark-nova p.4 `INTRODUCTION & GOAL OF THE GAME` C1 Place the counters for appeal , conservation , and reputation on the first sp
+  - ark-nova p.4 `INTRODUCTION & GOAL OF THE GAME` We recommend that you choose 1–2 Sponsor cards and 2–3 Animal cards as your firs
+  - ark-nova p.8 `GAMEPLAY > The Reputation Track and the Display` If you have taken one or more cards from the display, do not replenish the displ
+  - ark-nova p.18,19 `END OF GAME & FINAL SCORING > Example: End of game` Example: End of game Red has 64 appeal and 20 conservation points. Both counters
+  - ark-nova p.18 `GAMEPLAY > Th e Association Board > Appeal and Con` b. Collect income for the kiosks on your zoo map. Check each kiosk on your zoo m
+  - ark-nova p.18 `GAMEPLAY > Th e Association Board > Appeal and Con` Example: Income for kiosks You take 4 money for your kiosks, 2 money for each of
+  - ark-nova p.19 `SOLO GAME > Difficulty Levels / Solo Challenge` Difficulty Levels / Solo Challenge We recommend that beginners start the solo ga
+  - ark-nova p.19 `SOLO GAME > Gameplay / Breaks` Gameplay / Breaks Every time you end a turn, move the topmost player token in th
+- **+** `plan` "розпиши підготовку покроково" -> route `setup`, general=False, seeds=3, setup_missing=False
+  - ark-nova p.2,3 `INTRODUCTION & GOAL OF THE GAME` . . . . . . . . . . . . . . . . **20**| INTRODUCTION & GOAL OF THE GAME In Ark N
+  - ark-nova p.3 `INTRODUCTION & GOAL OF THE GAME` 1 Place the game board in the center of the table. Take the Break token and plac
+  - ark-nova p.3,4 `INTRODUCTION & GOAL OF THE GAME` B Take one set of Action cards each, consisting of the card types Build , Cards 
+  - ark-nova p.3 `INTRODUCTION & GOAL OF THE GAME` 4 of the 8 zoo maps have Map A on one side. All 4 copies of Map A are identical 
+  - ark-nova p.4 `INTRODUCTION & GOAL OF THE GAME` C1 Place the counters for appeal , conservation , and reputation on the first sp
+  - ark-nova p.4 `INTRODUCTION & GOAL OF THE GAME` We recommend that you choose 1–2 Sponsor cards and 2–3 Animal cards as your firs
+  - ark-nova p.7 `GAMEPLAY > The Break Track > CARDS Action (page 9)` CARDS Action (page 9) The Cards action allows you to gain new Zoo cards (Animals
+  - ark-nova p.7 `GAMEPLAY > The Break Track > Example: Perform an a` ANIMALS Action (page 11-13) With the Animals action you can add animals to empty
+  - ark-nova p.8 `GAMEPLAY > The Break Track > Example: Perform an a` Advance the Break token 2 spaces. Then draw cards from the deck OR snap. DRAWING
+  - ark-nova p.8 `GAMEPLAY > The Reputation Track and the Display` If you have taken one or more cards from the display, do not replenish the displ
+  - ark-nova p.17 `GAMEPLAY > Th e Association Board > Break` If you have Multiplier, Venom, and/or Constriction tokens on your Action cards, 
+  - ark-nova p.18,19 `END OF GAME & FINAL SCORING > Example: End of game` Example: End of game Red has 64 appeal and 20 conservation points. Both counters
+- **+** `routing` "розпиши підготовку покроково" -> route `setup`, general=False, seeds=3, setup_missing=False
+  - ark-nova p.2,3 `INTRODUCTION & GOAL OF THE GAME` . . . . . . . . . . . . . . . . **20**| INTRODUCTION & GOAL OF THE GAME In Ark N
+  - ark-nova p.3 `INTRODUCTION & GOAL OF THE GAME` 1 Place the game board in the center of the table. Take the Break token and plac
+  - ark-nova p.3,4 `INTRODUCTION & GOAL OF THE GAME` B Take one set of Action cards each, consisting of the card types Build , Cards 
+  - ark-nova p.3 `INTRODUCTION & GOAL OF THE GAME` 4 of the 8 zoo maps have Map A on one side. All 4 copies of Map A are identical 
+  - ark-nova p.4 `INTRODUCTION & GOAL OF THE GAME` C1 Place the counters for appeal , conservation , and reputation on the first sp
+  - ark-nova p.4 `INTRODUCTION & GOAL OF THE GAME` We recommend that you choose 1–2 Sponsor cards and 2–3 Animal cards as your firs
+  - ark-nova p.7 `GAMEPLAY > The Break Track > CARDS Action (page 9)` CARDS Action (page 9) The Cards action allows you to gain new Zoo cards (Animals
+  - ark-nova p.7 `GAMEPLAY > The Break Track > Example: Perform an a` ANIMALS Action (page 11-13) With the Animals action you can add animals to empty
+  - ark-nova p.8 `GAMEPLAY > The Break Track > Example: Perform an a` Advance the Break token 2 spaces. Then draw cards from the deck OR snap. DRAWING
+  - ark-nova p.8 `GAMEPLAY > The Reputation Track and the Display` If you have taken one or more cards from the display, do not replenish the displ
+  - ark-nova p.11 `GAMEPLAY > The Reputation Track and the Display > ` Example: Playing animals (immediate effect) You perform the Animals action with 
+  - ark-nova p.15 `GAMEPLAY > Th e Association Board > Conservation P` Example: Releasing an animal You decide to release your African Spurred Tortoise
+  - ark-nova p.18,19 `END OF GAME & FINAL SCORING > Example: End of game` Example: End of game Red has 64 appeal and 20 conservation points. Both counters
+
+### turn: truth pages [5]
+
+- **+** `plan` "що робити у свій хід" -> route `turn`, general=False, seeds=0, setup_missing=False
+  - ark-nova p.5 `GAMEPLAY` GAMEPLAY Ark Nova does not play in formal rounds; instead, players simply take t
+  - ark-nova p.5 `GAMEPLAY > Your Zoo Map` Your Zoo Map The left edge of your zoo map has bonus spaces that can be activate
+  - ark-nova p.6 `GAMEPLAY > The Break Track` The Break Track The game board has a Break track to count down the time remainin
+  - ark-nova p.7 `GAMEPLAY > The Break Track > Example: Perform an a` Example: Perform an action Your Action cards are located below your zoo map. Eac
+  - ark-nova p.7 `GAMEPLAY > The Break Track > CARDS Action (page 9)` CARDS Action (page 9) The Cards action allows you to gain new Zoo cards (Animals
+  - ark-nova p.7 `GAMEPLAY > The Break Track > Example: Perform an a` ANIMALS Action (page 11-13) With the Animals action you can add animals to empty
+  - ark-nova p.8 `GAMEPLAY > The Reputation Track and the Display` If you have taken one or more cards from the display, do not replenish the displ
+  - ark-nova p.8 `GAMEPLAY > The Break Track > Example: Perform an a` SNAPPING If you execute the action with a strength of at least 5 , then instead 
+  - ark-nova p.8 `GAMEPLAY > The Break Track > Example: Perform an a` Advance the Break token 2 spaces. Then draw cards from the deck OR snap. DRAWING
+  - ark-nova p.15 `GAMEPLAY > Th e Association Board > Conservation P` ASSOCIATION Perform one or more different association tasks. You may make one do
+  - ark-nova p.17 `GAMEPLAY > Th e Association Board > Break` Break Take 1 X-token. If you cannot or do not want to perform any of the 5 actio
+  - ark-nova p.18 `GAMEPLAY > Th e Association Board > Appeal and Con` b. Collect income for the kiosks on your zoo map. Check each kiosk on your zoo m
+- **+** `routing` "що робити у свій хід" -> route `turn`, general=False, seeds=0, setup_missing=False
+  - ark-nova p.5 `GAMEPLAY` GAMEPLAY Ark Nova does not play in formal rounds; instead, players simply take t
+  - ark-nova p.6 `GAMEPLAY > The Break Track` The Break Track The game board has a Break track to count down the time remainin
+  - ark-nova p.6 `GAMEPLAY > The Break Track` To the right are the supply spaces for your additional association workers (9) ,
+  - ark-nova p.7 `GAMEPLAY > The Break Track > Example: Perform an a` Example: Perform an action Your Action cards are located below your zoo map. Eac
+  - ark-nova p.7 `GAMEPLAY > The Break Track > CARDS Action (page 9)` CARDS Action (page 9) The Cards action allows you to gain new Zoo cards (Animals
+  - ark-nova p.7 `GAMEPLAY > The Break Track > Example: Perform an a` ANIMALS Action (page 11-13) With the Animals action you can add animals to empty
+  - ark-nova p.8 `GAMEPLAY > The Reputation Track and the Display` If you have taken one or more cards from the display, do not replenish the displ
+  - ark-nova p.8 `GAMEPLAY > The Break Track > Example: Perform an a` SNAPPING If you execute the action with a strength of at least 5 , then instead 
+  - ark-nova p.8 `GAMEPLAY > The Break Track > Example: Perform an a` Advance the Break token 2 spaces. Then draw cards from the deck OR snap. DRAWING
+  - ark-nova p.15 `GAMEPLAY > Th e Association Board > Conservation P` ASSOCIATION Perform one or more different association tasks. You may make one do
+  - ark-nova p.16 `GAMEPLAY > Th e Association Board > Conservation P` SPONSORS Play exactly 1 Sponsor card OR advance the Break token and take money. 
+  - ark-nova p.17 `GAMEPLAY > Th e Association Board > Break` If you have Multiplier, Venom, and/or Constriction tokens on your Action cards, 
+  - ark-nova p.18 `GAMEPLAY > Th e Association Board > Appeal and Con` b. Collect income for the kiosks on your zoo map. Check each kiosk on your zoo m
+- **+** `plan` "what do I do on my turn" -> route `turn`, general=False, seeds=0, setup_missing=False
+  - ark-nova p.5 `GAMEPLAY` GAMEPLAY Ark Nova does not play in formal rounds; instead, players simply take t
+  - ark-nova p.5 `GAMEPLAY > Your Zoo Map` Your Zoo Map The left edge of your zoo map has bonus spaces that can be activate
+  - ark-nova p.5,6 `GAMEPLAY > Your Zoo Map` On the more advanced zoo maps you will find a special ability that distinguishes
+  - ark-nova p.6 `GAMEPLAY > The Break Track` The Break Track The game board has a Break track to count down the time remainin
+  - ark-nova p.7 `GAMEPLAY > The Break Track > Example: Perform an a` Example: Perform an action Your Action cards are located below your zoo map. Eac
+  - ark-nova p.7 `GAMEPLAY > The Break Track > CARDS Action (page 9)` CARDS Action (page 9) The Cards action allows you to gain new Zoo cards (Animals
+  - ark-nova p.7 `GAMEPLAY > The Break Track > Example: Perform an a` ANIMALS Action (page 11-13) With the Animals action you can add animals to empty
+  - ark-nova p.8 `GAMEPLAY > The Reputation Track and the Display` If you have taken one or more cards from the display, do not replenish the displ
+  - ark-nova p.8 `GAMEPLAY > The Break Track > Example: Perform an a` SNAPPING If you execute the action with a strength of at least 5 , then instead 
+  - ark-nova p.12,13 `GAMEPLAY > The Reputation Track and the Display > ` Example: Playing animals using side II You play the European badger from folder 
+  - ark-nova p.15 `GAMEPLAY > Th e Association Board > Conservation P` ASSOCIATION Perform one or more different association tasks. You may make one do
+  - ark-nova p.18 `GAMEPLAY > Th e Association Board > Appeal and Con` b. Collect income for the kiosks on your zoo map. Check each kiosk on your zoo m
+- **+** `routing` "what do I do on my turn" -> route `turn`, general=False, seeds=0, setup_missing=False
+  - ark-nova p.5 `GAMEPLAY` GAMEPLAY Ark Nova does not play in formal rounds; instead, players simply take t
+  - ark-nova p.5 `GAMEPLAY > Your Zoo Map` Your Zoo Map The left edge of your zoo map has bonus spaces that can be activate
+  - ark-nova p.6 `GAMEPLAY > The Break Track` The Break Track The game board has a Break track to count down the time remainin
+  - ark-nova p.7 `GAMEPLAY > The Break Track > Example: Perform an a` Example: Perform an action Your Action cards are located below your zoo map. Eac
+  - ark-nova p.7 `GAMEPLAY > The Break Track > CARDS Action (page 9)` CARDS Action (page 9) The Cards action allows you to gain new Zoo cards (Animals
+  - ark-nova p.7 `GAMEPLAY > The Break Track > Example: Perform an a` ANIMALS Action (page 11-13) With the Animals action you can add animals to empty
+  - ark-nova p.8 `GAMEPLAY > The Reputation Track and the Display` If you have taken one or more cards from the display, do not replenish the displ
+  - ark-nova p.8 `GAMEPLAY > The Break Track > Example: Perform an a` SNAPPING If you execute the action with a strength of at least 5 , then instead 
+  - ark-nova p.12,13 `GAMEPLAY > The Reputation Track and the Display > ` Example: Playing animals using side II You play the European badger from folder 
+  - ark-nova p.16 `GAMEPLAY > Th e Association Board > Conservation P` SPONSORS Play one or more Sponsor cards OR advance the Break token and take mone
+  - ark-nova p.17 `GAMEPLAY > Th e Association Board > Break` Break Take 1 X-token. If you cannot or do not want to perform any of the 5 actio
+  - ark-nova p.18 `GAMEPLAY > Th e Association Board > Appeal and Con` b. Collect income for the kiosks on your zoo map. Check each kiosk on your zoo m
+- **+** `plan` "розпиши, з чого складається хід гравця" -> route `turn`, general=False, seeds=0, setup_missing=False
+  - ark-nova p.5 `GAMEPLAY` GAMEPLAY Ark Nova does not play in formal rounds; instead, players simply take t
+  - ark-nova p.5 `GAMEPLAY > Your Zoo Map` Your Zoo Map The left edge of your zoo map has bonus spaces that can be activate
+  - ark-nova p.5,6 `GAMEPLAY > Your Zoo Map` On the more advanced zoo maps you will find a special ability that distinguishes
+  - ark-nova p.6 `GAMEPLAY > The Break Track` The Break Track The game board has a Break track to count down the time remainin
+  - ark-nova p.6 `GAMEPLAY > The Break Track` The right side of your zoo map has spaces for partner zoos (7) and universities 
+  - ark-nova p.6 `GAMEPLAY > The Break Track` To the right are the supply spaces for your additional association workers (9) ,
+  - ark-nova p.7 `GAMEPLAY > The Break Track > Example: Perform an a` Example: Perform an action Your Action cards are located below your zoo map. Eac
+  - ark-nova p.7 `GAMEPLAY > The Break Track > CARDS Action (page 9)` CARDS Action (page 9) The Cards action allows you to gain new Zoo cards (Animals
+  - ark-nova p.7 `GAMEPLAY > The Break Track > Example: Perform an a` ANIMALS Action (page 11-13) With the Animals action you can add animals to empty
+  - ark-nova p.7 `GAMEPLAY > The Break Track > Example: Perform an a` SPONSORS Action (page 17) The Sponsors action gains you the support of sponsors 
+  - ark-nova p.17 `GAMEPLAY > Th e Association Board > Break` If you have Multiplier, Venom, and/or Constriction tokens on your Action cards, 
+  - ark-nova p.18 `GAMEPLAY > Th e Association Board > Appeal and Con` b. Collect income for the kiosks on your zoo map. Check each kiosk on your zoo m
+- **+** `routing` "розпиши, з чого складається хід гравця" -> route `turn`, general=False, seeds=0, setup_missing=False
+  - ark-nova p.5 `GAMEPLAY` GAMEPLAY Ark Nova does not play in formal rounds; instead, players simply take t
+  - ark-nova p.5 `GAMEPLAY > Your Zoo Map` Your Zoo Map The left edge of your zoo map has bonus spaces that can be activate
+  - ark-nova p.5,6 `GAMEPLAY > Your Zoo Map` On the more advanced zoo maps you will find a special ability that distinguishes
+  - ark-nova p.6 `GAMEPLAY > The Break Track` The Break Track The game board has a Break track to count down the time remainin
+  - ark-nova p.6 `GAMEPLAY > The Break Track` To the right are the supply spaces for your additional association workers (9) ,
+  - ark-nova p.7 `GAMEPLAY > The Break Track > Example: Perform an a` Example: Perform an action Your Action cards are located below your zoo map. Eac
+  - ark-nova p.7 `GAMEPLAY > The Break Track > CARDS Action (page 9)` CARDS Action (page 9) The Cards action allows you to gain new Zoo cards (Animals
+  - ark-nova p.7 `GAMEPLAY > The Break Track > Example: Perform an a` ANIMALS Action (page 11-13) With the Animals action you can add animals to empty
+  - ark-nova p.8 `GAMEPLAY > The Reputation Track and the Display` If you have taken one or more cards from the display, do not replenish the displ
+  - ark-nova p.15 `GAMEPLAY > Th e Association Board > Conservation P` Example: Releasing an animal You decide to release your African Spurred Tortoise
+  - ark-nova p.17 `GAMEPLAY > Th e Association Board > Break` If you have Multiplier, Venom, and/or Constriction tokens on your Action cards, 
+  - ark-nova p.18 `GAMEPLAY > Th e Association Board > Appeal and Con` b. Collect income for the kiosks on your zoo map. Check each kiosk on your zoo m
+
+## Totals
+
+| kind | path | + | - | n/a |
+|---|---|---|---|---|
+| setup | routing | 30 | 0 | 3 |
+| setup | plan | 30 | 0 | 3 |
+| turn | routing | 30 | 0 | 3 |
+| turn | plan | 30 | 0 | 3 |

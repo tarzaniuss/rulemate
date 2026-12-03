@@ -1,0 +1,40 @@
+# T1.2 pilot corpus (2026-10-07). IDs from api.rule-book.org search.
+# main: 5 core games + 1-2 add-ons each (questions corpus).
+# addon_test: the 20-PDF document-type test from the research plan; entries already in main are listed in
+#   addon_test_truth only (not duplicated). truth: kind + base game id (ground truth from the research plan).
+groups:
+  main:
+    - {game: Wingspan, local: data/seed_pdfs/wingspan.pdf, id: wingspan, kind: standalone}
+    - {game: Wingspan, api_id: wingspan-european-expansion, kind: expansion, base: wingspan}
+    - {game: Wingspan, api_id: wingspan-appendix, kind: appendix, base: wingspan}
+    - {game: Carcassonne, local: data/seed_pdfs/carcassonne.pdf, id: carcassonne, kind: standalone}
+    - {game: Carcassonne, api_id: carcassonne-expansion-3--the-princess--the-dragon, kind: expansion, base: carcassonne}
+    - {game: Catan, api_id: catan, kind: standalone}
+    - {game: Catan, api_id: catan-seafarers, kind: expansion, base: catan}
+    - {game: Dominion, api_id: dominion, kind: standalone}
+    - {game: Dominion, api_id: dominion-intrigue, kind: standalone_compatible, base: dominion}
+    - {game: Dominion, api_id: dominion-seaside, kind: expansion, base: dominion}
+    - {game: Pandemic, api_id: pandemic, kind: standalone}
+    - {game: Pandemic, api_id: pandemic-on-the-brink, kind: expansion, base: pandemic}
+  addon_test:
+    - {game: Catan, api_id: catan-5-6-player-extension, kind: expansion, base: catan}
+    - {game: Catan, api_id: catan-starfarers, kind: standalone}
+    - {game: Ticket to Ride, api_id: ticket-to-ride-nordic-countries, kind: standalone}
+    - {game: Ticket to Ride, api_id: ticket-to-ride-germany, kind: standalone}
+    - {game: Dominion, api_id: dominion-alchemy, kind: expansion, base: dominion}
+    - {game: 7 Wonders, api_id: 7-wonders-leaders, kind: expansion, base: 7-wonders}
+    - {game: 7 Wonders Duel, api_id: 7-wonders-duel, kind: standalone}
+    - {game: 7 Wonders Duel, api_id: 7-wonders-duel-pantheon, kind: expansion, base: 7-wonders-duel}
+    - {game: 7 Wonders, api_id: 7-wonders-babel-mimrod-goodie, kind: appendix, base: 7-wonders-babel}
+    - {game: Pandemic, api_id: pandemic-iberia, kind: standalone}
+    - {game: "Pandemic: The Cure", api_id: pandemic-the-cure--experimental-meds, kind: expansion, base: pandemic-the-cure}
+    - {game: Carcassonne, api_id: carcassonne-over-hill-and-dale, kind: standalone}
+    - {game: Carcassonne, api_id: carcassonne-south-seas, kind: standalone}
+    - {game: Wingspan, api_id: wingspan-automa, kind: appendix, base: wingspan}
+# Full 20-document list for P5 (8 of them live in main).
+addon_test_ids: [catan-seafarers, catan-5-6-player-extension, catan-starfarers, ticket-to-ride-nordic-countries,
+  ticket-to-ride-germany, dominion-seaside, dominion-alchemy, dominion-intrigue, 7-wonders-leaders, 7-wonders-duel,
+  7-wonders-duel-pantheon, 7-wonders-babel-mimrod-goodie, pandemic-on-the-brink, pandemic-iberia,
+  pandemic-the-cure--experimental-meds, carcassonne-over-hill-and-dale, carcassonne-south-seas,
+  wingspan-european-expansion, wingspan-automa, wingspan-appendix]
+random: {n: 25, seed: 42, queries: [game, card, dice, war, island, dragon, train, city, space, farm, king, quest]}

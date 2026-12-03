@@ -1,0 +1,24 @@
+cfg:
+  context_tokens: 2400
+  depth: basic
+  expand_llm: 1
+  hypothesis: 'One model-written FAQ/keyword query (official card/term names, English
+    also for UK questions) next to the plain question query beats the template keyword
+    query of v2b (stop-word keywords sometimes miss pages that use other words). Same
+    credits as v2b (2 per question). Success = >= 1 more useful than v2b on R20 AND
+    no new wrong answer; otherwise keep the template (it needs no LLM call).
+
+    '
+  k_windows: 6
+  mode: web_only
+  name: v2c
+  overlap_words: 30
+  per_page: 3
+  queries:
+  - '{game} {q}'
+  raw: true
+  window_words: 150
+n: 20
+run: 2026-10-18_webfb_v2c_research
+set: research
+version: v2c

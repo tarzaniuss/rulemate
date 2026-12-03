@@ -1,0 +1,70 @@
+section,name,model_or_effort,requests,tokens_used,tokens_reserved_or_per_min,per_day_or_days,bottleneck_or_source
+rag_tokens,3 фрагм. x 200,medium,1,1612,2343,3,ok_6000
+rag_tokens,3 фрагм. x 200,low,1,1235,1543,3,ok_6000
+rag_tokens,5 фрагм. x 200,medium,1,2030,2761,5,ok_6000
+rag_tokens,5 фрагм. x 200,low,1,1653,1961,5,ok_6000
+rag_tokens,8 фрагм. x 200,medium,1,2657,3388,8,ok_6000
+rag_tokens,8 фрагм. x 200,low,1,2280,2588,8,ok_6000
+rag_tokens,3 фрагм. x 500 (fixed500),medium,1,2512,3243,3,ok_6000
+rag_tokens,3 фрагм. x 500 (fixed500),low,1,2135,2443,3,ok_6000
+rag_tokens,5 фрагм. x 500 (fixed500),medium,1,3530,4261,5,ok_6000
+rag_tokens,5 фрагм. x 500 (fixed500),low,1,3153,3461,5,ok_6000
+rag_tokens,8 фрагм. x 500 (fixed500),medium,1,5057,5788,8,ok_6000
+rag_tokens,8 фрагм. x 500 (fixed500),low,1,4680,4988,8,ok_6000
+rag_tokens,бюджет 1000,medium,1,2030,2761,5,ok_6000
+rag_tokens,бюджет 1000,low,1,1653,1961,5,ok_6000
+rag_tokens,бюджет 1500,medium,1,2448,3179,7,ok_6000
+rag_tokens,бюджет 1500,low,1,2071,2379,7,ok_6000
+rag_tokens,бюджет 2500,medium,1,3493,4224,12,ok_6000
+rag_tokens,бюджет 2500,low,1,3116,3424,12,ok_6000
+throughput,3x200,openai/gpt-oss-120b,1,1612,2343,124,per_min_reserved=3.41;docs
+throughput,3x200,openai/gpt-oss-20b,1,1612,2343,124,per_min_reserved=3.41;docs
+throughput,3x200,gemini-3.5-flash-lite,1,915,1526,500,per_min_reserved=15;user_aistudio
+throughput,3x200,gemini-3.8-flash,1,915,1526,20,per_min_reserved=5;user_aistudio
+throughput,5x200,openai/gpt-oss-120b,1,2030,2761,98,per_min_reserved=2.9;docs
+throughput,5x200,openai/gpt-oss-20b,1,2030,2761,98,per_min_reserved=2.9;docs
+throughput,5x200,gemini-3.5-flash-lite,1,1323,1934,500,per_min_reserved=15;user_aistudio
+throughput,5x200,gemini-3.8-flash,1,1323,1934,20,per_min_reserved=5;user_aistudio
+throughput,8x200,openai/gpt-oss-120b,1,2657,3388,75,per_min_reserved=2.36;docs
+throughput,8x200,openai/gpt-oss-20b,1,2657,3388,75,per_min_reserved=2.36;docs
+throughput,8x200,gemini-3.5-flash-lite,1,1936,2547,500,per_min_reserved=15;user_aistudio
+throughput,8x200,gemini-3.8-flash,1,1936,2547,20,per_min_reserved=5;user_aistudio
+sensitivity,chunk=200;base_extra=0,openai/gpt-oss-120b,1,2657,3388,75,ok_6000=True;per_min_reserved=2.36;total_days_parallel=9.11;total_days_sequential=9.11;P10_days=1.07;T10.5_days=4.44
+sensitivity,chunk=218;base_extra=0,openai/gpt-oss-120b,1,2801,3532,71,ok_6000=True;per_min_reserved=2.27;total_days_parallel=9.16;total_days_sequential=9.16;P10_days=1.11;T10.5_days=4.45
+sensitivity,chunk=200;base_extra=200,openai/gpt-oss-120b,1,2857,3588,70,ok_6000=True;per_min_reserved=2.23;total_days_parallel=9.52;total_days_sequential=9.52;P10_days=1.13;T10.5_days=4.79
+sensitivity,chunk=218;base_extra=200,openai/gpt-oss-120b,1,3001,3732,66,ok_6000=True;per_min_reserved=2.14;total_days_parallel=9.57;total_days_sequential=9.57;P10_days=1.17;T10.5_days=4.80
+sensitivity,chunk=500;base_extra=0,openai/gpt-oss-120b,1,5057,5788,39,ok_6000=True;per_min_reserved=1.38;total_days_parallel=11.06;total_days_sequential=11.06;P10_days=1.79;T10.5_days=5.67
+sensitivity,chunk=500;base_extra=200,openai/gpt-oss-120b,1,5257,5988,38,ok_6000=True;per_min_reserved=1.34;total_days_parallel=11.47;total_days_sequential=11.47;P10_days=1.85;T10.5_days=6.02
+indexing,carcassonne,openai/gpt-oss-120b,28,59333,,0.3,TPD
+indexing,wingspan,openai/gpt-oss-120b,49,104259,,0.52,TPD
+indexing,catan,openai/gpt-oss-120b,117,251632,,1.26,TPD
+stage,"P5 (20 PDF, 2 запити, 120b і 20b)",,80,55496,,0.14,openai/gpt-oss-20b: TPD
+stage,"P6 (3 гри, повне збагачення)",,194,415224,,2.08,openai/gpt-oss-120b: TPD
+stage,P8 (пошук; контекстуалізація ще 2 ігор),,129,276816,,1.38,openai/gpt-oss-120b: TPD
+stage,P10 (60 питань x 3 моделі + суддя),,360,595310,,1.07,openai/gpt-oss-120b: TPD
+stage,"T10.5 (7 варіантів x 50 питань, 120b + суддя Gemini)",,700,1197387,,4.44,openai/gpt-oss-120b: TPD
+stage,TOTAL (parallel over models),,1463,2540233,,9.11,openai/gpt-oss-120b: TPD
+stage,TOTAL (stages one after another),,,,,9.11,
+scenario_A,P5,,80,,,0.14,openai/gpt-oss-120b: TPD
+scenario_A,P6,,194,,,0.39,gemini-3.5-flash-lite: RPD
+scenario_A,P8,,129,,,0.26,gemini-3.5-flash-lite: RPD
+scenario_A,P10,,360,,,1.07,openai/gpt-oss-120b: TPD
+scenario_A,T10.5,,700,,,4.44,openai/gpt-oss-120b: TPD
+scenario_A,TOTAL model,gemini-3.5-flash-lite,363,719788,,0.73,RPD
+scenario_A,TOTAL model,openai/gpt-oss-120b,510,1129471,,5.65,TPD
+scenario_A,TOTAL model,openai/gpt-oss-20b,60,159402,,0.8,TPD
+scenario_A,TOTAL model,gemini-3.1-flash-lite,530,531572,,1.06,RPD
+scenario_A,TOTAL (parallel over models),,,,,5.65,openai/gpt-oss-120b: TPD
+scenario_A,SUM of stage days,,,,,6.29,
+scenario_B,P5,,80,,,0.14,openai/gpt-oss-120b: TPD
+scenario_B,P6,,194,,,0,
+scenario_B,P8,,129,,,0,
+scenario_B,P10,,360,,,1.07,openai/gpt-oss-120b: TPD
+scenario_B,T10.5,,700,,,4.44,openai/gpt-oss-120b: TPD
+scenario_B,TOTAL model,qwen3:8b,363,719788,,,unknown
+scenario_B,TOTAL model,openai/gpt-oss-120b,510,1129471,,5.65,TPD
+scenario_B,TOTAL model,openai/gpt-oss-20b,60,159402,,0.8,TPD
+scenario_B,TOTAL model,gemini-3.1-flash-lite,530,531572,,1.06,RPD
+scenario_B,TOTAL (parallel over models),,,,,5.65,openai/gpt-oss-120b: TPD
+scenario_B,SUM of stage days,,,,,5.65,
+scenario_B,local GPU hours (Qwen3),qwen3:8b,,,,0.21,parallel to quotas

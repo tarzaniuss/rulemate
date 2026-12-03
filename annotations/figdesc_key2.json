@@ -1,0 +1,186 @@
+{
+ "P01": {
+  "id": "qd_arknova_01",
+  "1": "B2",
+  "2": "A",
+  "B_figdesc_in_context": [
+   "ark-nova:figdesc:p2r2",
+   "ark-nova:figdesc:p12r6",
+   "ark-nova:figdesc:p18r7"
+  ],
+  "B_figdesc_cited": [],
+  "A_figdesc_in_context": [],
+  "answers_differ": true,
+  "B_n_figdesc_in_context": 3
+ },
+ "P02": {
+  "id": "qd_arknova_02",
+  "1": "A",
+  "2": "B2",
+  "B_figdesc_in_context": [
+   "ark-nova:figdesc:p2r2",
+   "ark-nova:figdesc:p3r5",
+   "ark-nova:figdesc:p4r2"
+  ],
+  "B_figdesc_cited": [],
+  "A_figdesc_in_context": [],
+  "answers_differ": true,
+  "B_n_figdesc_in_context": 3
+ },
+ "P03": {
+  "id": "qd_arknova_03",
+  "1": "A",
+  "2": "B2",
+  "B_figdesc_in_context": [
+   "ark-nova:figdesc:p12r0",
+   "ark-nova:figdesc:p12r2",
+   "ark-nova:figdesc:p12r6"
+  ],
+  "B_figdesc_cited": [],
+  "A_figdesc_in_context": [],
+  "answers_differ": true,
+  "B_n_figdesc_in_context": 3
+ },
+ "P04": {
+  "id": "qd_arknova_04",
+  "1": "A",
+  "2": "B2",
+  "B_figdesc_in_context": [
+   "ark-nova:figdesc:p7r1",
+   "ark-nova:figdesc:p8r0",
+   "ark-nova:figdesc:p12r0"
+  ],
+  "B_figdesc_cited": [],
+  "A_figdesc_in_context": [],
+  "answers_differ": true,
+  "B_n_figdesc_in_context": 3
+ },
+ "P05": {
+  "id": "qd_arknova_05",
+  "1": "A",
+  "2": "B2",
+  "B_figdesc_in_context": [
+   "ark-nova:figdesc:p1r7",
+   "ark-nova:figdesc:p9r0",
+   "ark-nova:figdesc:p9r1"
+  ],
+  "B_figdesc_cited": [],
+  "A_figdesc_in_context": [],
+  "answers_differ": true,
+  "B_n_figdesc_in_context": 3
+ },
+ "P06": {
+  "id": "qd_pandemic_02",
+  "1": "A",
+  "2": "B2",
+  "B_figdesc_in_context": [
+   "pandemic:figdesc:p3r1",
+   "pandemic:figdesc:p3r2",
+   "pandemic:figdesc:p3r3"
+  ],
+  "B_figdesc_cited": [
+   "pandemic:figdesc:p3r2"
+  ],
+  "A_figdesc_in_context": [],
+  "answers_differ": true,
+  "B_n_figdesc_in_context": 3
+ },
+ "P07": {
+  "id": "qd_pandemic_03",
+  "1": "A",
+  "2": "B2",
+  "B_figdesc_in_context": [
+   "pandemic:figdesc:p6r7",
+   "pandemic:figdesc:p7r10",
+   "pandemic:figdesc:p7r4"
+  ],
+  "B_figdesc_cited": [],
+  "A_figdesc_in_context": [],
+  "answers_differ": true,
+  "B_n_figdesc_in_context": 3
+ },
+ "P08": {
+  "id": "qd_pandemic_04",
+  "1": "B2",
+  "2": "A",
+  "B_figdesc_in_context": [
+   "pandemic:figdesc:p6r2",
+   "pandemic:figdesc:p6r4",
+   "pandemic:figdesc:p8r3"
+  ],
+  "B_figdesc_cited": [],
+  "A_figdesc_in_context": [],
+  "answers_differ": true,
+  "B_n_figdesc_in_context": 3
+ },
+ "P09": {
+  "id": "qd_pandemic_05",
+  "1": "A",
+  "2": "B2",
+  "B_figdesc_in_context": [
+   "pandemic:figdesc:p3r1",
+   "pandemic:figdesc:p3r2",
+   "pandemic:figdesc:p3r3"
+  ],
+  "B_figdesc_cited": [],
+  "A_figdesc_in_context": [],
+  "answers_differ": true,
+  "B_n_figdesc_in_context": 3
+ },
+ "P10": {
+  "id": "fd_arknova_01",
+  "1": "A",
+  "2": "B2",
+  "B_figdesc_in_context": [
+   "ark-nova:figdesc:p1r2",
+   "ark-nova:figdesc:p1r7",
+   "ark-nova:figdesc:p9r0"
+  ],
+  "B_figdesc_cited": [],
+  "A_figdesc_in_context": [],
+  "answers_differ": true,
+  "B_n_figdesc_in_context": 3
+ },
+ "P11": {
+  "id": "fd_arknova_02",
+  "1": "B2",
+  "2": "A",
+  "B_figdesc_in_context": [
+   "ark-nova:figdesc:p1r2",
+   "ark-nova:figdesc:p9r0",
+   "ark-nova:figdesc:p9r1"
+  ],
+  "B_figdesc_cited": [],
+  "A_figdesc_in_context": [],
+  "answers_differ": true,
+  "B_n_figdesc_in_context": 3
+ },
+ "P12": {
+  "id": "fd_pandemic_01",
+  "1": "B2",
+  "2": "A",
+  "B_figdesc_in_context": [
+   "pandemic:figdesc:p2r3",
+   "pandemic:figdesc:p3r3",
+   "pandemic:figdesc:p4r2"
+  ],
+  "B_figdesc_cited": [],
+  "A_figdesc_in_context": [],
+  "answers_differ": true,
+  "B_n_figdesc_in_context": 3
+ },
+ "P13": {
+  "id": "fd_pandemic_02",
+  "1": "B2",
+  "2": "A",
+  "B_figdesc_in_context": [
+   "pandemic:figdesc:p3r1",
+   "pandemic:figdesc:p3r2",
+   "pandemic:figdesc:p3r3"
+  ],
+  "B_figdesc_cited": [],
+  "A_figdesc_in_context": [],
+  "answers_differ": true,
+  "B_n_figdesc_in_context": 3
+ }
+}

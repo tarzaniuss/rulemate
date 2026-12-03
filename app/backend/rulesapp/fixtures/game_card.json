@@ -1,0 +1,87 @@
+{
+  "id": 1,
+  "slug": "catan",
+  "title": "Catan",
+  "status": "ready",
+  "job_id": null,
+  "ask_ready": true,
+  "documents": {
+    "base": [
+      {
+        "id": "catan-base",
+        "title": "Catan Rules",
+        "kind": "standalone",
+        "role": "base",
+        "language": "en",
+        "pages": 16,
+        "status": "ready",
+        "classified_by": "seed:pilot",
+        "evidence_ok": true,
+        "evidence_quote": null,
+        "base_document_id": null
+      }
+    ],
+    "expansion": [
+      {
+        "id": "catan-seafarers",
+        "title": "Catan: Seafarers",
+        "kind": "expansion",
+        "role": "expansion",
+        "language": "en",
+        "pages": 12,
+        "status": "ready",
+        "classified_by": "seed:pilot",
+        "evidence_ok": true,
+        "evidence_quote": null,
+        "base_document_id": "catan-base"
+      },
+      {
+        "id": "catan-cities-knights",
+        "title": "Catan: Cities & Knights",
+        "kind": "expansion",
+        "role": "expansion",
+        "language": "en",
+        "pages": 20,
+        "status": "ready",
+        "classified_by": "seed:pilot",
+        "evidence_ok": true,
+        "evidence_quote": null,
+        "base_document_id": "catan-base"
+      }
+    ],
+    "appendix": [],
+    "compatible": [],
+    "unknown": []
+  },
+  "players": {
+    "min": 3,
+    "max": 4
+  },
+  "profile": {
+    "players": {
+      "min": 3,
+      "max": 4
+    },
+    "duration_min": {
+      "min": 60,
+      "max": 120
+    },
+    "age_min": 10,
+    "modes": [
+      "competitive"
+    ],
+    "difficulty_levels": null,
+    "scenarios": null,
+    "variants": null,
+    "sources": {
+      "players": {
+        "document_id": "catan-base",
+        "page": 1
+      },
+      "age_min": {
+        "document_id": "catan-base",
+        "page": 1
+      }
+    }
+  }
+}

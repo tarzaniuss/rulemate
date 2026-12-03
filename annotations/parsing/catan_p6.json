@@ -1,0 +1,554 @@
+{
+ "document_id": "catan",
+ "page": 6,
+ "pdf_sha256": "744a63199d432eb3c56919b697bd713cf7ca031848fc186d2766250f5431f7b8",
+ "source_parser": "textlayer",
+ "annotator": "llm (annotator)",
+ "checked_by": "checker",
+ "created_at": "2026-10-07",
+ "notes": "Two-column alphabetical glossary page (Almanac). Hierarchy: 0 ALMANAC = level 1; single letters B (6) and C (20) = level 2 alphabet dividers (AMBIGUOUS: could be decoration); entries (Build, Building Costs Cards, Cities, Coast, Combined Trade/Build Phase) = level 3. Physical reading order is left column then right column, but the right column top (1, 3, caption 5, 13) continues the \"Cities\" entry (city upgrade example and hint), so its section is \"Cities\" (review fix: the text continues the Cities entry). Italic Example/Hint paragraphs are inline (no frame): text. 8 and 10 are the number tokens \"8\" inside the hex figure: picture. 5 = figure label: caption. Page number 26 = header_footer. The top banner ALMANAC (graphic) is not in the text layer.",
+ "blocks": [
+  {
+   "block_id": "catan:textlayer:p6:b0",
+   "bbox": [
+    208.1,
+    64.6,
+    397.8,
+    119.8
+   ],
+   "text_preview": "Almanac",
+   "region": "title",
+   "header_level": 1,
+   "order": 0,
+   "section": "Almanac",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "catan:textlayer:p6:b1",
+   "bbox": [
+    310.0,
+    127.7,
+    567.1,
+    154.1
+   ],
+   "text_preview": "When you build a city, the upgraded settlement piece becomes",
+   "region": "text",
+   "header_level": null,
+   "order": 15,
+   "section": "Cities",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "catan:textlayer:p6:b2",
+   "bbox": [
+    41.4,
+    127.7,
+    291.2,
+    195.5
+   ],
+   "text_preview": "This “Catan Almanac” contains detailed, alphabetical entries",
+   "region": "text",
+   "header_level": null,
+   "order": 1,
+   "section": "Almanac",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "catan:textlayer:p6:b3",
+   "bbox": [
+    319.1,
+    157.2,
+    560.8,
+    209.2
+   ],
+   "text_preview": "Example: See Illustration E. Claudia, the blue player, rolls",
+   "region": "text",
+   "header_level": null,
+   "order": 16,
+   "section": "Cities",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "catan:textlayer:p6:b4",
+   "bbox": [
+    41.4,
+    198.9,
+    293.9,
+    225.3
+   ],
+   "text_preview": "This almanac includes advanced rules and clarifications. You",
+   "region": "text",
+   "header_level": null,
+   "order": 2,
+   "section": "Almanac",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "catan:textlayer:p6:b5",
+   "bbox": [
+    493.3,
+    221.6,
+    551.5,
+    235.7
+   ],
+   "text_preview": "Illustration E",
+   "region": "caption",
+   "header_level": null,
+   "order": 17,
+   "section": "Cities",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "catan:textlayer:p6:b6",
+   "bbox": [
+    168.2,
+    231.5,
+    178.2,
+    253.4
+   ],
+   "text_preview": "B",
+   "region": "title",
+   "header_level": 2,
+   "order": 3,
+   "section": "B",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": true,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "catan:textlayer:p6:b7",
+   "bbox": [
+    41.4,
+    260.5,
+    142.6,
+    277.3
+   ],
+   "text_preview": "Build (Building)",
+   "region": "title",
+   "header_level": 3,
+   "order": 4,
+   "section": "Build (Building)",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "catan:textlayer:p6:b8",
+   "bbox": [
+    410.2,
+    302.6,
+    421.2,
+    325.8
+   ],
+   "text_preview": "E8\n•••••",
+   "region": "picture",
+   "header_level": null,
+   "order": null,
+   "section": "Cities",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": false
+  },
+  {
+   "block_id": "catan:textlayer:p6:b9",
+   "bbox": [
+    41.4,
+    279.8,
+    297.1,
+    333.7
+   ],
+   "text_preview": "You may build on your turn after you have rolled for resourc",
+   "region": "text",
+   "header_level": null,
+   "order": 5,
+   "section": "Build (Building)",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "catan:textlayer:p6:b10",
+   "bbox": [
+    504.4,
+    357.3,
+    515.4,
+    380.5
+   ],
+   "text_preview": "E8\n•••••",
+   "region": "picture",
+   "header_level": null,
+   "order": null,
+   "section": "Cities",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": false
+  },
+  {
+   "block_id": "catan:textlayer:p6:b11",
+   "bbox": [
+    41.4,
+    337.2,
+    286.0,
+    391.2
+   ],
+   "text_preview": "You can build as many items and buy as many cards as\nyou des",
+   "region": "text",
+   "header_level": null,
+   "order": 6,
+   "section": "Build (Building)",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "catan:textlayer:p6:b12",
+   "bbox": [
+    41.4,
+    394.6,
+    295.3,
+    448.6
+   ],
+   "text_preview": "Each player has a supply of 15 roads, 5 settlements, and 4\nc",
+   "region": "text",
+   "header_level": null,
+   "order": 7,
+   "section": "Build (Building)",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "catan:textlayer:p6:b13",
+   "bbox": [
+    319.1,
+    423.4,
+    562.2,
+    475.4
+   ],
+   "text_preview": "Hint: It is extremely difficult to win the game without\nupgr",
+   "region": "text",
+   "header_level": null,
+   "order": 18,
+   "section": "Cities",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "catan:textlayer:p6:b14",
+   "bbox": [
+    41.4,
+    452.1,
+    290.7,
+    478.5
+   ],
+   "text_preview": "Your turn is over after “building,” and the player to your l",
+   "region": "text",
+   "header_level": null,
+   "order": 8,
+   "section": "Build (Building)",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "catan:textlayer:p6:b15",
+   "bbox": [
+    50.4,
+    481.9,
+    268.0,
+    494.7
+   ],
+   "text_preview": "New rule variant: see Combined Trade/Build Phase Y.",
+   "region": "text",
+   "header_level": null,
+   "order": 9,
+   "section": "Build (Building)",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "catan:textlayer:p6:b16",
+   "bbox": [
+    310.1,
+    484.3,
+    344.0,
+    501.1
+   ],
+   "text_preview": "Coast",
+   "region": "title",
+   "header_level": 3,
+   "order": 19,
+   "section": "Coast",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "catan:textlayer:p6:b17",
+   "bbox": [
+    41.4,
+    503.5,
+    170.0,
+    520.3
+   ],
+   "text_preview": "Building Costs Cards",
+   "region": "title",
+   "header_level": 3,
+   "order": 10,
+   "section": "Building Costs Cards",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "catan:textlayer:p6:b18",
+   "bbox": [
+    41.4,
+    522.7,
+    293.6,
+    590.5
+   ],
+   "text_preview": "The building costs cards show what can be built and which\nre",
+   "region": "text",
+   "header_level": null,
+   "order": 11,
+   "section": "Building Costs Cards",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "catan:textlayer:p6:b19",
+   "bbox": [
+    310.1,
+    503.6,
+    561.0,
+    612.7
+   ],
+   "text_preview": "When a terrain hex borders on the sea (i.e., a frame piece),",
+   "region": "text",
+   "header_level": null,
+   "order": 20,
+   "section": "Coast",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "catan:textlayer:p6:b20",
+   "bbox": [
+    168.7,
+    596.8,
+    177.6,
+    618.6
+   ],
+   "text_preview": "C",
+   "region": "title",
+   "header_level": 2,
+   "order": 12,
+   "section": "C",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": true,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "catan:textlayer:p6:b21",
+   "bbox": [
+    310.1,
+    621.7,
+    483.0,
+    638.5
+   ],
+   "text_preview": "Combined Trade/Build Phase",
+   "region": "title",
+   "header_level": 3,
+   "order": 21,
+   "section": "Combined Trade/Build Phase",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "catan:textlayer:p6:b22",
+   "bbox": [
+    41.4,
+    625.7,
+    76.5,
+    642.5
+   ],
+   "text_preview": "Cities",
+   "region": "title",
+   "header_level": 3,
+   "order": 13,
+   "section": "Cities",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "catan:textlayer:p6:b23",
+   "bbox": [
+    310.1,
+    641.0,
+    561.1,
+    681.1
+   ],
+   "text_preview": "The separation of the trade and build phases was introduced\n",
+   "region": "text",
+   "header_level": null,
+   "order": 22,
+   "section": "Combined Trade/Build Phase",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "catan:textlayer:p6:b24",
+   "bbox": [
+    310.1,
+    684.6,
+    566.2,
+    738.6
+   ],
+   "text_preview": "After rolling for resource production, you can trade and bui",
+   "region": "text",
+   "header_level": null,
+   "order": 23,
+   "section": "Combined Trade/Build Phase",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "catan:textlayer:p6:b25",
+   "bbox": [
+    41.4,
+    645.0,
+    290.9,
+    740.4
+   ],
+   "text_preview": "You cannot build a city directly. You can only\nupgrade an ex",
+   "region": "text",
+   "header_level": null,
+   "order": 14,
+   "section": "Cities",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "catan:textlayer:p6:b26",
+   "bbox": [
+    299.2,
+    739.9,
+    307.1,
+    758.9
+   ],
+   "text_preview": "6",
+   "region": "header_footer",
+   "header_level": null,
+   "order": null,
+   "section": null,
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": false
+  }
+ ],
+ "review_applied": "annotations/parsing/review.md",
+ "corrections_applied": 6
+}

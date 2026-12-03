@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rulesapp"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+  "fastapi", "uvicorn[standard]", "python-multipart", "sqlalchemy>=2", "alembic", "psycopg[binary]",
+  "pydantic-settings", "python-dotenv", "httpx", "pyyaml", "qdrant-client", "pymupdf", "pillow",
+]
+
+[tool.setuptools.packages.find]
+include = ["rulesapp*"]
+
+[tool.setuptools.package-data]
+rulesapp = ["*.yaml", "fixtures/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["slow: real bge-m3 / real PDFs (not in the quick set)"]

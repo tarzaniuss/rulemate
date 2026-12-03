@@ -1,0 +1,19 @@
+# Dynamic setup checklist experiment (outside the product: no endpoints, UI or migrations).
+# Success criteria fixed BEFORE the generation run. They are NOT to be weakened after seeing results.
+name: dynamic_checklist
+max_iterations: 2          # if the criteria are not met after 2 iterations, the idea is dropped
+criteria:
+  a_steps_correct: ">= 85% of steps in the verifier's random sample (10 per game) are correct AND supported by the quote (judged against the PDF text)"
+  b_options_real: ">= 80% of options returned by the model are real (the setup rules really differ by that parameter; not invented)"
+  c_simple_games: "in the 'simple' games (UNO Colors, Carcassonne) there are no superfluous switches: options is empty or all options are real"
+  d_dependency: "every step bound to an option value (applies_when) really depends on it according to the text (verifier)"
+  e_tokens: "total tokens <= 150000 for all games (one run, all 7 games)"
+sample: "10 random steps per game (fixed seed) plus ALL options of the game, rated by the verifier; quality is not self-assessed by the generator"
+games: [Catan, Dominion, Pandemic, Carcassonne, Wingspan, Scythe, "UNO Colors"]
+scope: "base game + its expansions' appendices as in scope_for with no selected expansions (no expansions selected)"
+quote_threshold: 0.8
+rules:
+  - step without a verified quote (>= 80% coverage in a sent fragment) is dropped
+  - option without a verified quote is dropped; steps referring to it stay only if their own quote is verified, and become general (applies_when = null)
+  - at most 2 requests per game; a request <= 6000 tokens including max_completion_tokens
+  - render check: for each game two different combinations of option values (if options exist), show which steps differ

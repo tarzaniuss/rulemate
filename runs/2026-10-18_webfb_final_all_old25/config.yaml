@@ -1,0 +1,20 @@
+cfg:
+  api_enrich: true
+  context_tokens: 2400
+  depth: basic
+  drop_digital: true
+  expand_llm: 1
+  k_windows: 6
+  mode: web_only
+  name: final
+  overlap_words: 30
+  per_page: 3
+  queries:
+  - '{game} {q}'
+  raw: true
+  retry_weak: true
+  window_words: 150
+n: 13
+run: 2026-10-18_webfb_final_all_old25
+set: all
+version: final

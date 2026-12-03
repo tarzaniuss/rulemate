@@ -1,0 +1,19 @@
+panel,generator,group,verdict,n,share,ci_lo,ci_hi
+verdict share,Gemini 3.5 Flash-Lite,all,correct,76,0.7763157894736842,,
+verdict share,gpt-oss-120b,all,correct,76,0.8421052631578947,,
+verdict share,Gemini 3.5 Flash-Lite,all,partial,76,0.15789473684210525,,
+verdict share,gpt-oss-120b,all,partial,76,0.05263157894736842,,
+verdict share,Gemini 3.5 Flash-Lite,all,incorrect,76,0.06578947368421052,,
+verdict share,gpt-oss-120b,all,incorrect,76,0.10526315789473684,,
+correct by qtype,Gemini 3.5 Flash-Lite,cross_ref,correct,12,0.5833333333333334,0.3333333333333333,0.8333333333333334
+correct by qtype,Gemini 3.5 Flash-Lite,expansion,correct,13,0.9230769230769231,0.7692307692307693,1.0
+correct by qtype,Gemini 3.5 Flash-Lite,fact,correct,22,0.7272727272727273,0.5454545454545454,0.9090909090909091
+correct by qtype,Gemini 3.5 Flash-Lite,rule_exception,correct,10,0.7,0.4,1.0
+correct by qtype,Gemini 3.5 Flash-Lite,ukrainian,correct,10,0.8,0.5,1.0
+correct by qtype,Gemini 3.5 Flash-Lite,unanswerable,correct,9,1.0,1.0,1.0
+correct by qtype,gpt-oss-120b,cross_ref,correct,12,0.8333333333333334,0.5833333333333334,1.0
+correct by qtype,gpt-oss-120b,expansion,correct,13,0.7692307692307693,0.5384615384615384,1.0
+correct by qtype,gpt-oss-120b,fact,correct,22,0.8636363636363636,0.6818181818181818,1.0
+correct by qtype,gpt-oss-120b,rule_exception,correct,10,0.8,0.5,1.0
+correct by qtype,gpt-oss-120b,ukrainian,correct,10,0.9,0.7,1.0
+correct by qtype,gpt-oss-120b,unanswerable,correct,9,0.8888888888888888,0.6666666666666666,1.0

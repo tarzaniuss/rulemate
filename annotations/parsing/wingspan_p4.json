@@ -1,0 +1,394 @@
+{
+ "document_id": "wingspan",
+ "page": 4,
+ "pdf_sha256": "eb6b55b5224dcc6619d1145f4055cd3ed1be7f5bc301ff3953b94277ebd93e51",
+ "source_parser": "textlayer",
+ "annotator": "llm (annotator)",
+ "checked_by": "checker",
+ "created_at": "2026-10-07",
+ "notes": "Rulebook page with 1 level-1 heading, 1 level-2 heading, a purple designer-note sidebar, and a large player-mat image. Blocks 8-17 are text inside the mat image (a sample bird card): region=picture, order=null. Page number 18 = header_footer. REVIEW: designer note 3 is a callout placed at its vertical position (before block 4).",
+ "blocks": [
+  {
+   "block_id": "wingspan:textlayer:p4:b0",
+   "bbox": [
+    234.9,
+    20.1,
+    377.4,
+    59.7
+   ],
+   "text_preview": "OVERVIEW",
+   "region": "title",
+   "header_level": 1,
+   "order": 0,
+   "section": "OVERVIEW",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "wingspan:textlayer:p4:b1",
+   "bbox": [
+    28.3,
+    93.3,
+    584.8,
+    120.3
+   ],
+   "text_preview": "Wingspan is played over 4 rounds. During each round, players",
+   "region": "text",
+   "header_level": null,
+   "order": 1,
+   "section": "OVERVIEW",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "wingspan:textlayer:p4:b2",
+   "bbox": [
+    28.3,
+    131.7,
+    117.4,
+    154.4
+   ],
+   "text_preview": "Turn Structure",
+   "region": "title",
+   "header_level": 2,
+   "order": 2,
+   "section": "Turn Structure",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "wingspan:textlayer:p4:b3",
+   "bbox": [
+    332.6,
+    147.5,
+    550.6,
+    220.3
+   ],
+   "text_preview": "DESIGNER’S NOTE: Your first few turns will be very simple\nas",
+   "region": "sidebar",
+   "header_level": null,
+   "order": 3,
+   "section": "Turn Structure",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "wingspan:textlayer:p4:b4",
+   "bbox": [
+    28.3,
+    158.9,
+    303.5,
+    242.0
+   ],
+   "text_preview": "On your turn, you will take 1 of 4 actions, as shown on the ",
+   "region": "text",
+   "header_level": null,
+   "order": 4,
+   "section": "Turn Structure",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "wingspan:textlayer:p4:b5",
+   "bbox": [
+    28.3,
+    257.3,
+    581.9,
+    284.0
+   ],
+   "text_preview": "To place a bird from your hand onto a habitat, place an acti",
+   "region": "text",
+   "header_level": null,
+   "order": 5,
+   "section": "Turn Structure",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "wingspan:textlayer:p4:b6",
+   "bbox": [
+    28.3,
+    299.3,
+    583.9,
+    312.0
+   ],
+   "text_preview": "The Gain Food, Lay Eggs, and Draw Bird Cards actions follow ",
+   "region": "text",
+   "header_level": null,
+   "order": 6,
+   "section": "Turn Structure",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "wingspan:textlayer:p4:b7",
+   "bbox": [
+    28.3,
+    327.0,
+    584.0,
+    396.0
+   ],
+   "text_preview": "1.\t\u0007Choose a habitat on your player mat and place an action ",
+   "region": "text",
+   "header_level": null,
+   "order": 7,
+   "section": "Turn Structure",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "wingspan:textlayer:p4:b8",
+   "bbox": [
+    185.4,
+    529.2,
+    214.2,
+    539.7
+   ],
+   "text_preview": "Burrowing Owl\nAthene cunicularia",
+   "region": "picture",
+   "header_level": null,
+   "order": null,
+   "section": "Turn Structure",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": false
+  },
+  {
+   "block_id": "wingspan:textlayer:p4:b9",
+   "bbox": [
+    166.4,
+    539.6,
+    168.8,
+    546.4
+   ],
+   "text_preview": "+",
+   "region": "picture",
+   "header_level": null,
+   "order": null,
+   "section": "Turn Structure",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": false
+  },
+  {
+   "block_id": "wingspan:textlayer:p4:b10",
+   "bbox": [
+    158.7,
+    557.3,
+    161.9,
+    567.0
+   ],
+   "text_preview": "5",
+   "region": "picture",
+   "header_level": null,
+   "order": null,
+   "section": "Turn Structure",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": false
+  },
+  {
+   "block_id": "wingspan:textlayer:p4:b11",
+   "bbox": [
+    66.9,
+    541.0,
+    247.5,
+    571.8
+   ],
+   "text_preview": "3\n1",
+   "region": "picture",
+   "header_level": null,
+   "order": null,
+   "section": "Turn Structure",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": false
+  },
+  {
+   "block_id": "wingspan:textlayer:p4:b12",
+   "bbox": [
+    211.3,
+    587.7,
+    217.8,
+    592.8
+   ],
+   "text_preview": "53cm",
+   "region": "picture",
+   "header_level": null,
+   "order": null,
+   "section": "Turn Structure",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": false
+  },
+  {
+   "block_id": "wingspan:textlayer:p4:b13",
+   "bbox": [
+    160.3,
+    585.2,
+    167.6,
+    608.8
+   ],
+   "text_preview": "2",
+   "region": "picture",
+   "header_level": null,
+   "order": null,
+   "section": "Turn Structure",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": false
+  },
+  {
+   "block_id": "wingspan:textlayer:p4:b14",
+   "bbox": [
+    164.0,
+    600.0,
+    214.1,
+    609.8
+   ],
+   "text_preview": "WHEN ACTIVATED: Roll all dice not in\nbirdfeeder. If any are",
+   "region": "picture",
+   "header_level": null,
+   "order": null,
+   "section": "Turn Structure",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": false
+  },
+  {
+   "block_id": "wingspan:textlayer:p4:b15",
+   "bbox": [
+    173.1,
+    609.3,
+    204.5,
+    614.3
+   ],
+   "text_preview": "and cache it on this card.",
+   "region": "picture",
+   "header_level": null,
+   "order": null,
+   "section": "Turn Structure",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": false
+  },
+  {
+   "block_id": "wingspan:textlayer:p4:b16",
+   "bbox": [
+    164.0,
+    604.8,
+    205.5,
+    614.3
+   ],
+   "text_preview": ", gain\n1",
+   "region": "picture",
+   "header_level": null,
+   "order": null,
+   "section": "Turn Structure",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": false
+  },
+  {
+   "block_id": "wingspan:textlayer:p4:b17",
+   "bbox": [
+    175.3,
+    618.4,
+    216.9,
+    625.5
+   ],
+   "text_preview": "These owls often use old prairie dog burrows for\ntheir under",
+   "region": "picture",
+   "header_level": null,
+   "order": null,
+   "section": "Turn Structure",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": false
+  },
+  {
+   "block_id": "wingspan:textlayer:p4:b18",
+   "bbox": [
+    25.4,
+    765.2,
+    30.7,
+    781.2
+   ],
+   "text_preview": "4",
+   "region": "header_footer",
+   "header_level": null,
+   "order": null,
+   "section": null,
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": false
+  }
+ ],
+ "review_applied": "annotations/parsing/review.md",
+ "corrections_applied": 2
+}

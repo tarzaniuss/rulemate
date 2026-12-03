@@ -1,0 +1,55 @@
+{
+  "query": "catan",
+  "cached": false,
+  "games": [
+    {
+      "game_id": 1,
+      "slug": "catan",
+      "title": "Catan",
+      "status": "ready",
+      "documents_count": 3
+    }
+  ],
+  "api_results": [
+    {
+      "api_id": "catan-base",
+      "title": "Catan Rules",
+      "language": "en",
+      "status": "ready",
+      "game_id": 1,
+      "prepare_estimate_min": null
+    },
+    {
+      "api_id": "catan-seafarers",
+      "title": "Catan: Seafarers",
+      "language": "en",
+      "status": "ready",
+      "game_id": 1,
+      "prepare_estimate_min": null
+    },
+    {
+      "api_id": "catan-junior",
+      "title": "Catan Junior",
+      "language": "en",
+      "status": "new",
+      "game_id": null,
+      "prepare_estimate_min": 2.0
+    },
+    {
+      "api_id": "catan-starfarers",
+      "title": "Starfarers of Catan",
+      "language": "en",
+      "status": "preparing",
+      "game_id": 2,
+      "prepare_estimate_min": 1.5
+    },
+    {
+      "api_id": "catan-broken",
+      "title": "Catan Scan 1995",
+      "language": "de",
+      "status": "failed",
+      "game_id": 3,
+      "prepare_estimate_min": null
+    }
+  ]
+}

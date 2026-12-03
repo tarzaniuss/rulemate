@@ -1,0 +1,14 @@
+cfg:
+  mode: old
+  name: old
+  note: 'Replica of the PREVIOUS scheme for comparison (not tuned): basic search,
+    query "<game> <English rewrite>", snippet fragments of 150 words, reranker top-3
+    above -2.5, rulebook excerpts + web in 2500 tokens, old prompt. The rulebook part
+    here is BM25 + bge-reranker over the game''s PDFs (the old one used the pilot
+    dense index): comparable, not identical.
+
+    '
+n: 20
+run: 2026-10-18_webfb_old_control
+set: control
+version: old

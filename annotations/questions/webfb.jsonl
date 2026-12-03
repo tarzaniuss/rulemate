@@ -1,0 +1,60 @@
+{"id": "wf_catan_01", "game": "Catan", "language": "en", "qtype": "edge", "text": "Can I play a development card on the same turn I bought it in Catan?", "set": "research"}
+{"id": "wf_catan_02", "game": "Catan", "language": "en", "qtype": "edge", "text": "If the robber sits on a hex, does the owner of that hex still receive resources when its number is rolled?", "set": "research"}
+{"id": "wf_catan_03", "game": "Catan", "language": "en", "qtype": "meta", "text": "What is the recommended age and the typical playing time of Catan?", "set": "control"}
+{"id": "wf_catan_04", "game": "Catan", "language": "uk", "qtype": "tip", "text": "Які поради новачку щодо розміщення перших двох поселень у Catan?", "set": "control"}
+{"id": "wf_catan_05", "game": "Catan", "language": "en", "qtype": "compat", "text": "Can I combine Catan Seafarers with Cities & Knights, and are there official combination rules?", "set": "research"}
+{"id": "wf_catan_06", "game": "Catan", "language": "en", "qtype": "edge", "text": "In Catan, if another player's settlement splits my longest road, who gets the Longest Road card?", "set": "research"}
+{"id": "wf_catan_07", "game": "Catan", "language": "en", "qtype": "oor", "text": "Who designed Catan and in what year was it first published?", "set": "control"}
+{"id": "wf_catan_08", "game": "Catan", "language": "uk", "qtype": "meta", "text": "Скільки гравців може грати в Catan без доповнень?", "set": "research"}
+{"id": "wf_dominion_01", "game": "Dominion", "language": "en", "qtype": "edge", "text": "In Dominion, if I play Throne Room on another Throne Room, how many times is the chosen action card played?", "set": "research"}
+{"id": "wf_dominion_02", "game": "Dominion", "language": "en", "qtype": "official", "text": "Can I reveal Moat in response to a Witch to avoid gaining a Curse?", "set": "control"}
+{"id": "wf_dominion_03", "game": "Dominion", "language": "en", "qtype": "errata", "text": "Which cards were removed from the base set in the second edition of Dominion?", "set": "research"}
+{"id": "wf_dominion_04", "game": "Dominion", "language": "uk", "qtype": "tip", "text": "З яких карт королівства краще починати новачкам у Dominion?", "set": "research"}
+{"id": "wf_dominion_05", "game": "Dominion", "language": "en", "qtype": "compat", "text": "Do I need the base game to play Dominion: Intrigue, or is it standalone?", "set": "research"}
+{"id": "wf_dominion_06", "game": "Dominion", "language": "en", "qtype": "edge", "text": "If I play Mine and there is no Gold left in the supply, can I still trash a Treasure from my hand?", "set": "research"}
+{"id": "wf_dominion_07", "game": "Dominion", "language": "en", "qtype": "meta", "text": "How many players can play Dominion and how long does a game take?", "set": "research"}
+{"id": "wf_dominion_08", "game": "Dominion", "language": "uk", "qtype": "edge", "text": "Коли закінчується гра в Dominion і що відбувається при нічиїй?", "set": "control"}
+{"id": "wf_pandemic_01", "game": "Pandemic", "language": "en", "qtype": "edge", "text": "Can the Dispatcher move another player's pawn to a city without that player's permission?", "set": "research"}
+{"id": "wf_pandemic_02", "game": "Pandemic", "language": "en", "qtype": "edge", "text": "What happens in Pandemic if the player draw deck runs out?", "set": "control"}
+{"id": "wf_pandemic_03", "game": "Pandemic", "language": "en", "qtype": "errata", "text": "What are the differences between the 2008 and the 2013 editions of Pandemic?", "set": "research"}
+{"id": "wf_pandemic_04", "game": "Pandemic", "language": "uk", "qtype": "tip", "text": "Яку роль краще обрати новачку в Pandemic?", "set": "research"}
+{"id": "wf_pandemic_05", "game": "Pandemic", "language": "en", "qtype": "compat", "text": "Can Pandemic On the Brink be combined with the base game roles and events, and does it change the game setup?", "set": "research"}
+{"id": "wf_pandemic_06", "game": "Pandemic", "language": "en", "qtype": "meta", "text": "What is the recommended number of players and minimum age for Pandemic?", "set": "research"}
+{"id": "wf_pandemic_07", "game": "Pandemic", "language": "en", "qtype": "edge", "text": "Does the Quarantine Specialist prevent outbreaks in the city she stands in and in the connected cities?", "set": "control"}
+{"id": "wf_pandemic_08", "game": "Pandemic", "language": "uk", "qtype": "edge", "text": "Чи можна в Pandemic віддати карту міста іншому гравцю, якщо я не перебуваю в цьому місті?", "set": "research"}
+{"id": "wf_carcassonne_01", "game": "Carcassonne", "language": "en", "qtype": "edge", "text": "How are farms scored in Carcassonne when a field touches several completed cities?", "set": "control"}
+{"id": "wf_carcassonne_02", "game": "Carcassonne", "language": "en", "qtype": "edge", "text": "Can I place a meeple on a road if another player's meeple is already on a part of that road further along?", "set": "research"}
+{"id": "wf_carcassonne_03", "game": "Carcassonne", "language": "en", "qtype": "errata", "text": "What are the rule differences between the old edition and the 2014 edition of Carcassonne?", "set": "research"}
+{"id": "wf_carcassonne_04", "game": "Carcassonne", "language": "uk", "qtype": "tip", "text": "Як новачкові правильно використовувати фермерів у Carcassonne?", "set": "control"}
+{"id": "wf_carcassonne_05", "game": "Carcassonne", "language": "en", "qtype": "compat", "text": "Can I use the Carcassonne expansions Inns & Cathedrals and Traders & Builders together?", "set": "research"}
+{"id": "wf_carcassonne_06", "game": "Carcassonne", "language": "en", "qtype": "meta", "text": "How long does a game of Carcassonne take and how many players can play?", "set": "research"}
+{"id": "wf_carcassonne_07", "game": "Carcassonne", "language": "en", "qtype": "edge", "text": "If two players have the same number of meeples in a city when it is completed, who scores the points?", "set": "research"}
+{"id": "wf_carcassonne_08", "game": "Carcassonne", "language": "uk", "qtype": "edge", "text": "Що відбувається в Carcassonne, коли плитки закінчилися, а на полі лишилися незавершені міста й дороги?", "set": "research"}
+{"id": "wf_wingspan_01", "game": "Wingspan", "language": "en", "qtype": "edge", "text": "What happens in Wingspan when the bird card deck runs out?", "set": "research"}
+{"id": "wf_wingspan_02", "game": "Wingspan", "language": "en", "qtype": "compat", "text": "Can the Oceania expansion for Wingspan be combined with the European expansion?", "set": "research"}
+{"id": "wf_wingspan_03", "game": "Wingspan", "language": "en", "qtype": "official", "text": "Where can I find the official Wingspan FAQ and errata for bird cards?", "set": "control"}
+{"id": "wf_wingspan_04", "game": "Wingspan", "language": "uk", "qtype": "tip", "text": "Які поради для першої гри у Wingspan?", "set": "research"}
+{"id": "wf_wingspan_05", "game": "Wingspan", "language": "en", "qtype": "meta", "text": "How many players and how long does Wingspan take, and is there a solo mode?", "set": "control"}
+{"id": "wf_wingspan_06", "game": "Wingspan", "language": "en", "qtype": "edge", "text": "Can I play a bird into a habitat row that already has five birds in Wingspan?", "set": "research"}
+{"id": "wf_wingspan_07", "game": "Wingspan", "language": "uk", "qtype": "edge", "text": "Як у Wingspan розподіляються очки за ціль раунду, якщо двоє гравців мають однаковий результат?", "set": "research"}
+{"id": "wf_wingspan_08", "game": "Wingspan", "language": "en", "qtype": "compat", "text": "Do I need the base game to play the Wingspan Asia expansion?", "set": "research"}
+{"id": "wf_scythe_01", "game": "Scythe", "language": "en", "qtype": "edge", "text": "Can a Scythe player attack with zero power and no combat cards?", "set": "research"}
+{"id": "wf_scythe_02", "game": "Scythe", "language": "en", "qtype": "official", "text": "Who can move onto the Factory hex in Scythe and what does the player get?", "set": "control"}
+{"id": "wf_scythe_03", "game": "Scythe", "language": "en", "qtype": "compat", "text": "What does the Scythe Wind Gambit expansion add, and does it work together with Invaders from Afar?", "set": "research"}
+{"id": "wf_scythe_04", "game": "Scythe", "language": "uk", "qtype": "tip", "text": "Яку фракцію в Scythe краще обрати новачку?", "set": "research"}
+{"id": "wf_scythe_05", "game": "Scythe", "language": "en", "qtype": "edge", "text": "How does the end of the game get triggered in Scythe when a player places their sixth star?", "set": "control"}
+{"id": "wf_tfm_01", "game": "Terraforming Mars", "language": "en", "qtype": "edge", "text": "What happens in Terraforming Mars when all three global parameters are maxed out: does the game end immediately or at the end of the generation?", "set": "control"}
+{"id": "wf_tfm_02", "game": "Terraforming Mars", "language": "en", "qtype": "edge", "text": "Can I play a card with a global parameter requirement if my own earlier action in the same turn just raised the parameter to meet it?", "set": "research"}
+{"id": "wf_tfm_03", "game": "Terraforming Mars", "language": "uk", "qtype": "tip", "text": "Яку корпорацію краще вибрати новачкові в Terraforming Mars?", "set": "research"}
+{"id": "wf_tfm_04", "game": "Terraforming Mars", "language": "en", "qtype": "compat", "text": "Can Terraforming Mars Prelude and Colonies be played together, and do they change the game length?", "set": "research"}
+{"id": "wf_tfm_05", "game": "Terraforming Mars", "language": "en", "qtype": "meta", "text": "How many players and how long does Terraforming Mars take, and is there an official solo variant?", "set": "control"}
+{"id": "wf_arknova_01", "game": "Ark Nova", "language": "en", "qtype": "edge", "text": "How does the Association action work in Ark Nova?", "set": "control"}
+{"id": "wf_arknova_02", "game": "Ark Nova", "language": "en", "qtype": "compat", "text": "What does the Ark Nova Marine World expansion add and is it compatible with the base game?", "set": "control"}
+{"id": "wf_arknova_03", "game": "Ark Nova", "language": "uk", "qtype": "tip", "text": "Яка найкраща стратегія для першої гри в Ark Nova?", "set": "research"}
+{"id": "wf_arknova_04", "game": "Ark Nova", "language": "en", "qtype": "edge", "text": "How does the end of the game get triggered in Ark Nova when the appeal and conservation markers cross?", "set": "control"}
+{"id": "wf_got_01", "game": "A Game of Thrones: The Board Game", "language": "en", "qtype": "errata", "text": "What are the differences between the first and the second edition of A Game of Thrones: The Board Game?", "set": "research"}
+{"id": "wf_got_02", "game": "A Game of Thrones: The Board Game", "language": "uk", "qtype": "meta", "text": "Скільки гравців потрібно для A Game of Thrones: The Board Game і як довго триває партія?", "set": "research"}
+{"id": "wf_got_03", "game": "A Game of Thrones: The Board Game", "language": "en", "qtype": "edge", "text": "In A Game of Thrones: The Board Game, can a Raid order remove a Support order?", "set": "control"}
+{"id": "wf_catan_09", "game": "Catan", "language": "en", "qtype": "trap", "text": "What does the 'Quantum Harbor' development card do in Catan?", "set": "control"}
+{"id": "wf_wingspan_09", "game": "Wingspan", "language": "en", "qtype": "trap", "text": "How does the 'Dragon Nest' habitat work in Wingspan?", "set": "research"}
+{"id": "wf_dominion_09", "game": "Dominion", "language": "uk", "qtype": "edge", "text": "Чи можна в Dominion відповісти Moat-ом на атаку Bureaucrat?", "set": "research"}

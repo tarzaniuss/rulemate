@@ -1,0 +1,15 @@
+budget,dataset,arm,n,wins,losses,source
+2500,dev (run 1),graph A1,67,0,0,runs/2026-10-09_p9
+2500,dev,graph A1p,67,0,0,runs/2026-10-09_p9_repeat
+2500,control v1,graph A1p,20,0,2,runs/2026-10-09_p9_repeat
+2500,control2,graph A1p,9,0,0,runs/2026-10-09_p9_repeat2
+2500,dev,explore E2,67,1,0,runs/2026-10-09_p9_explore
+2500,control v1,explore E2,20,0,0,runs/2026-10-09_p9_explore
+2500,control2,explore E2,9,0,1,runs/2026-10-09_p9_explore
+1500,dev (run 1),graph A1,67,0,0,runs/2026-10-09_p9
+1500,dev,graph A1p,67,1,0,runs/2026-10-09_p9_repeat
+1500,control v1,graph A1p,20,0,0,runs/2026-10-09_p9_repeat
+1500,control2,graph A1p,9,0,0,runs/2026-10-09_p9_repeat2
+1500,dev,explore E2,67,2,0,runs/2026-10-09_p9_explore
+1500,control v1,explore E2,20,0,1,runs/2026-10-09_p9_explore
+1500,control2,explore E2,9,0,0,runs/2026-10-09_p9_explore

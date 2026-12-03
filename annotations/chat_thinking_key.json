@@ -1,0 +1,102 @@
+{
+ "R1:qd_catan_02": {
+  "X": "T0",
+  "Y": "T1",
+  "identical": false
+ },
+ "R1:qd_catan_04": {
+  "X": "T1",
+  "Y": "T0",
+  "identical": false
+ },
+ "R1:qd_dominion_05": {
+  "X": "T1",
+  "Y": "T0",
+  "identical": false
+ },
+ "R1:qd_dominion_06": {
+  "X": "T1",
+  "Y": "T0",
+  "identical": false
+ },
+ "R1:qd_pandemic_05": {
+  "X": "T1",
+  "Y": "T0",
+  "identical": false
+ },
+ "R1:qd_carcassonne_05": {
+  "X": "T1",
+  "Y": "T0",
+  "identical": false
+ },
+ "R1:qd_wingspan_05": {
+  "X": "T1",
+  "Y": "T0",
+  "identical": false
+ },
+ "R1:qd_arknova_02": {
+  "X": "T0",
+  "Y": "T1",
+  "identical": false
+ },
+ "R1:qd_arknova_04": {
+  "X": "T1",
+  "Y": "T0",
+  "identical": false
+ },
+ "R1:qd_arknova_05": {
+  "X": "T1",
+  "Y": "T0",
+  "identical": false
+ },
+ "R2:qd_catan_02": {
+  "X": "T0",
+  "Y": "T1",
+  "identical": false
+ },
+ "R2:qd_catan_04": {
+  "X": "T0",
+  "Y": "T1",
+  "identical": false
+ },
+ "R2:qd_dominion_05": {
+  "X": "T0",
+  "Y": "T1",
+  "identical": false
+ },
+ "R2:qd_dominion_06": {
+  "X": "T1",
+  "Y": "T0",
+  "identical": false
+ },
+ "R2:qd_pandemic_05": {
+  "X": "T1",
+  "Y": "T0",
+  "identical": false
+ },
+ "R2:qd_carcassonne_05": {
+  "X": "T0",
+  "Y": "T1",
+  "identical": false
+ },
+ "R2:qd_wingspan_05": {
+  "X": "T0",
+  "Y": "T1",
+  "identical": false
+ },
+ "R2:qd_arknova_02": {
+  "X": "T0",
+  "Y": "T1",
+  "identical": false
+ },
+ "R2:qd_arknova_04": {
+  "X": "T0",
+  "Y": "T1",
+  "identical": false
+ },
+ "R2:qd_arknova_05": {
+  "X": "T0",
+  "Y": "T1",
+  "identical": false
+ }
+}

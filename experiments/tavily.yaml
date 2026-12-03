@@ -1,0 +1,22 @@
+# Tavily as a fallback search when the PDF did not answer (research only; app/ and the main index untouched).
+# Fixed before the run (2026-10-18). Rating: Vadym + evaluator, blind (annotations/tavily_review.md).
+run_date: "2026-10-18"
+forum_config: experiments/forum.yaml        # pdf retrieval / reranker / generator settings are inherited from here
+forum_run: runs/2026-10-18_forum_exp        # pdf_contexts + pdf_only answers are reused for old questions
+questions_file: annotations/questions/tavily_exp.jsonl   # forum-run evaluation questions with triggered=true + tv_catan_6p
+generator: gemini-3.5-flash-lite
+rewrite_model: gemini-3.5-flash-lite        # non-English questions only
+max_completion_tokens: 1600
+context_budget_tokens: 2500
+review_seed: 0
+
+tavily:
+  max_results: 6                            # basic search = 1 credit regardless
+  min_interval_s: 1.0
+  max_credits: 70                           # this experiment only (own counter cache/tavily/credits.json);
+                                            # search 1 per question + extract (1 credit) only if no snippet fragment passes the threshold
+web:
+  fragment_words: 150
+  max_web_fragments: 3
+  max_per_page: 2
+  min_fragment_score: -2.5                  # same as forum.yaml

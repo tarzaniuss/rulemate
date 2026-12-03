@@ -1,0 +1,79 @@
+run_id: 2026-10-08_p6_edges_dry_all
+games:
+- wingspan
+- wingspan-european-expansion
+- wingspan-appendix
+- wingspan-automa
+- carcassonne
+- carcassonne-expansion-3--the-princess--the-dragon
+- catan
+- catan-seafarers
+- catan-5-6-player-extension
+- dominion
+- dominion-intrigue
+- dominion-seaside
+- dominion-alchemy
+- pandemic
+- pandemic-on-the-brink
+dry_run: true
+chunk_method: structural
+scope: root game doc + docs with base_document_id == root (registry)
+edges:
+  exc_candidates: 5
+  fanout: 3
+  expansion_min_sim: 0.6
+  min_term_len: 4
+  exc_mct: 1200
+  exc_words: 150
+  evidence_min: 0.8
+  reasoning: low
+  router_mode: experiment
+meta:
+  git:
+    commit: c5f2eac684aa1153b6bb1790b4286b467a21ccf6
+    branch: master
+    dirty: true
+    dirty_files:
+    - cripts/edges_table.py
+    - src/ragrules/enrich/edges.py
+    - tests/test_edges.py
+    - experiments/p8_selected.yaml
+    - reports/p6_edges.md
+    - reports/tables/p6_edges_by_game.csv
+    - reports/tables/p9_graph_reachability_dry.csv
+    - runs/2026-10-08_doctype_120b/
+    - runs/2026-10-08_doctype_20b/
+    - runs/2026-10-08_doctype_chain.bat
+    - runs/2026-10-08_p6_enrich/
+    - src/ragrules/eval/p8_stats.py
+    - src/ragrules/retrieve/parent.py
+    - src/ragrules/retrieve/rerank.py
+    - src/ragrules/retrieve/stand.py
+  packages:
+    pymupdf: 1.28.2
+    pymupdf4llm: 1.28.2
+    pymupdf_layout: 1.28.2
+    docling: 2.135.0
+    torch: 2.11.0+cu128
+    torchvision: 0.26.0+cu128
+    transformers: 5.19.0
+    sentence-transformers: 6.1.0
+    qdrant-client: 1.19.1
+    litellm: 1.104.0
+    bm25s: 0.3.13
+    pydantic: 2.13.5
+    numpy: 2.5.3
+    mineru: 2.7.6
+  hardware:
+    cpu: AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD
+    cores_logical: 12
+    ram_gb: 31.6
+    gpu:
+    - name: NVIDIA GeForce RTX 4070
+      vram_gb: 12.0
+      driver: '591.86'
+    cuda_available: true
+  python: 3.12.15
+  platform: Windows-11-10.0.26200-SP0
+  seed: null
+  created_at: '2026-10-08T19:58:46.738291+00:00'

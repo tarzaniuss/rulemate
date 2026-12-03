@@ -1,0 +1,7 @@
+kind,model,availability,params_m,dim,chunks_per_s_b16,chunks_per_s_b32,en_uk_pair_mean,en_uk_unrelated_mean,peak_gpu_gb,s_per_query_mean,s_per_query_p95
+embedder,bge-m3,ok,567.8,1024,247.5,226.7,0.833,0.504,1.418,,
+embedder,qwen3-embedding-0.6b,ok,595.8,1024,84.9,86.4,0.66,0.361,3.283,,
+embedder,multilingual-e5-large-instruct,ok,559.9,1024,219.0,210.6,0.914,0.795,1.404,,
+embedder,embeddinggemma-300m,ok,307.6,768,201.4,176.8,0.729,0.35,1.177,,
+reranker,bge-reranker-v2-m3,ok,567.8,,,,,,1.177,0.194,0.204
+reranker,qwen3-reranker-0.6b,ok,595.8,,,,,,3.129,0.703,0.765

@@ -1,0 +1,214 @@
+stage: P9 EXPLORATORY reserved_slots (post-hoc)
+explore_config:
+  date: 2026-10-09
+  selected: experiments/p8_selected.yaml
+  mode: reserved_slots
+  reserve_slots: 2
+  budgets:
+  - 2500
+  - 1500
+  scope: A
+  arms:
+    A0skip: []
+    E2:
+    - explicit_ref
+    - exception_of
+    - term_def
+    - expansion_modifies
+  pairs:
+  - - E2
+    - A0skip
+  primary:
+  - E2
+  - A0skip
+  rules: 'K = number of chunks that A0skip packs at the given budget for this question
+    (greedy skip packing of the reranker list). Seeds: packed in reranker order with
+    the same greedy skip rule, until K - 2 seeds are packed (they fill the budget
+    minus 2 places). Reserved places: candidates are all chunks reachable by ONE edge
+    (either direction, only the edge types of the arm, edges may cross documents)
+    from the active seeds, not already active. They are ranked by THEIR OWN reranker
+    score for the question (the same bge-reranker-v2-m3; a candidate outside the top-30
+    pool is scored by the reranker on the fly). The 2 best-scored candidates that
+    fit into the remaining token budget take the 2 places. If fewer than 2 candidates
+    exist or fit, the free places are taken by the next seeds of the reranker list
+    (greedy skip), so the context is never emptier than A0skip''s. Total tokens <=
+    budget (equal budget with A0skip). Graph constants of earlier runs are not used
+    (no decay/eviction here). Edges: exactly the edge set of the earlier P9 runs,
+    plus pandemic-on-the-brink if it exists at run time (record which).
+
+    '
+  questions: 'dev (from selected.questions: bgg + agent, 76) + control v1 (annotations/questions/control.jsonl)
+    + control2 (annotations/questions/control2.jsonl, 9), reported together AND per
+    dataset'
+  report: 'Label EXPLORATORY / POST-HOC in summary.md. Compare E2 with A0skip on all-evidence
+    recall and Recall@k: wins/losses per qtype (fact, rule_exception, cross_ref, expansion,
+    unanswerable, ukrainian) and per dataset; list each changed question id. No criterion
+    is claimed; no significance claim beyond a paired bootstrap CI of the difference
+    (seed 0, 2000 resamples).
+
+    '
+question_files:
+  control: annotations/questions/control.jsonl
+  control2: annotations/questions/control2.jsonl
+selected:
+  chunking: structural
+  embedding: bge-m3
+  indexing: hybrid
+  contextualization: none
+  reranker: bge-reranker-v2-m3
+  strategy: rerank
+  context_budget_tokens: 2500
+  blocks_dir: runs/2026-10-07_parse_pymupdf_layout/blocks
+  questions:
+  - annotations/questions/bgg.jsonl
+  - annotations/questions/agent.jsonl
+  - annotations/questions/control.jsonl
+  - annotations/questions/control2.jsonl
+  ctx_run: runs/2026-10-08_p6_enrich
+  ctx_models:
+  - gemini-3.5-flash-lite
+  - qwen3:8b
+  - openai/gpt-oss-120b
+  - openai/gpt-oss-20b
+  first_stage_candidates: 30
+  rerank_top: 30
+  final_k: 5
+  parent_core_k: 2
+  seed: 0
+  bootstrap_n: 2000
+  context_curve:
+    ks:
+    - 3
+    - 4
+    - 5
+    - 6
+    - 8
+    token_budgets:
+    - 1000
+    - 1500
+    - 2500
+    adaptive_cap_k: 8
+    adaptive_cap_tokens: 2500
+    thresholds:
+      bge-reranker-v2-m3:
+      - -6.0
+      - -4.0
+      - -2.0
+      - 0.0
+      - 2.0
+      qwen3-reranker-0.6b:
+      - 0.05
+      - 0.2
+      - 0.5
+      - 0.8
+  structural_v2_budget:
+    ks:
+    - 3
+    - 5
+    - 8
+    token_budgets:
+    - 1000
+    - 1500
+    - 2500
+device: cuda
+budgets:
+- 2500
+- 1500
+limit_questions: null
+n_questions_with_evidence: 96
+n_questions_total: 105
+edges_run: runs\2026-10-08_p6_enrich
+edge_files_found:
+- carcassonne
+- carcassonne-expansion-3--the-princess--the-dragon
+- catan
+- catan-5-6-player-extension
+- catan-seafarers
+- dominion
+- dominion-alchemy
+- dominion-intrigue
+- dominion-seaside
+- pandemic
+- pandemic-on-the-brink
+- wingspan
+- wingspan-appendix
+- wingspan-automa
+- wingspan-european-expansion
+pandemic_on_the_brink_edges_present: true
+docs_without_edges:
+- carcassonne-over-hill-and-dale
+- carcassonne-south-seas
+- catan-starfarers
+- pandemic-iberia
+edge_counts:
+  parent: 247
+  explicit_ref: 15
+  term_def: 70
+  exception_of: 71
+  expansion_modifies: 25
+arms:
+  A0skip: []
+  E2:
+  - exception_of
+  - expansion_modifies
+  - explicit_ref
+  - term_def
+bootstrap:
+  n: 2000
+  seed: 0
+tokens: est_tokens = words/0.75 of chunk.text
+hit_rule: '>=80% quote words, same document and page (evidence_check.chunk_hits)'
+meta:
+  git:
+    commit: 3c013fb268866a77645082723993280ce0b76277
+    branch: master
+    dirty: true
+    dirty_files:
+    - eports/RUNS.md
+    - reports/tables/p6_edges.csv
+    - reports/tables/p9r_by_qtype.csv
+    - reports/tables/p9r_graph_vs_nograph.csv
+    - runs/2026-10-08_p6_enrich/config.yaml
+    - runs/2026-10-08_p6_enrich/results.jsonl
+    - runs/2026-10-08_p6_enrich/summary.md
+    - runs/2026-10-09_p10_gemini/
+    - runs/p10_120b_err2.txt
+    - runs/p10_120b_log2.txt
+    - runs/p10_120b_resume_err.txt
+    - runs/p10_120b_resume_log.txt
+    - runs/p10_gemini_err.txt
+    - runs/p10_gemini_log.txt
+    - runs/p6_enrich2_log.txt
+    - runs/p6_enrich_err.txt
+    - runs/p6_enrich_log.txt
+    - runs/p9_explore_err.txt
+    - runs/p9_explore_log.txt
+    - runs/p9_log.txt
+  packages:
+    pymupdf: 1.28.2
+    pymupdf4llm: 1.28.2
+    pymupdf_layout: 1.28.2
+    docling: 2.135.0
+    torch: 2.11.0+cu128
+    torchvision: 0.26.0+cu128
+    transformers: 5.19.0
+    sentence-transformers: 6.1.0
+    qdrant-client: 1.19.1
+    litellm: 1.104.0
+    bm25s: 0.3.13
+    pydantic: 2.13.5
+    numpy: 2.5.3
+    mineru: 2.7.6
+  hardware:
+    cpu: AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD
+    cores_logical: 12
+    ram_gb: 31.6
+    gpu:
+    - name: NVIDIA GeForce RTX 4070
+      vram_gb: 12.0
+      driver: '591.86'
+    cuda_available: true
+  python: 3.12.15
+  platform: Windows-11-10.0.26200-SP0
+  seed: 0
+  created_at: '2026-10-09T12:46:44.957542+00:00'

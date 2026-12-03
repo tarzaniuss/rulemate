@@ -1,0 +1,7 @@
+experiment: figure_descriptions_ab
+yaml: experiments/figure_descriptions.yaml
+questions: annotations/figdesc_questions.jsonl
+figdesc_run: runs/2026-11-17_figdesc
+hrag: 'off'
+planner: on (product default)
+generator: role chat (product)

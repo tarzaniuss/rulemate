@@ -1,0 +1,31 @@
+# E2: retrieval variant for the system (dense / hybrid / weighted hybrid / language switch). FIXED BEFORE THE RUN
+# (written 2026-10-10, no E2 results seen). Everything except the first stage = experiments/p8_selected.yaml
+# (bge-m3, bge-reranker-v2-m3, 30 candidates, rerank top 30, structural chunking per DECISIONS 28, ctx none).
+pipeline:
+  selected: experiments/p8_selected.yaml
+  chunking: structural
+  reranker: bge-reranker-v2-m3
+  scope: A                                   # Question.scope; scope B not used
+  token_budget: 2500                         # whole chunks by reranker rank under the budget (select_by_tokens)
+variants:                                    # listed in order of simplicity (simplest first), used for ties
+  - {name: dense,    first_stage: dense}
+  - {name: hybrid,   first_stage: hybrid}    # RRF k=60, equal weights (ragrules.retrieve.hybrid)
+  - {name: hybrid_w05, first_stage: weighted_hybrid, bm25_weight: 0.5}   # RRF score = 1/(60+r_dense) + 0.5/(60+r_bm25)
+  - {name: switch,   first_stage: language_switch}
+  # language_switch: question language == document language -> hybrid, otherwise dense.
+  # Document language = registry `language` (lingua, as in corpus/inspect.py). For a scope with several documents the
+  # language of the MAJORITY of scope documents is used (ties -> not equal -> dense). One decision per question.
+question_sets:                               # all questions with evidence, scope A
+  en: [annotations/questions/bgg.jsonl, annotations/questions/agent.jsonl]      # only language == en
+  uk: [annotations/questions/agent.jsonl, annotations/questions/dev_uk.jsonl]   # only language == uk (10 original + translated pairs)
+  pl: [annotations/questions/dev_pl.jsonl]   # reported in a table only, never in the rule
+metric: allrec                               # all-evidence recall in the 2500-token context; also reported: Recall@5 (r5), MRR
+rule:
+  # score(variant) = min(mean allrec on EN questions, mean allrec on UA questions).
+  # Choice: the variant with the maximal score; every variant whose score difference to the best has a paired-style
+  # bootstrap 95% CI containing 0 counts as tied; among tied variants the simplest (order: dense < hybrid < hybrid_w05 <
+  # switch) is chosen. EN and UA are different question sets (pairs are not index-aligned), so EN and UA questions are
+  # resampled independently in the bootstrap, the same resample is used for all variants (paired over variants).
+  tie_order: [dense, hybrid, hybrid_w05, switch]
+  pl_in_rule: false
+bootstrap: {n: 2000, seed: 0}

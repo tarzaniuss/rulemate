@@ -1,0 +1,107 @@
+# Hierarchical / understanding-aware RAG (PROTOTYPE, outside the product). Protocol fixed BEFORE the first run (stage 0).
+# Background: answers read like retold isolated chunks ("the system does not understand the game"). Gold-fact recall is not
+# the bottleneck (gold facts in context 98-99/100, reports/system/answer_fact_recall.md). Related ideas: Contextual
+# Retrieval (chunk context), RAPTOR (summary tree), GraphRAG (community summaries).
+name: hierarchical_rag
+max_iterations: 2          # this prototype may be changed and re-run at most twice (iteration 1 = first run of V1-V3)
+hypothesis: >
+  Giving the answering model "understanding layers" (a short context sentence for each chunk, a game model made of
+  section summaries and a game summary, and optional thinking) makes answers more understandable to a newcomer
+  (composed, in the order of the asker, with the role of each rule in play explained) WITHOUT losing correctness
+  (gold-fact recall not lower, support check not worse, no new language/truncation anomalies).
+null_hypothesis: the best layered variant is not preferred over V0 by more than 60% of the non-tied blind pairs.
+
+games:                      # base documents only (Game.base_document_id)
+  - {title: Munchkin, game_id: 13, document_id: game-b3f11616, pdf: data/pdfs/game-b3f11616.pdf, rules_language: uk, chunks: 29}
+  - {title: Wingspan, game_id: 5, document_id: wingspan, rules_language: en, chunks: 25}
+answer_language: uk          # answers and all generated layers are in Ukrainian (the question language wins for English questions as in the product)
+
+questions:
+  file: annotations/questions/hrag_questions.jsonl     # 18 questions, 9 per game, written before any run
+  per_game: 9
+  categories: [start, turn, term, win/end, edge_case, multi_part, + overview of terms / second term or tie question]
+  sources: "real user questions from the messages table (role=user) for these games where available (Wingspan 6, Munchkin 2),
+            quality_demo / dev_uk questions, the remaining ones authored for this protocol (flag real_user_question and source in the file)"
+  gold: "key_facts of annotations/questions/quality_demo.jsonl exist for Wingspan hr_wingspan_01,03,04,06,07 (gold_from);
+         Munchkin and the other questions have no gold: they are judged by the blind pairs and the support check only"
+  fixed_order: ids hr_wingspan_01..09, hr_munchkin_01..09
+  added_question: "'Скільки триває партія?' (id ..._09, both games): a real user saw a one-sentence answer about the end condition instead of the duration; the rules may not state the duration at all"
+
+variants:                    # the answering model, the answer prompt, the retrieval and the answer language are THE SAME in all variants
+  V0: {name: current, context: "retrieved chunks as today (retrieval + rerank + anchors), unchanged"}
+  V1: {name: contextual_chunks, context: "V0 chunks, each prefixed with its stored context sentence (runs/<date>_hrag/contexts/<doc_id>.json, stage 1); retrieval may also embed context+chunk text"}
+  V2: {name: game_model, context: "V1 + the game model: game summary (<= ~300 tokens) and the summaries of the sections the retrieved chunks belong to (built once per game, stage 2)"}
+  V3: {name: game_model_thinking, context: "V2 context; the model first writes a short hidden 'understanding' plan (what the asker needs, which rules connect) and then the answer"}
+  V2_V3_additions:           # apply to V2 and V3 ONLY; V0 and V1 stay unchanged so the effect can be attributed
+    game_facts_source: >
+      The stored BoardGameGeek metadata of the game (players min/max, playing time, minimum age; GameExternal row, app/backend/rulesapp/bgg)
+      is passed to the model as a SEPARATE, clearly labelled source ("за даними BoardGameGeek"), never mixed with rulebook
+      citations (no page/quote, no citation marker), and used only when relevant to the question (e.g. how long a game lasts,
+      for how many players). If a field is missing it is not mentioned.
+    intent_first_rule: >
+      Added to the answer instruction: answer exactly what is asked FIRST; if the rules do not contain it, say so plainly
+      and then give what determines it according to the rules (e.g. the game ends when a stated condition is met).
+      Same wording for all questions, no per-question text. Product code is not changed: the prototype builds its own prompt.
+equal_budget:
+  total_context_tokens: 2500     # = qa/general.CONTEXT_BUDGET; the SAME for every variant
+  rule: >
+    The understanding layers (context sentences, game summary, section summaries) are counted INSIDE the 2500 tokens:
+    the more layer text, the fewer raw chunks. Chunks are dropped from the bottom of the reranked list until the total
+    fits. Request = system prompt + context + question + max_completion_tokens <= 6000 (mode=experiment).
+  models: {answer: gemini-3.5-flash-lite, layers_and_content: gemini-3.1-flash-lite}      # never gemini-3.6/3.7/3.8
+  max_completion_tokens: {answer: 2200, layer_generation: 1500}
+  never: "a whole document in one request"
+
+screening:                    # automatic, no LLM judge, per answer; a variant that fails any item is dropped before the blind test
+  language: "qa/langcheck.check(answer, question language) not 'wrong'/'unsure', no mixed-script words, no Kazakh/foreign letters"
+  truncation: "qa/truncation finds no cut-off sentence or list; finish_reason != length"
+  foreign_anomalies: "no Latin-dominated sentences of >= 5 words in a Ukrainian answer (langcheck foreign-sentence share) beyond quoted terms"
+  gold_recall: "where gold exists (5 Wingspan questions): fact recall of the variant >= V0 (scripts/system_answer_fact_recall.py method, semantic threshold 0.66)"
+  support: "share of rule sentences with weak support (qa/cite_align.support_scores, threshold 0.60) not higher than V0 by more than 5 points; quotes verified in the PDF text layer"
+  qualitative_failure_modes:   # general (not tied to one question); each answer is read for them, counted per variant, reported next to the blind result
+    intent: "(1) misread question intent (e.g. duration in time/rounds answered with an end condition) and no honest note when the rules lack the asked information"
+    terms: "(2) game terms used without saying what they are; inconsistent names for one thing inside one answer (two words for the same component)"
+    grounding: "(3) a single retold sentence (or a tautology) instead of an explanation grounded in how the game works"
+    method: "automatic part: consistency of term variants within an answer (generic, no word lists) and answer length/sentence count; the rest is the user's reading on the blind pairs (a free tick per answer for each mode)"
+  refusal: "the number of refusals ('no answer in the rules') does not grow against V0"
+  budget: "request tokens <= 6000 and context <= 2500 for every call"
+decisive:
+  test: "blind pairwise preference by the user (Vadym): for every question, the best variant after screening vs V0, A/B order randomised with a fixed seed, no variant labels shown; options A / B / tie. Criterion: the better variant is chosen by an understandability question: 'which answer helps a newcomer understand the game and act, with nothing wrong?'"
+  threshold: "win share of the best variant > 60% of non-tied pairs (18 questions; ties excluded). If non-tied pairs < 10 the result is reported as inconclusive, not as a win"
+  best_variant_choice: "the variant with the highest screening-passing win share in an internal comparison (support + gold) is NOT used; the best variant is chosen BEFORE the blind test as the highest layer (V3 > V2 > V1) that passes screening. A lower variant is tried only in iteration 2"
+  iterations: "iteration 1 = V0-V3 as defined. If the criterion fails, ONE change of prompts/layers (iteration 2), the questions stay the same; then stop and report the result either way"
+stages:
+  1: "contextual chunks (scripts/hrag_contextual_chunks.py): one context sentence per chunk, cached, validated"
+  2: "game model: section summaries + game summary (another helper)"
+  3: "answer generation V0-V3 on the 16 questions, screening, blind pairs"
+chunk_context_validation:    # stage 1
+  language: "langcheck.check(context, 'uk') in {ok, skip}"
+  support: "bge-m3 cosine(context, its own chunk text) >= 0.60 (SUPPORT_THRESHOLD, reports/system/support_score_check.md); the unrelated-chunk baseline is reported next to it"
+  length: "8-45 words, 1-2 sentences, <= 320 characters"
+  one_generation: "ONE call per batch (<= 5 chunks), one repair retry of failed items; no per-chunk free retries"
+
+# ---------------------------------------------------------------------------------------------------------------------
+# PROTOCOL AMENDMENT 1 (2026-11-02, recorded BEFORE the stage-3 run; reason below)
+amendment_1:
+  date: 2026-11-02
+  reason: >
+    equal_budget.total_context_tokens=2500 (experiment-mode cap, 6000 per request) would make V0 unlike the deployed system,
+    which sends ~10-12k context tokens (Gemini cap 16000, plain/section context budgets of qa/budget.py). A V0 with 2500 tokens
+    would not measure "the current system" and the blind pairs would compare against a handicapped baseline.
+  changes:
+    mode: "stage 3 runs through the product answer path rulesapp.qa.service.ask in mode=system (limits_system.yaml, answer model
+           gemini-3.5-flash-lite with the product fallbacks, max_completion_tokens 4000, cap 16000) with the product's NORMAL context budget"
+    V0: "= the current system exactly (flags off)"
+    equal_budget: >
+      The total context tokens of a question are fixed by V0: T0 = sum of fragment costs of the chunks V0 actually sends.
+      For V1/V2/V3 the context lines of the chunks and the notes block (game-model units + BGG metadata) are counted INSIDE T0:
+      chunks are dropped from the end of the ranked list until (chunks with their context lines + notes block) <= T0.
+      The notes block (units + BGG) gets at most 20% of T0 (essence unit always, then the best-matching units by bge-m3 cosine).
+      Verified and reported per question and variant (tokens of chunks, of layers, total, ratio to T0).
+    thinking: "V3 uses a hidden JSON field 'plan' (written first, like the inventory), not provider thinking: Gemini params in
+               limits_system.yaml have no reasoning setting, thinking models were unreliable here (DECISIONS 42) and thinking tokens
+               would eat the completion budget."
+    flags: "Settings.HRAG_VARIANT (off|V1|V2|V3, default off) and service.ask(hrag=...); with the flag off the code path is unchanged."
+    no_cache: "answers are requested with use_cache=False; only the planner call is shared by the 4 variants of one question
+               (same retrieval for every variant)."
+    call_budget: "up to 130 real LLM calls (answers, planner, product repairs/retries)."

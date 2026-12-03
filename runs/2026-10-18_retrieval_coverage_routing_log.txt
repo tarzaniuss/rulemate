@@ -1,0 +1,41 @@
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights: 100%|██████████| 391/391 [00:00<00:00, 25555.50it/s]
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/393 [00:00<?, ?it/s]Loading weights:  13%|█▎        | 52/393 [00:00<00:00, 513.09it/s]Loading weights:  26%|██▋       | 104/393 [00:00<00:00, 485.74it/s]Loading weights:  39%|███▉      | 153/393 [00:00<00:00, 418.45it/s]Loading weights:  50%|████▉     | 196/393 [00:00<00:00, 397.42it/s]Loading weights:  60%|██████    | 237/393 [00:00<00:00, 343.99it/s]Loading weights:  69%|██████▉   | 273/393 [00:00<00:00, 317.05it/s]Loading weights:  80%|███████▉  | 313/393 [00:00<00:00, 337.11it/s]Loading weights:  89%|████████▊ | 348/393 [00:00<00:00, 334.58it/s]Loading weights:  97%|█████████▋| 383/393 [00:01<00:00, 323.10it/s]Loading weights: 100%|██████████| 393/393 [00:01<00:00, 355.35it/s]
+warning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+qd_catan_01 plain 0/0
+qd_catan_02 seq 0/4
+qd_catan_03 term 2/2
+qd_catan_04 plain 3/3
+qd_catan_05 plain 3/3
+qd_catan_06 plain 2/2
+qd_dominion_01 general 4/4
+qd_dominion_02 seq 4/4
+qd_dominion_03 plain 3/3
+qd_dominion_04 plain 2/2
+qd_dominion_05 plain 3/3
+qd_dominion_06 plain 4/4
+qd_pandemic_01 general 0/0
+qd_pandemic_02 seq 4/4
+qd_pandemic_03 plain 4/4
+qd_pandemic_04 plain 3/3
+qd_pandemic_05 plain 3/3
+qd_pandemic_06 plain 3/3
+qd_carcassonne_01 general 3/3
+qd_carcassonne_02 seq 4/4
+qd_carcassonne_03 plain 0/0
+qd_carcassonne_04 plain 2/2
+qd_carcassonne_05 plain 2/2
+qd_carcassonne_06 plain 3/3
+qd_wingspan_01 general 3/3
+qd_wingspan_02 seq 4/4
+qd_wingspan_03 plain 3/3
+qd_wingspan_04 plain 2/2
+qd_wingspan_05 plain 3/3
+qd_wingspan_06 plain 2/3
+qd_arknova_01 general 3/4
+qd_arknova_02 seq 2/4
+qd_arknova_03 plain 3/3
+qd_arknova_04 plain 3/3
+qd_arknova_05 plain 3/3
+qd_arknova_06 seq 0/0
+36 rows -> .\runs\2026-10-18_retrieval_coverage_routing

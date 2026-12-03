@@ -1,0 +1,77 @@
+# Forum experiment (light version): does a forum help when the PDF does not answer?
+# FIXED BEFORE THE REAL RUN (written 2026-10-18; no forum results seen). Research only: the application and the main
+# index are not touched. Rating of answers: Vadym only (annotations/forum_review.md).
+questions_file: annotations/questions/forum_exp.jsonl   # made by the annotator; Question + source_thread_id
+# ADDED 2026-10-18 BEFORE THE FULL RUN (no rating exists): the 4 questions on which the pipeline was debugged (smoke 1:
+# ag_wingspan_08, ag_carcassonne_08; smoke 2 / diagnostic: fx_wingspan_01, fx_catan_01) are TRAINING questions. They are
+# filtered out of the evaluation set (31 - 4 = 27 questions); rows stay in questions_file and are copied to
+# annotations/questions/forum_exp_dev.jsonl. The review sheet and the analysis do not contain them.
+dev_questions: [ag_wingspan_08, ag_carcassonne_08, fx_wingspan_01, fx_catan_01]
+generator: gemini-3.5-flash-lite          # as E2 answers (experiment mode, no fallback, no reasoning effort)
+rewrite_model: gemini-3.5-flash-lite      # router role `service`; used only for non-English questions
+max_completion_tokens: 1600
+context_budget_tokens: 2500               # TOTAL context (rulebook + forum), as in the pilot
+review_seed: 0
+
+pdf:                                      # E2 choice (experiments/e2.yaml): dense + bge-reranker-v2-m3
+  selected: experiments/p8_selected.yaml
+  chunking: structural
+  indexing: dense
+  reranker: bge-reranker-v2-m3
+  scope: A
+
+trigger:
+  # Forum is used when the best reranker logit of the PDF retrieval is below `threshold` OR the pdf_only answer is a
+  # refusal. Threshold rule (scripts/forum_calibrate.py, fixed before looking at its numbers): 10th percentile of the
+  # best scores of ANSWERABLE pilot questions, rounded down to 0.5 -> about 10% needless triggers on answerable ones.
+  # Value taken from runs/2026-10-18_forum_calibration/summary.md.
+  threshold: -2.5                         # chosen 2026-10-18 by that rule (p10 of 114 answerable = -2.20); 12/18 unanswerable fall below
+  or_refusal: true
+
+forum:
+  max_forum_fragments: 3                  # forum fragments in one context (bgg_only, se_only and both alike)
+  max_per_thread: 2
+  fragment_words: 150                     # fragment = word window of a post / answer
+  bgg_max_threads: 4                      # threads fetched per question (first 10 search hits, own thread excluded)
+  bgg_max_articles: 40                    # posts per thread that are cut into fragments
+  se_pagesize: 8                          # questions from /search/advanced
+  se_min_answer_score: 3                  # answers: accepted or score >= this
+  se_answers_per_question: 2
+  # `both` = the 3 best fragments over the union of both sources by reranker score (query: English rewrite).
+  # Configurations with an identical context share one answer (no extra LLM call, one rating).
+  # ADDED 2026-10-18 AFTER the 2-question smoke and the 4-question diagnostic (pipeline bugs only; criteria and the
+  # trigger threshold are not tuned to any rating — no rating exists yet): topic filter (game name in thread title or first
+  # post), 2 Tavily queries per question (full question + keywords), SE keyword search `search_keywords` (game + 6/4/3/2/1
+  # keywords, max 5 SE requests per question), minimum fragment score = the trigger threshold.
+  min_fragment_score: -2.5                # forum fragments below this reranker score are never added (same value as trigger)
+  tavily_queries_per_question: 2
+  bgg_max_threads_fetched: 8              # threads checked for the game name; <= bgg_max_threads (4) are used
+  se_max_requests_per_question: 5
+
+search:                                   # fixed before the run (2026-10-18)
+  provider: tavily                        # POST api.tavily.com/search, include_domains [boardgamegeek.com], basic = 1 credit
+  max_requests: 150                       # credit budget for the WHOLE run (free tier ~1000/month); counted in cache/forum
+                                          # (31 questions x 2 queries = 62 + reserve for the ~20 extra questions)
+
+rate_limit_s:
+  api.tavily.com: 1.0                             # minimum seconds between requests per host
+  boardgamegeek.com: 5.0
+  api.stackexchange.com: 1.0
+  api.search.brave.com: 1.1
+  google.serper.dev: 1.0
+  www.googleapis.com: 1.0
+
+rating:
+  labels: ["корисно", "по темі, але не відповідає", "хибно або шкідливо"]   # Vadym only; llm_judge, if added, is separate
+  population: triggered questions with a rating   # denominators: questions where the PDF failed
+
+decision:
+  useful_min: 0.40                        # share of `корисно`
+  harmful_max: 0.10                       # share of `хибно або шкідливо`
+  ci: wilson_95
+  min_n: 20
+  # per source (bgg_only, se_only, both), rows: all / EN / UA.
+  # PASS: lower CI bound of useful >= 0.40 and upper CI bound of harmful <= 0.10.
+  # FAIL: upper CI bound of useful < 0.40 or lower CI bound of harmful > 0.10.
+  # otherwise BORDERLINE -> add about 20 more questions and re-evaluate. n < min_n -> INSUFFICIENT.
+  # A negative result (FAIL for all sources) is reported as such.

@@ -1,0 +1,15 @@
+operation,model,effort,attempt,max_completion_tokens,n,prompt_mean,prompt_max,completion_mean,completion_max,reasoning_mean,reasoning_max,truncated_frac,latency_mean_s,latency_max_s,plan_estimate
+doc_type,openai/gpt-oss-120b,low,1,400,3,890.3,1095,105.7,114,38.3,46,0.0,2.66,5.97,3000
+doc_type,openai/gpt-oss-120b,medium,1,400,3,890.3,1095,233.7,278,168.3,219,0.0,1.0,1.38,3000
+block_typing,openai/gpt-oss-120b,low,1,600,3,539.7,614,229.7,245,140.7,157,0.0,0.83,0.89,3000
+block_typing,openai/gpt-oss-120b,medium,2,1200,3,539.7,614,789.0,856,700.7,768,0.0,3.14,5.41,3000
+contextualize,openai/gpt-oss-120b,low,1,300,3,2870.0,3024,98.0,109,28.0,33,0.0,0.74,0.84,3500
+contextualize,openai/gpt-oss-120b,medium,1,300,3,2870.0,3024,218.3,255,149.3,177,0.0,1.29,1.89,3500
+edge_exception,openai/gpt-oss-120b,low,1,300,3,1384.3,1539,180.3,207,115.0,146,0.0,0.77,1.03,2000
+edge_exception,openai/gpt-oss-120b,medium,1,300,3,1384.3,1539,259.0,300,230.7,286,0.33,0.92,1.08,2000
+rag_answer,openai/gpt-oss-120b,low,1,800,3,1758.0,1976,491.7,619,79.7,95,0.0,1.46,1.97,4000
+rag_answer,openai/gpt-oss-120b,medium,2,1600,3,1758.0,1976,868.7,1186,498.7,718,0.0,2.31,3.08,4000
+query_rewrite,openai/gpt-oss-120b,low,1,200,3,302.7,387,88.7,103,55.3,66,0.0,0.54,0.67,700
+query_rewrite,openai/gpt-oss-120b,medium,1,200,3,302.7,387,174.7,194,145.0,158,0.0,0.83,0.97,700
+judge,openai/gpt-oss-120b,low,1,400,3,428.3,503,106.3,108,36.7,38,0.0,0.47,0.53,2000
+judge,openai/gpt-oss-120b,medium,1,400,3,428.3,503,155.7,165,80.0,85,0.0,0.44,0.47,2000

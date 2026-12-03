@@ -1,0 +1,11 @@
+scope,parser,reference,pages,scored_pages,lost_total_pct,lost_pct_mean,share_pages_lost_le_1pct,invented_pct_of_ref,duplicates_pct_of_output,absent_pct_of_output,invented_pct_of_output,in_pictures_pct_of_ref
+full_corpus,textlayer,full,560,550,0.0013,0.0019,1.0,0.0026,0.0013,0.0013,0.0026,0.0
+full_corpus,textlayer,content,560,550,0.039,0.0366,0.9945,6.6426,3.5252,2.7059,6.2311,0.0
+full_corpus,pymupdf_layout,full,560,550,1.1561,1.1564,0.7727,1.0494,0.3307,0.7817,1.1124,5.5514
+full_corpus,pymupdf_layout,content,560,550,0.5587,0.8804,0.8255,2.7681,1.3828,1.3696,2.7524,1.6389
+full_corpus,layout_residual,full,560,550,0.552,0.4315,0.88,1.481,0.6523,0.9068,1.5591,5.9395
+full_corpus,layout_residual,content,560,550,0.2073,0.2725,0.9182,3.2855,1.7385,1.5061,3.2446,1.8173
+full_corpus,pymupdf_layout2,full,560,550,1.1252,1.1077,0.7836,1.33,0.4033,0.9257,1.329,0.1295
+full_corpus,pymupdf_layout2,content,560,550,0.5527,0.8747,0.8255,7.3614,3.6326,3.2676,6.9002,0.1261
+full_corpus,layout_residual2,full,560,550,0.5632,0.45,0.8727,1.33,0.4029,0.9248,1.3277,0.5968
+full_corpus,layout_residual2,content,560,550,0.2477,0.3211,0.9073,7.382,3.6485,3.2645,6.9131,0.3509

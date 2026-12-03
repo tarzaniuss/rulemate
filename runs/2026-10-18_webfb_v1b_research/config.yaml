@@ -1,0 +1,17 @@
+cfg:
+  depth: advanced
+  hypothesis: 'advanced depth (2 credits) returns several relevant chunks per page
+    also for BGG/reddit/SE pages that raw text cannot read, so more questions get
+    evidence. Same as v1a, depth advanced. Success = more useful than v1a by >= 3
+    questions per 40 (else the extra credit is not worth it).
+
+    '
+  mode: web_only
+  name: v1b
+  queries:
+  - '{game} {q}'
+  raw: true
+n: 20
+run: 2026-10-18_webfb_v1b_research
+set: research
+version: v1b

@@ -1,0 +1,36 @@
+# Quiz 2.0: difficulty levels + question bank (fixed BEFORE the run, 2026-11-19).
+# Vadym (2026-11-18/19): the quiz is too small and too easy, the same 8 questions every time; wants levels of difficulty.
+name: quiz_levels
+games: [wingspan, pandemic, ark-nova]        # 3 games only (no library rebuild)
+lang: uk
+baseline: stored quiz rows of prompt app-quiz-v6 (one fixed set of up to 10 questions per game)
+variant:
+  prompt_version: app-quiz-v7
+  levels:
+    basic:    what a first-time player needs (goal, turn, main actions, end, scoring); no component counts
+    standard: every question is a concrete game situation that needs a rule WITH its condition
+    expert:   exceptions, limits, timing, running out, ties, interaction of two rules; distractors = typical misreadings
+  common: plausible distractors of the same form; the game title is not used in questions; same verbatim-quote check,
+          text checks and support check as v6 (unchanged code)
+  bank: up to 12 verified questions per level (3 calls x 5 asked + top-ups, max 5 calls); the client draws 8 per run
+model: content role (gemini-3.1-flash-lite, fallback gemini-3.5-flash-lite), experiment router, hard cap 60 real calls
+measures:
+  automatic: verified questions per level, dropped by reason (shape/quote, duplicate, text, support), calls
+  blind_review: >
+    All v6 questions of the 3 games and all v7 questions are shuffled into one list without source/level labels
+    (key in annotations/quiz_levels_key.json, written by the script, opened only after labelling). Per question I label
+    correct (yes/no: the marked option is right by the quote and the others are wrong), understanding (fact recall /
+    applies a rule / edge case), distractors (1 = absurd, 2 = mixed, 3 = all plausible), language (ok / awkward).
+adoption:
+  - correct share of v7 >= v6 - 5 points
+  - share of non-recall questions in v7 standard+expert >= 60% and higher than in v6
+  - mean distractor score of v7 > v6
+  - every level of every game has >= 8 verified questions (otherwise that level is not offered for the game / prompt fix)
+not_adopted_if: any of the first three fails -> keep v6, report why
+amendment_1:   # 2026-11-19, after the blind review (adopted: all criteria met), before iteration 2
+  findings: 5 of 103 v7 questions quoted a figure DESCRIPTION (generated text) instead of rules text; 8 of 31 Wingspan
+            questions were about the solo mode (Automa) although the normal game is meant
+  changes: content fragments (quiz, overview, checklist) exclude figdesc chunks; quiz prompt asks about the normal game,
+           not solo / automated opponent / optional variants; prompt app-quiz-v8
+  check: rebuild wingspan (3 levels) + ark-nova basic + pandemic basic; expected 0 figdesc quotes, solo questions <= 1 per
+         bank, still >= 8 questions per bank; no new blind review (the change removes content only)

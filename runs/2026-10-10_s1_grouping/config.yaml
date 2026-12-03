@@ -1,0 +1,81 @@
+stage: S1.5b grouping check (no seed)
+model: openai/gpt-oss-120b
+reasoning_effort: low
+truth: .\experiments\doctype_truth.yaml
+subset_rules:
+  pass_threshold: 0.9
+  quota:
+    standalone: 4
+    expansion: 3
+    appendix: 2
+    standalone_compatible: 1
+all: false
+documents:
+- ticket-to-ride-nordic-countries
+- dominion-alchemy
+- dominion-intrigue
+- 7-wonders-duel
+- 7-wonders-duel-pantheon
+- 7-wonders-babel-mimrod-goodie
+- pandemic-iberia
+- carcassonne-south-seas
+- wingspan-european-expansion
+- wingspan-automa
+fallbacks: disabled
+wrapper: rulesapp.games.classify.classify_document
+n_pages: 3
+meta:
+  git:
+    commit: 7d00c93940ba0e826e4166d3c6dfc2752fc9af25
+    branch: master
+    dirty: true
+    dirty_files:
+    - pp/backend/rulesapp/api_stubs.py
+    - app/backend/rulesapp/jobs/worker.py
+    - app/backend/rulesapp/main.py
+    - app/backend/tests/test_api_contract.py
+    - reports/system/s1_prepare_timing.md
+    - app/backend/rulesapp/games/
+    - app/backend/rulesapp/qa/
+    - app/backend/tests/test_games.py
+    - app/backend/tests/test_grouping_script.py
+    - app/backend/tests/test_retrieval.py
+    - experiments/s1_grouping_subset.yaml
+    - reports/system/s1_grouping.md
+    - runs/2026-10-10_e2_answers_log.txt
+    - runs/2026-10-10_e2_log.txt
+    - runs/2026-10-10_e3_log.txt
+    - runs/2026-10-10_s1_grouping_log.txt
+    - runs/p10_120b_err2.txt
+    - runs/p10_120b_judge_err.txt
+    - runs/p10_120b_judge_log.txt
+    - runs/p10_120b_log2.txt
+  packages:
+    pymupdf: 1.28.2
+    pymupdf4llm: 1.28.2
+    pymupdf_layout: 1.28.2
+    docling: 2.135.0
+    torch: 2.11.0+cu128
+    torchvision: 0.26.0+cu128
+    transformers: 5.19.0
+    sentence-transformers: 6.1.0
+    qdrant-client: 1.19.1
+    litellm: 1.104.0
+    bm25s: 0.3.13
+    pydantic: 2.13.5
+    numpy: 2.5.3
+    tiktoken: 0.14.0
+    mineru: 2.7.6
+  hardware:
+    cpu: AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD
+    cores_logical: 12
+    ram_gb: 31.6
+    gpu:
+    - name: NVIDIA GeForce RTX 4070
+      vram_gb: 12.0
+      driver: '591.86'
+    cuda_available: true
+  python: 3.12.15
+  platform: Windows-11-10.0.26200-SP0
+  seed: null
+  created_at: '2026-10-10T14:16:33.491407+00:00'

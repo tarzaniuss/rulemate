@@ -1,0 +1,158 @@
+stage: P11 Ukrainian part
+selected:
+  chunking: structural
+  embedding: bge-m3
+  indexing: hybrid
+  contextualization: none
+  reranker: bge-reranker-v2-m3
+  strategy: rerank
+  context_budget_tokens: 2500
+  blocks_dir: runs/2026-10-07_parse_pymupdf_layout/blocks
+  questions:
+  - annotations/questions/bgg.jsonl
+  - annotations/questions/agent.jsonl
+  ctx_run: runs/2026-10-08_p6_enrich
+  ctx_models:
+  - gemini-3.5-flash-lite
+  - qwen3:8b
+  - openai/gpt-oss-120b
+  - openai/gpt-oss-20b
+  first_stage_candidates: 30
+  rerank_top: 30
+  final_k: 5
+  parent_core_k: 2
+  seed: 0
+  bootstrap_n: 2000
+  context_curve:
+    ks:
+    - 3
+    - 4
+    - 5
+    - 6
+    - 8
+    token_budgets:
+    - 1000
+    - 1500
+    - 2500
+    adaptive_cap_k: 8
+    adaptive_cap_tokens: 2500
+    thresholds:
+      bge-reranker-v2-m3:
+      - -6.0
+      - -4.0
+      - -2.0
+      - 0.0
+      - 2.0
+      qwen3-reranker-0.6b:
+      - 0.05
+      - 0.2
+      - 0.5
+      - 0.8
+  structural_v2_budget:
+    ks:
+    - 3
+    - 5
+    - 8
+    token_budgets:
+    - 1000
+    - 1500
+    - 2500
+device: cuda
+context_budget_tokens: 2500
+arm: A0skip (greedy packing by reranker order, no graph)
+scope: A
+translation:
+  role: service
+  model: gemini-3.5-flash-lite
+  router_mode: experiment
+  fallback: false
+  max_completion_tokens: 400
+  temperature: 0
+  system_prompt: Translate this board-game rules question from Ukrainian to English.
+    Output only the translation, nothing else.
+pairs:
+- - ag_wingspan_02_uk
+  - ag_wingspan_02
+- - ag_wingspan_04_uk
+  - ag_wingspan_04
+- - ag_carcassonne_04_uk
+  - ag_carcassonne_04
+- - ag_carcassonne_07_uk
+  - ag_carcassonne_07
+- - ag_catan_01_uk
+  - ag_catan_01
+- - ag_catan_05_uk
+  - ag_catan_05
+- - ag_dominion_03_uk
+  - ag_dominion_03
+- - ag_dominion_07_uk
+  - ag_dominion_07
+- - ag_pandemic_05_uk
+  - ag_pandemic_05
+- - ag_pandemic_04_uk
+  - ag_pandemic_04
+skipped_pairs: []
+bootstrap:
+  n: 2000
+  seed: 0
+p10_runs:
+  gemini-3.5-flash-lite: runs/2026-10-09_p10_gemini/results.jsonl
+  gpt-oss-120b: runs/2026-10-09_p10_gptoss120b/results.jsonl
+metrics: Recall@5 and MRR over the reranked list (top-30 after hybrid+bge-reranker);
+  all-evidence recall over the whole packed context; hit rule >=80% quote words (evidence_check.chunk_hits)
+evidence_used: UA-direct and UA-translated use the UA question's evidence; EN uses
+  the EN twin's evidence
+meta:
+  git:
+    commit: 95e6bab7beb31652281ff64e079667981923294e
+    branch: master
+    dirty: true
+    dirty_files:
+    - eports/RUNS.md
+    - reports/tables/p10_judge_agreement.csv
+    - reports/tables/p10_openai_gpt-oss-120b.csv
+    - reports/tables/p10_openai_gpt-oss-120b_common.csv
+    - runs/2026-10-09_p10_gptoss120b/judge_agreement.md
+    - runs/2026-10-09_p10_gptoss120b/results.jsonl
+    - runs/2026-10-09_p10_gptoss120b/results_common.jsonl
+    - runs/2026-10-09_p10_gptoss120b/summary.md
+    - runs/2026-10-09_p10_gptoss120b/summary_common.md
+    - runs/p10_120b_err2.txt
+    - runs/p10_120b_judge_err.txt
+    - runs/p10_120b_judge_log.txt
+    - runs/p10_120b_log2.txt
+    - runs/p10_120b_resume_err.txt
+    - runs/p10_120b_resume_log.txt
+    - runs/p10_120b_ua2_log.txt
+    - runs/p10_120b_ua_err.txt
+    - runs/p10_120b_ua_log.txt
+    - runs/p10_common_gemini_log.txt
+    - runs/p10_common_gptoss120b_log.txt
+  packages:
+    pymupdf: 1.28.2
+    pymupdf4llm: 1.28.2
+    pymupdf_layout: 1.28.2
+    docling: 2.135.0
+    torch: 2.11.0+cu128
+    torchvision: 0.26.0+cu128
+    transformers: 5.19.0
+    sentence-transformers: 6.1.0
+    qdrant-client: 1.19.1
+    litellm: 1.104.0
+    bm25s: 0.3.13
+    pydantic: 2.13.5
+    numpy: 2.5.3
+    mineru: 2.7.6
+  hardware:
+    cpu: AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD
+    cores_logical: 12
+    ram_gb: 31.6
+    gpu:
+    - name: NVIDIA GeForce RTX 4070
+      vram_gb: 12.0
+      driver: '591.86'
+    cuda_available: true
+  python: 3.12.15
+  platform: Windows-11-10.0.26200-SP0
+  seed: 0
+  created_at: '2026-10-10T10:15:24.413018+00:00'

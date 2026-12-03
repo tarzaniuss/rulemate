@@ -1,0 +1,30 @@
+experiment: quote_tail_audit
+date: 2026-11-21
+question: >
+  How often does a cited quote stop before a sentence of the same rule passage that continues the topic, while the
+  text (answer / overview paragraph / checklist item) does not say what that sentence says? (Vadym's observation:
+  Mafia overview, p. 10, "Також мафіозі перемагають..." left out of quote and text.)
+llm_calls: none (bge-m3, the retrieval encoder, for similarities)
+data:
+  answers: assistant messages with citations that carry chunk_id, non-refusal, all games, dev database
+  content: newest overview and checklist row per game (lang uk); the chunk is the one of the same document containing
+    the quote (best word coverage)
+method:
+  - chunk text -> sentences (ragrules.chunking.sentences.split_sentences after textnorm.prenormalize)
+  - sentences covered by the quote = >= 60% of their words in the quote; the tail = the next 1-2 sentences of the same
+    chunk after the last covered one (skipped if < 5 words or < 60% alphabetic words: OCR noise, tables)
+  - sim_quote = cos(tail sentence, quote); in_text = max cos(tail sentence, sentences of the text)
+  - candidate = sim_quote >= 0.55 and in_text < 0.70 (thresholds fixed here, checked by hand below)
+check_by_hand:
+  - 40 candidates (random, seed 7) read by the evaluator: is the tail sentence a rule about the same topic that the
+    text should have mentioned (yes/no)? -> precision of the candidate rule
+  - 20 non-candidates with sim_quote >= 0.45 (random) -> how many real misses the rule loses
+report: share of citations with a candidate, per source (answer / overview / checklist) and per game; precision from
+  the hand check; examples. Decision about a fix only after this report.
+amendment_1:
+  date: 2026-11-21
+  reason: >
+    1515 of 1879 answer citations come from answers made by older pipelines (message id < 1900, the same cut-off as in
+    the citation marker check of 2026-11-21); they contain quotes cut in the middle of a sentence that the current
+    pipeline no longer produces (mid-sentence cut in new answers 9%, almost all table/list quotes). Population for the
+    numbers and the hand check: answers with id >= 1900 + the newest overview/checklist rows. Thresholds unchanged.

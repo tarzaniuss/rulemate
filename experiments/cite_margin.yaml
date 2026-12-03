@@ -1,0 +1,25 @@
+# Citation-adding step (app/backend/rulesapp/qa/cite_refine.py, pick): can the "margin over another place" guard be relaxed?
+# Fixed BEFORE the run (2026-12-01). No LLM calls: bge-m3 embeddings over STORED answers.
+name: cite_margin
+question: >
+  A rule sentence without a marker gets a citation only if its best passage leads the best passage from a DIFFERENT place of
+  the rules by ADD_MARGIN = 0.08. Rules that state the same rule twice (rulebook + almanac, Catan) block it (Vadym's case:
+  message 2407, item 1 left unmarked, margins 0.014 / 0.025). Does a relaxed guard add more citations without more wrong ones?
+data:
+  answers: [runs/2026-11-02_hrag/answers/V3.jsonl, runs/2026-10-22_demo_final_v14b/results.jsonl, runs/2026-10-21_demo_final_v12b/results.jsonl]
+  pairs: (answer sentence, its own model citation) as in scripts/cite_add_calibrate.py thresholds; candidate pool = the answer's context chunks
+  thresholds: ADD_THRESHOLD_CROSS / ADD_THRESHOLD_SAME = 0.70 (unchanged)
+variants:
+  base: margin 0.08 (current)
+  m05: margin 0.05
+  m03: margin 0.03
+  twin: margin 0.08, but waived when the best and the rival passage say the same thing (cosine between the two windows >= 0.85)
+  both: margin 0.08, but waived when the rival passage ALSO passes the threshold (both places support the sentence)
+metrics:
+  made: pairs where a citation is added (of all true pairs)
+  strict_correct: share of made where the chosen window is the place the model itself cited (same_place, as in the calibration)
+  twin_correct: strict, or the chosen window and the model's quote say the same thing (cosine >= 0.85) - the rule is written twice
+decision:
+  adopt the variant with the most `made` among those with strict_correct >= 0.95 (cross-lingual) and >= 0.97 (same language)
+  and twin_correct >= 0.98 in both; ties -> the stricter (closer to base). If none passes, keep base and report the numbers.
+also_report: whether message 2407 (Catan, "Що робити у свій хід?") item 1 gets a citation under the adopted variant.

@@ -1,0 +1,27 @@
+# Ground truth for the P5 document-type test: 20 PDFs.
+# Source: the research plan, section "Определение доповнень: перевірка на 20 PDF" (table "Насправді"),
+# base ids from experiments/corpus.yaml (addon_test / main groups). kind in schemas.DocKind terms:
+# "самостійна"=standalone, "доповнення"=expansion, "додаток"=appendix, "самостійна сумісна з базою"=standalone_compatible.
+# base: expected api id of the base game (null for standalone). base_name: how the base is named in the table.
+# plan_step1_kind: what the web-tool classifier answered in the earlier test (reference only, 19/20).
+documents:
+  - {id: catan-seafarers, kind: expansion, base: catan, base_name: "Catan"}
+  - {id: catan-5-6-player-extension, kind: expansion, base: catan, base_name: "Catan"}
+  - {id: catan-starfarers, kind: standalone, base: null}
+  - {id: ticket-to-ride-nordic-countries, kind: standalone, base: null}
+  - {id: ticket-to-ride-germany, kind: standalone, base: null}
+  - {id: dominion-seaside, kind: expansion, base: dominion, base_name: "Dominion"}
+  - {id: dominion-alchemy, kind: expansion, base: dominion, base_name: "Dominion"}
+  - {id: dominion-intrigue, kind: standalone_compatible, base: dominion, base_name: "Dominion", plan_step1_kind: expansion}
+  - {id: 7-wonders-leaders, kind: expansion, base: 7-wonders, base_name: "7 Wonders"}
+  - {id: 7-wonders-duel, kind: standalone, base: null}
+  - {id: 7-wonders-duel-pantheon, kind: expansion, base: 7-wonders-duel, base_name: "7 Wonders Duel"}
+  - {id: 7-wonders-babel-mimrod-goodie, kind: appendix, base: 7-wonders-babel, base_name: "7 Wonders: Babel"}
+  - {id: pandemic-on-the-brink, kind: expansion, base: pandemic, base_name: "Pandemic"}
+  - {id: pandemic-iberia, kind: standalone, base: null}
+  - {id: pandemic-the-cure--experimental-meds, kind: expansion, base: pandemic-the-cure, base_name: "Pandemic: The Cure"}
+  - {id: carcassonne-over-hill-and-dale, kind: standalone, base: null}
+  - {id: carcassonne-south-seas, kind: standalone, base: null}
+  - {id: wingspan-european-expansion, kind: expansion, base: wingspan, base_name: "Wingspan"}
+  - {id: wingspan-automa, kind: appendix, base: wingspan, base_name: "Wingspan"}
+  - {id: wingspan-appendix, kind: appendix, base: wingspan, base_name: "Wingspan"}

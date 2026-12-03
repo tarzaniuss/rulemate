@@ -1,0 +1,34 @@
+# P8 selected configuration. The evaluator updates this file after each stage; scripts/run_p8.py never writes it.
+# Stage N reads the choices of the previous stages. Starting values (before any stage ran):
+chunking: structural          # chosen 2026-10-08 at EQUAL budget 1500 tok (stage chunking: fixed/recursive significantly worse in all-evidence, d=-0.18); structural_v2 decided in stage structural_v2_budget
+embedding: bge-m3   # 2026-10-08: rule tie within CI (gemma-300m best mean 0.716 vs 0.672, not significant); bge-m3 simpler, stronger on uk
+indexing: hybrid   # 2026-10-08: DEVIATION from rule (bm25 "simpler" has the lowest mean 0.627, CI tie uninformative at n=67); hybrid best mean, Recall@5 0.955
+contextualization: none   # 2026-10-08: none=path (0.672), llm deferred (Gemini quota); path lowered MRR
+reranker: bge-reranker-v2-m3   # 2026-10-08: ties with qwen3 (0.776 vs 0.776), bge 3.6x faster (0.19 s vs 0.70 s)
+strategy: rerank   # 2026-10-08: rerank 0.776 vs topk 0.761 (n.s.) at 1500 tok; parent section hurts complex questions (scope B -0.26)
+context_budget_tokens: 2500   # 2026-10-08: context_curve: no-loss criterion met first by k=8 (~1900 tok); 1500 tok loses 3 complex questions vs 2500; adaptive fails the criterion. 1500 kept as secondary (cheap) point
+
+# Fixed in advance (not tuned on questions)
+blocks_dir: runs/2026-10-07_parse_pymupdf_layout/blocks     # DECISIONS 13: pymupdf_layout v1
+questions: [annotations/questions/bgg.jsonl, annotations/questions/agent.jsonl]
+ctx_run: runs/2026-10-08_p6_enrich                            # llm contexts: <ctx_run>/store/<doc>_ctx_llm.json
+ctx_models: [gemini-3.5-flash-lite, qwen3:8b, openai/gpt-oss-120b, openai/gpt-oss-20b]   # tried to match store keys
+first_stage_candidates: 30
+rerank_top: 30
+final_k: 5
+parent_core_k: 2
+seed: 0
+bootstrap_n: 2000
+context_curve:
+  ks: [3, 4, 5, 6, 8]
+  token_budgets: [1000, 1500, 2500]
+  adaptive_cap_k: 8
+  adaptive_cap_tokens: 2500
+  # absolute reranker-score grids, set in advance (bge: raw logits; qwen: P(yes)); half of the questions
+  # (stratified by qtype, seed 0) picks the threshold, the other half reports.
+  thresholds:
+    bge-reranker-v2-m3: [-6.0, -4.0, -2.0, 0.0, 2.0]   # from unlabeled quantiles of cached top-30 scores (median -5.0, p90 -0.8); labels not used
+    qwen3-reranker-0.6b: [0.05, 0.2, 0.5, 0.8]   # median P(yes)=0.05, p75=0.75
+structural_v2_budget:
+  ks: [3, 5, 8]
+  token_budgets: [1000, 1500, 2500]

@@ -1,0 +1,460 @@
+{
+ "document_id": "catan",
+ "page": 4,
+ "pdf_sha256": "744a63199d432eb3c56919b697bd713cf7ca031848fc186d2766250f5431f7b8",
+ "source_parser": "textlayer",
+ "annotator": "llm (annotator)",
+ "checked_by": "checker",
+ "created_at": "2026-10-07",
+ "notes": "Two columns on a coloured page; the big \"RULES\" banner at top is not in the text layer. Reading order: whole left column (4,1,9,5,8,11,13,18,20) then right column (0,2,3,6,7,10,12,14,19). Heading hierarchy: \"Turn Overview\" and \"The Turn in Detail\" = level 2 (below the page-title RULES); numbered steps \"1. Resource Production\", \"2. Trade\", \"3. Build\" = level 3; the lettered sub-steps a)/b)/a) Road are deeper than 3 in reality and are capped to level 3 (ambiguous). Several headings are fused into neighbouring text blocks by the text layer (see split_note). Italic Important/Tip paragraphs are inline (no frame) -> text, not sidebar. \"Illustration C/D\" are labels of figures -> caption. Block 4 continues from the previous page (starts mid-section), so its section is given as a continuation. REVIEW: \"2. Trade\" and \"3. Build\" have the same style as \"The Turn in Detail\" -> level 2.",
+ "blocks": [
+  {
+   "block_id": "catan:textlayer:p4:b0",
+   "bbox": [
+    310.1,
+    55.5,
+    566.8,
+    115.6
+   ],
+   "text_preview": "2. Trade Y\nAfterwards, you may trade freely (using either or",
+   "region": "title",
+   "header_level": 2,
+   "order": 9,
+   "section": "2. Trade",
+   "merge_with": null,
+   "split_note": "Fused: heading \"2. Trade\" (level 3) + intro sentence + sub-heading \"a) Domestic Trade\" in one block.",
+   "heading_text": [
+    "2. Trade Y",
+    "a) Domestic Trade Y"
+   ],
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "catan:textlayer:p4:b1",
+   "bbox": [
+    207.7,
+    119.6,
+    267.1,
+    133.7
+   ],
+   "text_preview": "Illustration C",
+   "region": "caption",
+   "header_level": null,
+   "order": 1,
+   "section": "RULES (continued from previous page)",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": true,
+   "score_order": true
+  },
+  {
+   "block_id": "catan:textlayer:p4:b2",
+   "bbox": [
+    310.1,
+    118.8,
+    565.7,
+    172.8
+   ],
+   "text_preview": "On your turn, you can trade resource cards with any of the\no",
+   "region": "text",
+   "header_level": null,
+   "order": 10,
+   "section": "a) Domestic Trade",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "catan:textlayer:p4:b3",
+   "bbox": [
+    310.1,
+    175.9,
+    565.9,
+    217.7
+   ],
+   "text_preview": "Important: Players may only trade with the player whose\nturn",
+   "region": "text",
+   "header_level": null,
+   "order": 11,
+   "section": "a) Domestic Trade",
+   "merge_with": null,
+   "split_note": "Body paragraph \"Important: ...\" followed by the sub-heading \"b) Maritime Trade\" at the end of the same block.",
+   "heading_text": "b) Maritime Trade Y",
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "catan:textlayer:p4:b4",
+   "bbox": [
+    50.4,
+    55.6,
+    278.5,
+    258.5
+   ],
+   "text_preview": "Example: See Illustration A. Blue receives 1 brick card,\n1 l",
+   "region": "text",
+   "header_level": null,
+   "order": 0,
+   "section": "RULES (continued from previous page)",
+   "merge_with": null,
+   "split_note": "Starts with an italic \"Example:\" paragraph, then a normal sentence, then the \"Important:\" paragraph wrapped in a narrow column next to the figures; all one block.",
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": true,
+   "score_order": true
+  },
+  {
+   "block_id": "catan:textlayer:p4:b5",
+   "bbox": [
+    41.4,
+    267.4,
+    130.4,
+    284.2
+   ],
+   "text_preview": "Turn Overview",
+   "region": "title",
+   "header_level": 2,
+   "order": 3,
+   "section": "Turn Overview",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "catan:textlayer:p4:b6",
+   "bbox": [
+    310.1,
+    221.0,
+    566.8,
+    302.6
+   ],
+   "text_preview": "You can also trade without the other players! During your\ntu",
+   "region": "text",
+   "header_level": null,
+   "order": 12,
+   "section": "b) Maritime Trade",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "catan:textlayer:p4:b7",
+   "bbox": [
+    319.1,
+    305.7,
+    558.8,
+    331.3
+   ],
+   "text_preview": "Important: The 4:1 trade is always possible, even if you do\n",
+   "region": "text",
+   "header_level": null,
+   "order": 13,
+   "section": "b) Maritime Trade",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "catan:textlayer:p4:b8",
+   "bbox": [
+    41.4,
+    286.6,
+    176.9,
+    354.4
+   ],
+   "text_preview": "Unless you’re using the Starting\nSet-Up for Experienced Play",
+   "region": "text",
+   "header_level": null,
+   "order": 4,
+   "section": "Turn Overview",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "catan:textlayer:p4:b9",
+   "bbox": [
+    207.7,
+    342.3,
+    268.1,
+    356.4
+   ],
+   "text_preview": "Illustration D",
+   "region": "caption",
+   "header_level": null,
+   "order": 2,
+   "section": "RULES (continued from previous page)",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": true,
+   "score_order": true
+  },
+  {
+   "block_id": "catan:textlayer:p4:b10",
+   "bbox": [
+    310.1,
+    337.3,
+    561.1,
+    463.9
+   ],
+   "text_preview": "3. Build Y\nNow you can build. Through building, you can incr",
+   "region": "title",
+   "header_level": 2,
+   "order": 14,
+   "section": "3. Build",
+   "merge_with": null,
+   "split_note": "Fused: heading \"3. Build\" + the following paragraph in one block.",
+   "heading_text": "3. Build Y",
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "catan:textlayer:p4:b11",
+   "bbox": [
+    41.4,
+    357.9,
+    296.2,
+    487.6
+   ],
+   "text_preview": "• You must roll for resource\nproduction Y (the result applie",
+   "region": "text",
+   "header_level": null,
+   "order": 5,
+   "section": "Turn Overview",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "catan:textlayer:p4:b12",
+   "bbox": [
+    310.1,
+    467.4,
+    557.5,
+    510.0
+   ],
+   "text_preview": "You cannot build more pieces than what is available in your\n",
+   "region": "text",
+   "header_level": null,
+   "order": 15,
+   "section": "3. Build",
+   "merge_with": null,
+   "split_note": "Body paragraph followed by the sub-heading \"a) Road Requires: Brick & Lumber\" at the end of the same block.",
+   "heading_text": "a) Road Y Requires: Brick & Lumber",
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "catan:textlayer:p4:b13",
+   "bbox": [
+    50.4,
+    490.7,
+    282.7,
+    530.1
+   ],
+   "text_preview": "Tip: For advanced players, we recommend combining the\nsecond",
+   "region": "text",
+   "header_level": null,
+   "order": 6,
+   "section": "Turn Overview",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "catan:textlayer:p4:b14",
+   "bbox": [
+    310.1,
+    513.3,
+    558.5,
+    553.5
+   ],
+   "text_preview": "A new road must always connect to 1 of your existing roads,\n",
+   "region": "text",
+   "header_level": null,
+   "order": 16,
+   "section": "a) Road Requires: Brick & Lumber",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "catan:textlayer:p4:b15",
+   "bbox": [
+    508.3,
+    551.1,
+    508.9,
+    555.6
+   ],
+   "text_preview": "© 2015 Catan GmbH",
+   "region": "picture",
+   "header_level": null,
+   "order": null,
+   "section": "a) Road Requires: Brick & Lumber",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": false
+  },
+  {
+   "block_id": "catan:textlayer:p4:b16",
+   "bbox": [
+    513.3,
+    556.3,
+    528.3,
+    584.3
+   ],
+   "text_preview": "=",
+   "region": "picture",
+   "header_level": null,
+   "order": null,
+   "section": "a) Road Requires: Brick & Lumber",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": false
+  },
+  {
+   "block_id": "catan:textlayer:p4:b17",
+   "bbox": [
+    508.3,
+    587.4,
+    508.9,
+    591.9
+   ],
+   "text_preview": "© 2015 Catan GmbH",
+   "region": "picture",
+   "header_level": null,
+   "order": null,
+   "section": "a) Road Requires: Brick & Lumber",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": false
+  },
+  {
+   "block_id": "catan:textlayer:p4:b18",
+   "bbox": [
+    41.4,
+    536.1,
+    231.7,
+    609.8
+   ],
+   "text_preview": "The Turn in Detail\n1. Resource Production\nYou begin your tur",
+   "region": "title",
+   "header_level": 2,
+   "order": 7,
+   "section": "The Turn in Detail",
+   "merge_with": null,
+   "split_note": "Fused: level-2 heading \"The Turn in Detail\" + level-3 heading \"1. Resource Production\" + first paragraph in one block.",
+   "heading_text": [
+    "The Turn in Detail",
+    "1. Resource Production"
+   ],
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "catan:textlayer:p4:b19",
+   "bbox": [
+    310.1,
+    556.9,
+    553.4,
+    666.1
+   ],
+   "text_preview": "The first player to build a continuous\nroad (not counting fo",
+   "region": "text",
+   "header_level": null,
+   "order": 17,
+   "section": "a) Road Requires: Brick & Lumber",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "catan:textlayer:p4:b20",
+   "bbox": [
+    41.4,
+    613.3,
+    297.5,
+    736.3
+   ],
+   "text_preview": "Each player who has a settlement on an intersection Y that\nb",
+   "region": "text",
+   "header_level": null,
+   "order": 8,
+   "section": "1. Resource Production",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "catan:textlayer:p4:b21",
+   "bbox": [
+    299.3,
+    739.9,
+    307.0,
+    758.9
+   ],
+   "text_preview": "4",
+   "region": "header_footer",
+   "header_level": null,
+   "order": null,
+   "section": null,
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": false
+  }
+ ],
+ "review_applied": "annotations/parsing/review.md",
+ "corrections_applied": 2
+}

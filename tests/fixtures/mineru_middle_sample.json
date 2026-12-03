@@ -1,0 +1,17 @@
+{"pdf_info": [{"page_idx": 0, "page_size": [306, 396],
+ "para_blocks": [
+  {"type": "title", "bbox": [10, 10, 100, 30], "lines": [{"bbox": [10, 10, 100, 30], "spans": [{"content": "SETUP RULES", "type": "text"}]}], "index": 1},
+  {"type": "text", "bbox": [10, 40, 200, 80], "lines": [{"bbox": [10, 40, 200, 55], "spans": [{"content": "Each player takes", "type": "text"}, {"content": "x^2", "type": "inline_equation"}]}, {"bbox": [10, 55, 200, 70], "spans": [{"content": "three cards.", "type": "text"}]}], "index": 2},
+  {"type": "image", "bbox": [10, 90, 100, 150], "blocks": [
+    {"type": "image_body", "bbox": [10, 90, 100, 140], "lines": [{"bbox": [10, 90, 100, 140], "spans": [{"type": "image", "image_path": "x.jpg"}]}]},
+    {"type": "image_caption", "bbox": [10, 140, 100, 150], "lines": [{"bbox": [10, 140, 100, 150], "spans": [{"content": "Figure 1: the board", "type": "text"}]}]}]},
+  {"type": "table", "bbox": [10, 160, 200, 200], "blocks": [
+    {"type": "table_body", "bbox": [10, 160, 200, 200], "lines": [{"bbox": [10, 160, 200, 200], "spans": [{"type": "table", "html": "<table><tr><td>Birds</td><td>5</td></tr><tr><td>Eggs</td><td>2</td></tr></table>"}]}]}]},
+  {"type": "text", "bbox": [0, 0, 1, 1], "lines": [{"bbox": [0, 0, 1, 1], "spans": [{"content": "  ", "type": "text"}]}]}
+ ],
+ "discarded_blocks": [{"type": "discarded", "bbox": [10, 380, 60, 390], "lines": [{"bbox": [10, 380, 60, 390], "spans": [{"content": "page 3", "type": "text"}]}]}]},
+ {"page_idx": 1, "page_size": [306, 396],
+  "para_blocks": [{"type": "title", "bbox": [10, 10, 100, 30], "lines": [{"bbox": [10, 10, 100, 30], "spans": [{"content": "Scoring", "type": "text"}]}], "index": 1},
+  {"type": "aside_text", "bbox": [200, 10, 300, 40], "lines": [{"bbox": [200, 10, 300, 40], "spans": [{"content": "Tip: count twice", "type": "text"}]}], "index": 2}],
+  "discarded_blocks": []}],
+ "_backend": "pipeline", "_version_name": "2.7.6"}

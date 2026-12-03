@@ -1,0 +1,110 @@
+run_id: 2026-10-18_forum_smoke
+stage: forum_exp
+prompt_version: forum-answer-v1
+config_file: experiments/forum.yaml
+yaml:
+  questions_file: annotations/questions/forum_exp.jsonl
+  generator: gemini-3.5-flash-lite
+  rewrite_model: gemini-3.5-flash-lite
+  max_completion_tokens: 1600
+  context_budget_tokens: 2500
+  review_seed: 0
+  pdf:
+    selected: experiments/p8_selected.yaml
+    chunking: structural
+    indexing: dense
+    reranker: bge-reranker-v2-m3
+    scope: A
+  trigger:
+    threshold: -2.5
+    or_refusal: true
+  forum:
+    max_forum_fragments: 3
+    max_per_thread: 2
+    fragment_words: 150
+    bgg_max_threads: 4
+    bgg_max_articles: 40
+    se_pagesize: 8
+    se_min_answer_score: 3
+    se_answers_per_question: 2
+  search:
+    provider: tavily
+    max_requests: 150
+  rate_limit_s:
+    api.tavily.com: 1.0
+    boardgamegeek.com: 5.0
+    api.stackexchange.com: 1.0
+    api.search.brave.com: 1.1
+    google.serper.dev: 1.0
+    www.googleapis.com: 1.0
+  rating:
+    labels:
+    - корисно
+    - по темі, але не відповідає
+    - хибно або шкідливо
+    population: triggered questions with a rating
+  decision:
+    useful_min: 0.4
+    harmful_max: 0.1
+    ci: wilson_95
+    min_n: 20
+questions_file: .\annotations\questions\forum_exp.jsonl
+n_questions: 2
+questions_sha256: 1c0d5733d223af803462c42bfd191759ef4c79aed3eeea1bfb0d5373a135361f
+router_mode: experiment
+fallback: false
+config_hash: ccd3be6b1546
+meta:
+  git:
+    commit: 23919227ed6869fce5488fc1f8235b936ce971f4
+    branch: master
+    dirty: true
+    dirty_files:
+    - eports/RUNS.md
+    - reports/system/s1_prepare_timing.md
+    - reports/system/s2_regression.md
+    - reports/ui/S3.2-1280.png
+    - reports/ui/S3.2-390.png
+    - reports/ui/S3.2b-game-1280.png
+    - reports/ui/S3.2b-game-390.png
+    - reports/ui/S3.3-answer-1280.png
+    - reports/ui/S3.3-answer-390.png
+    - reports/ui/S3.3-refusal-1280.png
+    - reports/ui/S3.3-refusal-390.png
+    - reports/ui/S4.2u-checklist-ready-1280.png
+    - reports/ui/S4.2u-checklist-ready-390.png
+    - reports/ui/S4.2u-ready-1280.png
+    - reports/ui/S4.3u-correct-1280.png
+    - reports/ui/S4.3u-correct-390.png
+    - reports/ui/S4.3u-wrong-1280.png
+    - reports/ui/S4.3u-wrong-390.png
+    - reports/ui/lang-en.png
+    - reports/ui/library-1280.png
+  packages:
+    pymupdf: 1.28.2
+    pymupdf4llm: 1.28.2
+    pymupdf_layout: 1.28.2
+    docling: 2.135.0
+    torch: 2.11.0+cu128
+    torchvision: 0.26.0+cu128
+    transformers: 5.19.0
+    sentence-transformers: 6.1.0
+    qdrant-client: 1.19.1
+    litellm: 1.104.0
+    bm25s: 0.3.13
+    pydantic: 2.13.5
+    numpy: 2.5.3
+    mineru: 2.7.6
+  hardware:
+    cpu: AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD
+    cores_logical: 12
+    ram_gb: 31.6
+    gpu:
+    - name: NVIDIA GeForce RTX 4070
+      vram_gb: 12.0
+      driver: '610.88'
+    cuda_available: true
+  python: 3.12.15
+  platform: Windows-11-10.0.26200-SP0
+  seed: null
+  created_at: '2026-10-17T21:23:17.422129+00:00'

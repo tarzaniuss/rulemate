@@ -1,0 +1,28 @@
+{
+  "answer": "У ваших правилах цього немає.",
+  "lang": "uk",
+  "refusal": true,
+  "citations": [],
+  "understood_as": "How do harbors work with ships?",
+  "hint": {
+    "document_id": "catan-seafarers",
+    "title": "Catan: Seafarers",
+    "section": "Harbors and ships"
+  },
+  "model": "openai/gpt-oss-120b",
+  "provider": "groq",
+  "fallback_used": true,
+  "latency_s": 3.4,
+  "tokens": {
+    "prompt": 2700,
+    "completion": 40
+  },
+  "message_id": 102,
+  "conversation_id": 11,
+  "timings": {
+    "total_s": 3.4,
+    "rewrite_s": 0.2,
+    "retrieval_s": 0.4,
+    "generation_s": 2.8
+  }
+}

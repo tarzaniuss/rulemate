@@ -1,0 +1,60 @@
+experiment: quote_tail_audit
+config_file: experiments\quote_tail_audit.yaml
+thresholds:
+  sim_quote: 0.55
+  in_text: 0.7
+  cover: 0.6
+meta:
+  git:
+    commit: acacf05dc92e8893e7802fd1440ce790851cec8b
+    branch: master
+    dirty: true
+    dirty_files:
+    - pp/web/tsconfig.tsbuildinfo
+    - reports/system/glossary_v4.md
+    - reports/system/s1_prepare_timing.md
+    - reports/system/s2_regression.md
+    - reports/ui/S3.2-1280.png
+    - reports/ui/S3.2b-game-1280.png
+    - reports/ui/S3.2b-game-390.png
+    - reports/ui/S3.3-answer-1280.png
+    - reports/ui/S3.3-answer-390.png
+    - reports/ui/S3.3-refusal-1280.png
+    - reports/ui/S3.4-highlight-1280.png
+    - reports/ui/S3.4-highlight-390.png
+    - reports/ui/S4.2u-checklist-ready-1280.png
+    - reports/ui/S4.2u-checklist-ready-390.png
+    - reports/ui/S4.2u-failed-1280.png
+    - reports/ui/S4.2u-ready-1280.png
+    - reports/ui/S4.2u-ready-390.png
+    - reports/ui/S4.3u-correct-1280.png
+    - reports/ui/S4.3u-correct-390.png
+    - reports/ui/S4.3u-levels-1280.png
+  packages:
+    pymupdf: 1.28.2
+    pymupdf4llm: 1.28.2
+    pymupdf_layout: 1.28.2
+    docling: 2.135.0
+    torch: 2.11.0+cu128
+    torchvision: 0.26.0+cu128
+    transformers: 5.19.0
+    sentence-transformers: 6.1.0
+    qdrant-client: 1.19.1
+    litellm: 1.104.0
+    bm25s: 0.3.13
+    pydantic: 2.13.5
+    numpy: 2.5.3
+    mineru: 2.7.6
+  hardware:
+    cpu: AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD
+    cores_logical: 12
+    ram_gb: 31.6
+    gpu:
+    - name: NVIDIA GeForce RTX 4070
+      vram_gb: 12.0
+      driver: '621.24'
+    cuda_available: true
+  python: 3.12.15
+  platform: Windows-11-10.0.26300-SP0
+  seed: null
+  created_at: '2026-11-21T17:21:28.943315+00:00'

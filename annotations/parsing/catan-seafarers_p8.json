@@ -1,0 +1,474 @@
+{
+ "document_id": "catan-seafarers",
+ "page": 8,
+ "pdf_sha256": "815eb5e8ecf657d62529464a5491ff8d8307742078766488975e01572f000679",
+ "source_parser": "textlayer",
+ "annotator": "llm (annotator)",
+ "checked_by": "checker",
+ "created_at": "2026-10-07",
+ "notes": "EXPANSION page (Seafarers scenario). Page title (level 1) spans both columns (0), then left column (intro in italic, 1. Components with a two-part count table), then right column (2.-4. numbered rules). Hierarchy: scenario title level 1; numbered sections 1.-4. level 2; blue sub-headings (Set-up Phase, Pirate / Robber, Special Victory Points, End of Game) level 3. The count table (16) is a two-table layout (Terrain Hexes | Number Tokens) extracted as one block: region table. Block 11 (Remember:) is an inline italic note in a thin frame: text (AMBIGUOUS: could be sidebar). Reading order: 0, left column (3,5,7,9,10,16,18), right column (1,2,4,6,8,11,12,13,14,15,17,19,20,21). Page number 22 = header_footer. The SCENARIOS banner is a graphic, not in text layer.",
+ "blocks": [
+  {
+   "block_id": "catan-seafarers:textlayer:p8:b0",
+   "bbox": [
+    146.0,
+    54.0,
+    468.0,
+    78.0
+   ],
+   "text_preview": "SCENARIO 1: HEADING FOR NEW SHORES",
+   "region": "title",
+   "header_level": 1,
+   "order": 0,
+   "section": "SCENARIO 1: HEADING FOR NEW SHORES",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "catan-seafarers:textlayer:p8:b1",
+   "bbox": [
+    313.2,
+    83.3,
+    392.9,
+    97.3
+   ],
+   "text_preview": "2. Preparation",
+   "region": "title",
+   "header_level": 2,
+   "order": 8,
+   "section": "2. Preparation",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "catan-seafarers:textlayer:p8:b2",
+   "bbox": [
+    313.2,
+    103.1,
+    567.6,
+    187.1
+   ],
+   "text_preview": "Set up the game map as shown in the scenario diagram—\nbuild ",
+   "region": "text",
+   "header_level": null,
+   "order": 9,
+   "section": "2. Preparation",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "catan-seafarers:textlayer:p8:b3",
+   "bbox": [
+    36.0,
+    83.3,
+    298.1,
+    196.1
+   ],
+   "text_preview": "After a long voyage, the settlers have reached Catan and\nbui",
+   "region": "text",
+   "header_level": null,
+   "order": 1,
+   "section": "SCENARIO 1: HEADING FOR NEW SHORES",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "catan-seafarers:textlayer:p8:b4",
+   "bbox": [
+    313.2,
+    195.5,
+    418.5,
+    209.5
+   ],
+   "text_preview": "3. Additional Rules",
+   "region": "title",
+   "header_level": 2,
+   "order": 10,
+   "section": "3. Additional Rules",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "catan-seafarers:textlayer:p8:b5",
+   "bbox": [
+    36.0,
+    204.5,
+    118.0,
+    218.5
+   ],
+   "text_preview": "1. Components",
+   "region": "title",
+   "header_level": 2,
+   "order": 2,
+   "section": "1. Components",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "catan-seafarers:textlayer:p8:b6",
+   "bbox": [
+    313.2,
+    217.1,
+    373.8,
+    229.1
+   ],
+   "text_preview": "Set-up Phase",
+   "region": "title",
+   "header_level": 3,
+   "order": 11,
+   "section": "Set-up Phase",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "catan-seafarers:textlayer:p8:b7",
+   "bbox": [
+    44.0,
+    224.3,
+    202.8,
+    236.4
+   ],
+   "text_preview": "Harbors: You need 9 harbor tokens:",
+   "region": "text",
+   "header_level": null,
+   "order": 3,
+   "section": "1. Components",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "catan-seafarers:textlayer:p8:b8",
+   "bbox": [
+    313.2,
+    231.2,
+    568.3,
+    257.6
+   ],
+   "text_preview": "You build your first two settlements with roads/ships on the",
+   "region": "text",
+   "header_level": null,
+   "order": 12,
+   "section": "Set-up Phase",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "catan-seafarers:textlayer:p8:b9",
+   "bbox": [
+    44.0,
+    238.7,
+    288.5,
+    266.2
+   ],
+   "text_preview": "5 special 2:1 (one for each resource) and 4 generic 3:1.\nTer",
+   "region": "text",
+   "header_level": null,
+   "order": 4,
+   "section": "1. Components",
+   "merge_with": null,
+   "split_note": "Contains the 2nd list line of the Harbors item (\"5 special 2:1 ... generic 3:1.\") AND the start of the next paragraph \"Terrain & Tokens: In addition to the 19 terrain hexes\"; the sentence continues in block 10.",
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "catan-seafarers:textlayer:p8:b10",
+   "bbox": [
+    52.0,
+    268.5,
+    274.6,
+    294.9
+   ],
+   "text_preview": "and 18 numbered tokens for the basic Settlers island\nyou nee",
+   "region": "text",
+   "header_level": null,
+   "order": 5,
+   "section": "1. Components",
+   "merge_with": "catan-seafarers:textlayer:p8:b9",
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "catan-seafarers:textlayer:p8:b11",
+   "bbox": [
+    321.2,
+    263.1,
+    570.8,
+    297.1
+   ],
+   "text_preview": "Remember: Remember, if you build a settlement on the coast, ",
+   "region": "text",
+   "header_level": null,
+   "order": 13,
+   "section": "Set-up Phase",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "catan-seafarers:textlayer:p8:b12",
+   "bbox": [
+    313.2,
+    308.7,
+    385.8,
+    320.7
+   ],
+   "text_preview": "Pirate / Robber",
+   "region": "title",
+   "header_level": 3,
+   "order": 14,
+   "section": "Pirate / Robber",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "catan-seafarers:textlayer:p8:b13",
+   "bbox": [
+    313.2,
+    322.8,
+    548.8,
+    363.6
+   ],
+   "text_preview": "Play this scenario with both the robber and the pirate.\nThe ",
+   "region": "text",
+   "header_level": null,
+   "order": 15,
+   "section": "Pirate / Robber",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "catan-seafarers:textlayer:p8:b14",
+   "bbox": [
+    313.2,
+    373.8,
+    414.9,
+    385.8
+   ],
+   "text_preview": "Special Victory Points",
+   "region": "title",
+   "header_level": 3,
+   "order": 16,
+   "section": "Special Victory Points",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "catan-seafarers:textlayer:p8:b15",
+   "bbox": [
+    313.2,
+    387.9,
+    568.4,
+    471.9
+   ],
+   "text_preview": "If you build a settlement on one of the smaller islands, you",
+   "region": "text",
+   "header_level": null,
+   "order": 17,
+   "section": "Special Victory Points",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "catan-seafarers:textlayer:p8:b16",
+   "bbox": [
+    54.0,
+    302.3,
+    273.0,
+    489.2
+   ],
+   "text_preview": "Terrain Hexes\nNumber Tokens\nType\n#\nValue\n#\nSea .............",
+   "region": "table",
+   "header_level": null,
+   "order": 6,
+   "section": "1. Components",
+   "merge_with": null,
+   "split_note": "Two side-by-side tables (Terrain Hexes | Number Tokens) read as one interleaved block; true reading is column-by-column.",
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "catan-seafarers:textlayer:p8:b17",
+   "bbox": [
+    313.2,
+    482.1,
+    373.1,
+    494.1
+   ],
+   "text_preview": "End of Game",
+   "region": "title",
+   "header_level": 3,
+   "order": 18,
+   "section": "End of Game",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "catan-seafarers:textlayer:p8:b18",
+   "bbox": [
+    44.0,
+    495.5,
+    213.4,
+    507.6
+   ],
+   "text_preview": "Additional Components: 4 Catan chits",
+   "region": "text",
+   "header_level": null,
+   "order": 7,
+   "section": "1. Components",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "catan-seafarers:textlayer:p8:b19",
+   "bbox": [
+    313.2,
+    496.2,
+    572.6,
+    522.6
+   ],
+   "text_preview": "The game ends as soon as a player reaches 13 victory points\n",
+   "region": "text",
+   "header_level": null,
+   "order": 19,
+   "section": "End of Game",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "catan-seafarers:textlayer:p8:b20",
+   "bbox": [
+    313.2,
+    531.1,
+    411.7,
+    545.1
+   ],
+   "text_preview": "4. Variable Set-up",
+   "region": "title",
+   "header_level": 2,
+   "order": 20,
+   "section": "4. Variable Set-up",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "catan-seafarers:textlayer:p8:b21",
+   "bbox": [
+    313.2,
+    550.8,
+    568.7,
+    620.4
+   ],
+   "text_preview": "The main island is set up variably, like the regular Settler",
+   "region": "text",
+   "header_level": null,
+   "order": 21,
+   "section": "4. Variable Set-up",
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": true
+  },
+  {
+   "block_id": "catan-seafarers:textlayer:p8:b22",
+   "bbox": [
+    303.8,
+    753.3,
+    309.8,
+    765.3
+   ],
+   "text_preview": "8",
+   "region": "header_footer",
+   "header_level": null,
+   "order": null,
+   "section": null,
+   "merge_with": null,
+   "split_note": null,
+   "heading_text": null,
+   "ambiguous": false,
+   "section_continued": false,
+   "score_order": false
+  }
+ ],
+ "review_applied": "annotations/parsing/review.md",
+ "corrections_applied": 0
+}

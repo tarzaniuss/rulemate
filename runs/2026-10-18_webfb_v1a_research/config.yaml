@@ -1,0 +1,19 @@
+cfg:
+  depth: basic
+  hypothesis: 'The old scheme failed mainly because (a) 1-2 sentence snippets are
+    too short, (b) the PDF context made the model refuse, (c) a free-text answer with
+    [doc,p.N] citations gives no usable link. v1a changes: web-only prompt (JSON status/answer/
+    quotes), full page text (include_raw_content, still 1 credit) cut into 220-word
+    windows with title+heading, BGG/SE threads through their official APIs, YouTube/Facebook/shops
+    excluded, off-game pages dropped, links built in code.
+
+    '
+  mode: web_only
+  name: v1a
+  queries:
+  - '{game} {q}'
+  raw: true
+n: 21
+run: 2026-10-18_webfb_v1a_research
+set: research
+version: v1a

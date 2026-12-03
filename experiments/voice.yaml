@@ -1,0 +1,39 @@
+experiment: voice
+date: 2026-11-30
+question: >
+  Can a player ask the assistant by voice (Ukrainian with game terms, often English ones, mixed in) and get the same
+  answer as for the typed question? Does a per-game term hint for the speech recogniser help?
+models:
+  asr: openai/whisper-large-v3-turbo (open weights, local GPU, fp16, transformers), language fixed to the UI language
+  tts: read-aloud of answers. amendment_1 (2026-11-30, before any recording): Vadym found the Piper voice weak; compared
+    Piper (3 medium voices + serhiy-high), tts_uk (RAD-TTS++/Vocos, 3 voices), HolosTTS (27 preset voices) on the same 2
+    answers: intelligibility = Whisper WER on the synthetic speech + listening by Vadym (runs/2026-11-30_tts_compare).
+    Piper 16-20%, tts_uk 1.3-5.3%, HolosTTS 1.3-2.7%; Vadym by ear: HolosTTS -> Ukrainian = HolosTTS (patriotyk, MIT,
+    GPU), English = Piper en_US-lessac-medium (HolosTTS is Ukrainian only)
+llm_calls: none for recognition and speech; the answer check reuses the normal ask pipeline (router, mode=system)
+variants:
+  plain: Whisper without a prompt
+  terms: Whisper with prompt_ids = "<game title>, <term>, <term>, ..." (a bare list: the smoke check showed that a
+    heading-like prompt "Гра «X». Терміни: ..." is copied into the transcript) where terms = key concepts of the game model
+    (name_as_in_rules + plain_ukrainian_name) and remembered term translations of the game (original + translation),
+    cut to <= 160 tokens; built in code, no word lists, the same for every game
+data:
+  - 18 questions fixed before recording in annotations/voice_questions.md (3 games: carcassonne, wingspan, Mafia; 6 of 18
+    with an English game term said in English); each has the terms that must be recognised. Vadym reads them aloud in the
+    app with VOICE_SAVE_RECORDINGS on (backend started with that switch for the session); the n-th recording of a game is
+    the n-th question of that game (re-recordings: the last one counts, decided with him). The question text is the
+    reference. Audio is stored only locally (cache/voice/eval/, outside git).
+  - Spontaneous extra questions (if any) get a reference typed by Vadym and are reported separately.
+metrics:
+  - WER per variant after textnorm.normalize of both texts (word-level Levenshtein / reference words)
+  - term hit: share of game terms present in the reference that appear in the transcript (same normalisation)
+  - answer equivalence: for the `terms` transcript, ask the question as recognised and as typed (fresh conversation each);
+    the evaluator (other model family) judges blind whether the two answers say the same rule facts (same / partial /
+    different)
+decision_rule: >
+  The variant with lower WER becomes the default (ties -> terms, it costs nothing). Voice input is called usable if
+  answer equivalence "same" >= 80% of questions; otherwise the report says where it fails and the feature stays as
+  "transcript to edit before sending" (it is shown in the input field in any case, never sent automatically).
+smoke_check_only: >
+  Before Vadym records, a few Piper-synthesised questions are run through Whisper only to check the code path and speed;
+  synthetic speech is NOT used for any reported quality number.
