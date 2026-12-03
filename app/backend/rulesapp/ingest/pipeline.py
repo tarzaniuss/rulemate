@@ -282,6 +282,7 @@ def prepare_game_handler(ctx: JobContext) -> None:
     ctx.report(100, "ingest done")
     _prewarm_content(factory, ctx.game_id, ctx.params.get("lang") or "uk")
     _queue_understanding(factory, ctx.game_id)
+    _bgg_stage(factory, ctx.game_id)
     _figdesc_stage(factory, ids, ctx)
 
 
@@ -364,6 +365,30 @@ def _queue_understanding(factory, game_id: int | None) -> None:
             log.info("understanding job for game %s: %s", game_id, understanding.enqueue(db, game_id))
     except Exception:  # noqa: BLE001
         log.exception("understanding job could not be queued for game %s", game_id)
+
+
+def _default_bgg_fetcher():
+    from ..bgg.client import BggFetcher
+    return BggFetcher(token=get_settings().BGG_API_TOKEN)
+
+
+def _bgg_stage(factory, game_id: int | None, fetcher_factory=_default_bgg_fetcher, embed=None) -> None:
+    """Match the ready game with BoardGameGeek (cover + reference facts, game_external auto/review). Skipped without a
+    token or with BGG_AUTO_MATCH off; confirmed/rejected rows stay as they are (bgg/service.match_game). Network errors,
+    the daily request budget etc. are only logged: the preparation and the game status are never affected."""
+    s = get_settings()
+    if not game_id or not s.BGG_AUTO_MATCH or not s.BGG_API_TOKEN:
+        return
+    try:
+        from ..bgg import service as bgg
+        with factory() as db:
+            game = db.get(Game, game_id)
+            if game is None or game.status != GameStatus.ready:
+                return
+            row = bgg.match_game(db, game, fetcher_factory(), embed=embed)
+            log.info("BGG match for game %s: %s bgg_id=%s", game_id, row.status, row.bgg_id)
+    except Exception:  # noqa: BLE001
+        log.exception("BGG match failed for game %s (preparation not affected)", game_id)
 
 
 def _prewarm_content(factory, game_id: int | None, lang: str = "uk") -> None:

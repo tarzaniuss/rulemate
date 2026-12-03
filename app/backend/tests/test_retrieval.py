@@ -191,6 +191,16 @@ def test_catan_matches_pilot_e2_dense(db, qd, tmp_path, monkeypatch):
         if r["id"] in pilot:
             qs[r["id"]] = r["text"]
     assert len(qs) == 3
+    # Since 2026-10-18 (commit 21adf83) contents / index chunks are dropped from the candidates (qa/toc.py): the pilot
+    # E2 run (2026-10-10) still had them. Expected = the pilot list without such chunks, same order; the budget they
+    # freed may only be filled by the next ranked chunks AFTER it. No such chunk in the pilot list -> identical.
+    from rulesapp.qa import toc
     for qid, qt in qs.items():
         res = rv.retrieve(db, g.id, [], qt, qdrant=qd)
-        assert [c.id.replace(P, "", 1) for c in res.chunks] == pilot[qid], qid
+        got = [c.id.replace(P, "", 1) for c in res.chunks]
+        dropped = [i for i in pilot[qid] if toc.is_toc_chunk(db.get(m.Chunk, P + i).text)]
+        expected = [i for i in pilot[qid] if i not in dropped]
+        assert got[:len(expected)] == expected, qid
+        if not dropped:
+            assert got == pilot[qid], qid
+        assert not set(got[len(expected):]) & set(pilot[qid]), qid

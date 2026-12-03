@@ -285,3 +285,103 @@ def test_api_fields_only_for_auto_confirmed(db, tmp_path):
     row.status = m.ExternalStatus.confirmed
     db.commit()
     assert card()[0]["bgg_status"] == "confirmed"
+
+
+# ---------------- automatic match at the end of game preparation (ingest/pipeline._bgg_stage) ----------------
+
+@pytest.fixture()
+def bgg_on(monkeypatch):
+    from rulesapp.config import get_settings
+    s = get_settings()
+    monkeypatch.setattr(s, "BGG_API_TOKEN", "tok")
+    monkeypatch.setattr(s, "BGG_AUTO_MATCH", True)
+    return s
+
+
+def _factory():
+    from sqlalchemy.orm import sessionmaker
+    return sessionmaker(bind=get_engine(), expire_on_commit=False)
+
+
+def _ready(db, g):
+    g.status = m.GameStatus.ready
+    db.commit()
+    return g
+
+
+def _ext(game_id):
+    with _factory()() as s:
+        from sqlalchemy import select
+        return s.scalars(select(m.GameExternal).where(m.GameExternal.game_id == game_id)).first()
+
+
+def test_stage_writes_auto_row(db, tmp_path, bgg_on):
+    from rulesapp.ingest import pipeline
+    g = _ready(db, mk_game(db))
+    f, net = fetcher(tmp_path, ROUTES)
+    pipeline._bgg_stage(_factory(), g.id, fetcher_factory=lambda: f, embed=False)
+    r = _ext(g.id)
+    assert r is not None and r.status == m.ExternalStatus.auto and r.bgg_id == 1 and r.thumbnail_url == "http://t/1.jpg"
+    assert net.calls
+
+
+@pytest.mark.parametrize("token, on", [("", True), ("tok", False)])
+def test_stage_does_nothing_without_token_or_switch(db, tmp_path, monkeypatch, token, on):
+    from rulesapp.config import get_settings
+    from rulesapp.ingest import pipeline
+    monkeypatch.setattr(get_settings(), "BGG_API_TOKEN", token)
+    monkeypatch.setattr(get_settings(), "BGG_AUTO_MATCH", on)
+    g = _ready(db, mk_game(db))
+    made = []
+    pipeline._bgg_stage(_factory(), g.id, fetcher_factory=lambda: made.append(1), embed=False)
+    assert made == [] and _ext(g.id) is None
+
+
+def test_stage_skips_game_not_ready(db, tmp_path, bgg_on):
+    from rulesapp.ingest import pipeline
+    g = mk_game(db)
+    g.status = m.GameStatus.preparing
+    db.commit()
+    f, net = fetcher(tmp_path, ROUTES)
+    pipeline._bgg_stage(_factory(), g.id, fetcher_factory=lambda: f, embed=False)
+    assert net.calls == [] and _ext(g.id) is None
+
+
+@pytest.mark.parametrize("budget", [True, False])
+def test_stage_errors_never_fail_the_game(db, tmp_path, bgg_on, budget):
+    from rulesapp.ingest import pipeline
+    g = _ready(db, mk_game(db))
+    if budget:
+        f, _ = fetcher(tmp_path, ROUTES, max_requests_per_day=0)     # BudgetExceeded on the first request
+
+        def make():
+            return f
+    else:
+        def make():
+            raise RuntimeError("network down")
+    pipeline._bgg_stage(_factory(), g.id, fetcher_factory=make, embed=False)    # must not raise
+    db.refresh(g)
+    assert g.status == m.GameStatus.ready and _ext(g.id) is None
+
+
+def test_stage_keeps_confirmed_and_rejected(db, tmp_path, bgg_on):
+    from rulesapp.ingest import pipeline
+    g = _ready(db, mk_game(db))
+    other = {**ROUTES, ("thing", "7", None): thing_xml((7, "Foo Two", 2020, 1, 2, 10, 12, 1))}
+    f, net = fetcher(tmp_path, other)
+    svc.confirm(db, g.id, 7, f)
+    n = len(net.calls)
+    pipeline._bgg_stage(_factory(), g.id, fetcher_factory=lambda: f, embed=False)
+    r = _ext(g.id)
+    assert r.status == m.ExternalStatus.confirmed and r.bgg_id == 7 and len(net.calls) == n
+    svc.reject(db, g.id)
+    pipeline._bgg_stage(_factory(), g.id, fetcher_factory=lambda: f, embed=False)
+    r = _ext(g.id)
+    assert r.status == m.ExternalStatus.rejected and len(net.calls) == n
+
+
+def test_prepare_handler_runs_bgg_stage_after_understanding():
+    import inspect
+    from rulesapp.ingest import pipeline
+    src = inspect.getsource(pipeline.prepare_game_handler)
+    assert src.index("_queue_understanding(") < src.index("_bgg_stage(") < src.index("_figdesc_stage(")

@@ -58,6 +58,7 @@ class Settings(BaseSettings):
     FIGDESC_INGEST: bool = True      # game preparation: describe figure regions with the vision model, store as figdesc chunks (figdesc/pipeline.py)
     FIGDESC_MAX_IN_CONTEXT: int = 3  # at most this many figdesc chunks in one answer context (B2 rule, qa/retrieval.py); 0 = never
     UNDERSTANDING_AUTO: bool = True  # after a game is ready, queue the understanding job (contexts + game model; understanding/service.py)
+    BGG_AUTO_MATCH: bool = True      # after a game is ready, match it with BoardGameGeek (cover, reference facts; bgg/service.py); needs BGG_API_TOKEN
     WEB_FALLBACK_ENABLED: bool = False
     WEB_FALLBACK_MODE: Literal["button", "auto"] = "button"
     WEB_FALLBACK_MONTHLY_CREDITS: int = 200     # HARD cap of Tavily credits per calendar month (UTC); never exceeded

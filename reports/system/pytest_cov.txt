@@ -1,0 +1,140 @@
+........................................................................ [  5%]
+........................................................................ [ 10%]
+........................................................................ [ 15%]
+........................................................................ [ 20%]
+........................................................................ [ 25%]
+........................................................................ [ 30%]
+........................................................................ [ 35%]
+........................................................................ [ 40%]
+........................................................................ [ 45%]
+........................................................................ [ 50%]
+........................................................................ [ 55%]
+........................................................................ [ 60%]
+........................................................................ [ 65%]
+........................................................................ [ 70%]
+........................................................................ [ 76%]
+........................................................................ [ 81%]
+........................................................................ [ 86%]
+........................................................................ [ 91%]
+........................................................................ [ 96%]
+....................................................                     [100%]
+=============================== tests coverage ================================
+______________ coverage: platform win32, python 3.12.15-final-0 _______________
+
+Name                                              Stmts   Miss  Cover
+---------------------------------------------------------------------
+app\backend\rulesapp\__init__.py                      1      0   100%
+app\backend\rulesapp\api_stubs.py                    64     21    67%
+app\backend\rulesapp\bgg\__init__.py                  0      0   100%
+app\backend\rulesapp\bgg\client.py                   64      3    95%
+app\backend\rulesapp\bgg\match.py                   171      5    97%
+app\backend\rulesapp\bgg\service.py                 126      9    93%
+app\backend\rulesapp\budget.py                       41      0   100%
+app\backend\rulesapp\catalog\__init__.py              0      0   100%
+app\backend\rulesapp\catalog\api.py                  15      0   100%
+app\backend\rulesapp\catalog\service.py              75      9    88%
+app\backend\rulesapp\config.py                       65      0   100%
+app\backend\rulesapp\content\__init__.py              0      0   100%
+app\backend\rulesapp\content\api.py                  41      2    95%
+app\backend\rulesapp\content\checklist.py           111      4    96%
+app\backend\rulesapp\content\common.py              199     12    94%
+app\backend\rulesapp\content\overview.py            115      4    97%
+app\backend\rulesapp\content\quality.py             102      2    98%
+app\backend\rulesapp\content\quiz.py                282     13    95%
+app\backend\rulesapp\content\service.py             166      7    96%
+app\backend\rulesapp\content\support.py             286     13    95%
+app\backend\rulesapp\content\term_marks.py          130     20    85%
+app\backend\rulesapp\conversations\__init__.py        0      0   100%
+app\backend\rulesapp\conversations\api.py            85      1    99%
+app\backend\rulesapp\db.py                           16      0   100%
+app\backend\rulesapp\deps.py                         57      0   100%
+app\backend\rulesapp\fake_llm.py                    101      9    91%
+app\backend\rulesapp\figdesc\__init__.py              0      0   100%
+app\backend\rulesapp\figdesc\describe.py             41      2    95%
+app\backend\rulesapp\figdesc\detect.py              184     37    80%
+app\backend\rulesapp\figdesc\pipeline.py            103    103     0%
+app\backend\rulesapp\figdesc\store.py                77     14    82%
+app\backend\rulesapp\fix_roles.py                    31      4    87%
+app\backend\rulesapp\fix_terms.py                    84     12    86%
+app\backend\rulesapp\games\__init__.py                1      0   100%
+app\backend\rulesapp\games\api.py                   114      7    94%
+app\backend\rulesapp\games\classify.py               91      3    97%
+app\backend\rulesapp\games\classify_job.py           30      0   100%
+app\backend\rulesapp\games\covers.py                171     10    94%
+app\backend\rulesapp\games\library.py               133      2    98%
+app\backend\rulesapp\games\roles.py                   7      0   100%
+app\backend\rulesapp\games\service.py               139      9    94%
+app\backend\rulesapp\ingest\__init__.py               1      0   100%
+app\backend\rulesapp\ingest\indexer.py               86      4    95%
+app\backend\rulesapp\ingest\ocr.py                   52      3    94%
+app\backend\rulesapp\ingest\pipeline.py             295     29    90%
+app\backend\rulesapp\jobs\__init__.py                 1      0   100%
+app\backend\rulesapp\jobs\api.py                     13      0   100%
+app\backend\rulesapp\jobs\service.py                 39      1    97%
+app\backend\rulesapp\jobs\worker.py                  76      3    96%
+app\backend\rulesapp\main.py                        102     36    65%
+app\backend\rulesapp\models.py                      284      0   100%
+app\backend\rulesapp\pdf\__init__.py                  0      0   100%
+app\backend\rulesapp\pdf\api.py                     127      3    98%
+app\backend\rulesapp\pdf\fitz_lock.py                 2      0   100%
+app\backend\rulesapp\pdf\highlight.py               387     17    96%
+app\backend\rulesapp\prepare_pilot.py                89     89     0%
+app\backend\rulesapp\prewarm.py                      23      4    83%
+app\backend\rulesapp\qa\__init__.py                   0      0   100%
+app\backend\rulesapp\qa\api.py                       70      4    94%
+app\backend\rulesapp\qa\autodocs.py                  36      1    97%
+app\backend\rulesapp\qa\cite_align.py               235      9    96%
+app\backend\rulesapp\qa\cite_refine.py              326     20    94%
+app\backend\rulesapp\qa\coverage.py                 219     17    92%
+app\backend\rulesapp\qa\critic.py                    76      5    93%
+app\backend\rulesapp\qa\followups.py                 90     10    89%
+app\backend\rulesapp\qa\foreign.py                  100      2    98%
+app\backend\rulesapp\qa\general.py                  326     10    97%
+app\backend\rulesapp\qa\generation.py               558     33    94%
+app\backend\rulesapp\qa\hrag.py                     142      7    95%
+app\backend\rulesapp\qa\hyphen.py                     9      0   100%
+app\backend\rulesapp\qa\langcheck.py                 91      1    99%
+app\backend\rulesapp\qa\ordering.py                  57      0   100%
+app\backend\rulesapp\qa\origterms.py                 84      3    96%
+app\backend\rulesapp\qa\planner.py                  127      5    96%
+app\backend\rulesapp\qa\quote_translation.py         94      3    97%
+app\backend\rulesapp\qa\retrieval.py                227      6    97%
+app\backend\rulesapp\qa\routing.py                  100      3    97%
+app\backend\rulesapp\qa\sections.py                 225     15    93%
+app\backend\rulesapp\qa\service.py                  438     46    89%
+app\backend\rulesapp\qa\simplify.py                  62      6    90%
+app\backend\rulesapp\qa\term_notes.py               207     13    94%
+app\backend\rulesapp\qa\terms.py                    127      4    97%
+app\backend\rulesapp\qa\textclean.py                118      2    98%
+app\backend\rulesapp\qa\toc.py                       22      1    95%
+app\backend\rulesapp\qa\truncation.py                45      1    98%
+app\backend\rulesapp\qa\writer.py                   185     17    91%
+app\backend\rulesapp\schemas_api.py                 438      0   100%
+app\backend\rulesapp\seed.py                         67      5    93%
+app\backend\rulesapp\understanding\__init__.py        0      0   100%
+app\backend\rulesapp\understanding\contexts.py      134      1    99%
+app\backend\rulesapp\understanding\gamemodel.py     383     44    89%
+app\backend\rulesapp\understanding\public.py         35      4    89%
+app\backend\rulesapp\understanding\service.py       178     23    87%
+app\backend\rulesapp\understanding\store.py         132      7    95%
+app\backend\rulesapp\users\__init__.py                0      0   100%
+app\backend\rulesapp\users\__main__.py               41      8    80%
+app\backend\rulesapp\users\api.py                    76      1    99%
+app\backend\rulesapp\users\security.py               27      1    96%
+app\backend\rulesapp\users\service.py               118      3    97%
+app\backend\rulesapp\voice\__init__.py                0      0   100%
+app\backend\rulesapp\voice\api.py                   129     23    82%
+app\backend\rulesapp\voice\asr.py                   131     53    60%
+app\backend\rulesapp\voice\hints.py                  35     12    66%
+app\backend\rulesapp\voice\tts.py                   201    111    45%
+app\backend\rulesapp\webfallback\__init__.py          0      0   100%
+app\backend\rulesapp\webfallback\api.py              43      0   100%
+app\backend\rulesapp\webfallback\deps.py              9      0   100%
+app\backend\rulesapp\webfallback\guard.py            39      1    97%
+app\backend\rulesapp\webfallback\limits.py           87      3    97%
+app\backend\rulesapp\webfallback\runtime.py          65     20    69%
+app\backend\rulesapp\webfallback\service.py         132      6    95%
+---------------------------------------------------------------------
+TOTAL                                             11992   1096    91%
+Coverage JSON written to file reports/system/coverage.json
+1420 passed in 357.11s (0:05:57)
